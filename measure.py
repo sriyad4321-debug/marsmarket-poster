@@ -1,5 +1,6 @@
 """Reads a finished study, measures each cover picture, prints numbers only. No pictures are kept or shared."""
-import json,os,re,cv2,numpy as np,pytesseract
+import os; os.environ["OMP_THREAD_LIMIT"]="1"   # one reader per core, or they fight each other
+import json,re,time,cv2,numpy as np,pytesseract
 from concurrent.futures import ProcessPoolExecutor
 C=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
 def words(im):
@@ -21,5 +22,11 @@ def row(r):
         f={'w':im.shape[1],'h':im.shape[0],'text':len(words(im)),'face':len(C.detectMultiScale(cv2.resize(g,None,fx=2,fy=2),1.1,6,minSize=(50,50))),'light':round(float(h[...,2].mean())/255,3),'color':round(float(h[...,1].mean())/255,3)}
     return ('ROW'+json.dumps({k:r[k] for k in('id','area','from','title','views','likes','comments','seconds','subs','at')}|{'tags':r['desc'].count('#')+r['title'].count('#'),'img':f},ensure_ascii=False))
 if __name__=='__main__':
-    with ProcessPoolExecutor(4) as x:
-        for l in x.map(row,json.load(open('out/study.json'))['yt']): print(l)
+    cv2.setNumThreads(1); Y=json.load(open('out/study.json'))['yt']; t0=time.time()
+    for r in Y: print('BASE'+json.dumps({k:r[k] for k in('id','area','from','title','views','likes','comments','seconds','subs','at')}|{'tags':r['desc'].count('#')+r['title'].count('#')},ensure_ascii=False),flush=True)
+    # hits and ordinary videos in turn, so a short run still compares fairly
+    h=[r for r in Y if r['from']=='hit' and os.path.exists(f"out/t/{r['id']}.jpg")]; p=[r for r in Y if r['from']!='hit' and os.path.exists(f"out/t/{r['id']}.jpg")]; L=[r for q in zip(h,p) for r in q]+h[len(p):]+p[len(h):]
+    for i in range(0,len(L),16):
+        if time.time()-t0>720: print('stopped early',i,'of',len(L)); break
+        with ProcessPoolExecutor(4) as x:
+            for l in x.map(row,L[i:i+16]): print(l,flush=True)
