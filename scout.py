@@ -54,6 +54,8 @@ def own(h,now):
                 for e in M.buffer(q,{'in':{'organizationId':o['id'],'filter':{'status':['sent']}}})['posts']['edges']:
                     n=e['node']; k=tk.get((n.get('externalLink') or '').split('?')[0].rsplit('/',1)[-1])
                     if not k: continue
+                    u=n.get('metricsUpdatedAt')
+                    if not u or datetime.fromisoformat(u.replace('Z','+00:00'))-datetime.fromisoformat(log[k]['at'])<timedelta(hours=1): out['posts'][k]={'waiting':'first count not in yet'}; continue   # zeros from the moment of posting are not real
                     m={x['type']:x['value'] for x in n.get('metrics') or []}; out['posts'][k]={a:int(m[b]) for a,b in (('views','views'),('likes','reactions'),('comments','comments'),('shares','shares')) if m.get(b) is not None}|{'updated':n.get('metricsUpdatedAt')}
         except Exception as e: out['tiktok_error']=str(e)[:200]
     out['v']=2
