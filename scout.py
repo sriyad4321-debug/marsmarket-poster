@@ -43,15 +43,26 @@ def own(h,now):
                 if not k: continue
                 r={'likes':m.get('like_count'),'comments':m.get('comments_count')}
                 try: r['views']=M.call(f"{base}/{m['id']}/insights?"+Q({'metric':'views','access_token':t}))['data'][0]['values'][0]['value']
-                except (M.Stop,KeyError,IndexError): pass
+                except (M.Stop,KeyError,IndexError) as e: r['views_error']=re.sub(r'access_token=\S+','',str(e))[:260]
                 out['posts'][k]=r
         except M.Stop as e: out['instagram_error']=str(e)[:160]
+    tk={v['link'].split('?')[0].rsplit('/',1)[-1]:k for k,v in log.items() if v['app']=='tiktok' and v['state']=='posted' and v.get('link')}
+    if tk:
+        try:   # Buffer refreshes these about once a day
+            for o in M.buffer('query{account{organizations{id}}}',{})['account']['organizations']:
+                q='query($in:PostsInput!){posts(first:50,input:$in){edges{node{externalLink channelService metricsUpdatedAt metrics{type value}}}}}'
+                for e in M.buffer(q,{'in':{'organizationId':o['id'],'filter':{'status':['sent']}}})['posts']['edges']:
+                    n=e['node']; k=tk.get((n.get('externalLink') or '').split('?')[0].rsplit('/',1)[-1])
+                    if not k: continue
+                    m={x['type']:x['value'] for x in n.get('metrics') or []}; out['posts'][k]={a:int(m[b]) for a,b in (('views','views'),('likes','reactions'),('comments','comments'),('shares','shares')) if m.get(b) is not None}|{'updated':n.get('metricsUpdatedAt')}
+        except Exception as e: out['tiktok_error']=str(e)[:200]
+    out['v']=2
     return out
 def fresh(f,hours,now):
     try: return now-datetime.fromisoformat(json.load(open(f))['checked'])<timedelta(hours=hours)
     except Exception: return False
 def run():
-    now=datetime.now(timezone.utc); a,b=fresh('trends.json',5.5,now),fresh('stats.json',3,now)
+    now=datetime.now(timezone.utc); a,b=fresh('trends.json',5.5,now),(fresh('stats.json',3,now) and json.load(open('stats.json')).get('v')==2)
     if a and b: return
     h={'Authorization':'Bearer '+token()}; done=[]
     for skip,f,fn in((a,'trends.json',trends),(b,'stats.json',own)):
