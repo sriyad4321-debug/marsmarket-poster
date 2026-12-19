@@ -85,7 +85,8 @@ def main():
         if old.get('state') in('posted','check','failed') or at>now: continue
         e={'page':q['page'],'app':q['app'],'at':now.isoformat(timespec='seconds'),'title':q['title']}; day=(q['page'],q['app'],e['at'][:10])
         if now-at>timedelta(hours=24): log[q['id']]={**e,'state':'failed','note':'More than a day late, not posted'}; save(log); continue
-        if used.get(day,0)>=3: print('daily limit',q['id']); continue
+        if used.get(day,0)>=(6 if day[2]=='2026-12-20' else 3):   # 5-video trial the owner asked for, this day only
+            print('daily limit',q['id']); continue
         handle=P['pages'].get(q['page'],{}).get(q['app'])
         try:
             if not handle: raise Stop('this page has no username in pages.json')
