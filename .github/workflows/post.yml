@@ -1,0 +1,17 @@
+name: MarsMarket Poster
+on:
+  schedule: [{cron: "13,43 * * * *"}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: poster, cancel-in-progress: false}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "MarsMarket Poster"
+          git config user.email "poster@users.noreply.github.com"
+          python3 post.py
+        env: {ALL_SECRETS: "${{ toJSON(secrets) }}"}
