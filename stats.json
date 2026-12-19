@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T21:50:23+00:00",
+ "checked": "2026-12-19T21:51:01+00:00",
  "posts": {
   "window-youtube": {
    "views": 730,
@@ -16,5 +16,8 @@
    "waiting": "first count not in yet"
   }
  },
- "v": 3
+ "instagram_can_post": {
+  "things": true
+ },
+ "v": 4
 }
