@@ -6,7 +6,7 @@ import json,os,sys,time,subprocess,urllib.request,urllib.parse,urllib.error
 from datetime import datetime,timezone,timedelta
 K=json.loads(os.environ.get('ALL_SECRETS') or '{}'); DRY='--dry' in sys.argv
 B=lambda n,d:os.environ.get(n,d)
-YT=B('YT_URL','https://www.googleapis.com'); YA=B('YA_URL','https://oauth2.googleapis.com'); IG=B('IG_URL','https://graph.instagram.com'); TH=B('TH_URL','https://graph.threads.net/v1.0')
+YT=B('YT_URL','https://www.googleapis.com'); YA=B('YA_URL','https://oauth2.googleapis.com'); IG=B('IG_URL','https://graph.instagram.com'); TH=B('TH_URL','https://graph.threads.net/v1.0'); FB=B('FB_URL','https://graph.facebook.com/v26.0'); IDS={}
 WAIT=float(B('WAIT','10'))
 class Stop(Exception): pass
 def call(url,data=None,head=None,method=None,raw=False):
@@ -29,9 +29,13 @@ def youtube(q,handle,_):
     yield 'ready'
     v=call(r.headers['Location'],data,{**h,'Content-Type':'video/mp4'},'PUT'); p=v.get('status',{}).get('privacyStatus')
     yield {'link':'https://youtube.com/shorts/'+v['id'],'note':'' if p=='public' else f'YouTube set it to {p}'}
-def meta(base,pre,make,publish,field):
+def meta(host,pre,make,publish,field):
     def go(q,handle,url):
-        t=key(pre+q['page'].upper()); me=call(f'{base}/me?fields=id,username&access_token='+urllib.parse.quote(t))
+        t=key(pre+q['page'].upper()); base=host; who='me'
+        if pre=='IG_' and not t.startswith('IG'):   # Meta "Unified login" keys use graph.facebook.com and need the account number from pages.json
+            base=FB; who=str(IDS.get(q['page'],{}).get('instagram') or '')
+            if not who.isdigit(): raise Stop('add the Instagram account number to pages.json ids')
+        me=call(f'{base}/{who}?fields=id,username&access_token='+urllib.parse.quote(t))
         if not same(me.get('username'),handle): raise Stop(f"wrong account: key opens {me.get('username')}, expected {handle}")
         u=me.get('user_id') or me['id']; c=call(f'{base}/{u}/{make}',{'media_type':'REELS' if pre=='IG_' else 'VIDEO','video_url':url,('caption' if pre=='IG_' else 'text'):q['text'],'access_token':t})['id']
         for _ in range(40):
@@ -52,7 +56,7 @@ def save(log):
     if os.environ.get('GITHUB_ACTIONS'):
         for c in(['git','add','log.json'],['git','commit','-qm','posting log'],['git','pull','-q','--rebase'],['git','push','-q']): subprocess.run(c,check=c[1]!='commit')
 def main():
-    queue=json.load(open('queue.json')); P=json.load(open('pages.json')); log=json.load(open('log.json')) if os.path.exists('log.json') else {}; now=datetime.now(timezone.utc); used={}
+    queue=json.load(open('queue.json')); P=json.load(open('pages.json')); IDS.update(P.get('ids',{})); log=json.load(open('log.json')) if os.path.exists('log.json') else {}; now=datetime.now(timezone.utc); used={}
     for k,v in log.items():
         if v['state'] in('posted','sending'): used[(v['page'],v['app'],v['at'][:10])]=used.get((v['page'],v['app'],v['at'][:10]),0)+1
         if v['state']=='sending': v['state']='check'; v['note']='Stopped while sending. Look at the app before trying again.'; save(log)
