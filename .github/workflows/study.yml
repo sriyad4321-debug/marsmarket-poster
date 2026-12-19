@@ -20,5 +20,5 @@ jobs:
         with: {name: study, path: out, run-id: "${{ inputs.reuse }}", github-token: "${{ github.token }}"}
       - run: |
           sudo apt-get install -yqq tesseract-ocr >/dev/null
-          pip install -q opencv-python-headless pytesseract numpy
+          pip install -q --break-system-packages opencv-python-headless pytesseract numpy
           python3 measure.py
