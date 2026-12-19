@@ -38,6 +38,8 @@ def own(h,now):
     for page,i in P.get('ids',{}).items():
         try:
             t=M.key('IG_'+page.upper()); base=M.IG if t.startswith('IG') else M.FB
+            try: out.setdefault('instagram_can_post',{})[page]=bool(M.call(f"{base}/{i['instagram']}/content_publishing_limit?"+Q({'fields':'config,quota_usage','access_token':t})).get('data'))   # needs the posting permission, posts nothing
+            except M.Stop as e: out.setdefault('instagram_can_post',{})[page]=re.sub(r'access_token=\S+','',str(e))[:200]
             for m in M.call(f"{base}/{i['instagram']}/media?"+Q({'fields':'id,permalink,like_count,comments_count','limit':50,'access_token':t})).get('data',[]):
                 k=links.get(m.get('permalink'))
                 if not k: continue
@@ -58,13 +60,13 @@ def own(h,now):
                     if not u or datetime.fromisoformat(u.replace('Z','+00:00'))-datetime.fromisoformat(log[k]['at'])<timedelta(hours=1): out['posts'][k]={'waiting':'first count not in yet'}; continue   # zeros from the moment of posting are not real
                     m={x['type']:x['value'] for x in n.get('metrics') or []}; out['posts'][k]={a:int(m[b]) for a,b in (('views','views'),('likes','reactions'),('comments','comments'),('shares','shares')) if m.get(b) is not None}|{'updated':n.get('metricsUpdatedAt')}
         except Exception as e: out['tiktok_error']=str(e)[:200]
-    out['v']=3
+    out['v']=4
     return out
 def fresh(f,hours,now):
     try: return now-datetime.fromisoformat(json.load(open(f))['checked'])<timedelta(hours=hours)
     except Exception: return False
 def run():
-    now=datetime.now(timezone.utc); a,b=fresh('trends.json',5.5,now),(fresh('stats.json',3,now) and json.load(open('stats.json')).get('v')==3)
+    now=datetime.now(timezone.utc); a,b=fresh('trends.json',5.5,now),(fresh('stats.json',3,now) and json.load(open('stats.json')).get('v')==4)
     if a and b: return
     h={'Authorization':'Bearer '+token()}; done=[]
     for skip,f,fn in((a,'trends.json',trends),(b,'stats.json',own)):
