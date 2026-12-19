@@ -1,0 +1,78 @@
+"""MarsMarket Poster. Posts queued videos to YouTube, Instagram and Threads through their official APIs. No extra packages needed.
+queue.json : [{"id","page","app","file","title","text","at"}]   at = ISO time with zone
+pages.json : {"base":"https://USER.github.io/REPO/","pages":{"things":{"youtube":"@handle","instagram":"handle","threads":"handle"}}}
+Keys come only from GitHub secrets, e.g. YT_THINGS, IG_THINGS, TH_THINGS, YT_CLIENT_ID, YT_CLIENT_SECRET. Never put keys in these files."""
+import json,os,sys,time,subprocess,urllib.request,urllib.parse,urllib.error
+from datetime import datetime,timezone,timedelta
+K=json.loads(os.environ.get('ALL_SECRETS') or '{}'); DRY='--dry' in sys.argv
+B=lambda n,d:os.environ.get(n,d)
+YT=B('YT_URL','https://www.googleapis.com'); YA=B('YA_URL','https://oauth2.googleapis.com'); IG=B('IG_URL','https://graph.instagram.com'); TH=B('TH_URL','https://graph.threads.net/v1.0')
+WAIT=float(B('WAIT','10'))
+class Stop(Exception): pass
+def call(url,data=None,head=None,method=None,raw=False):
+    if isinstance(data,dict): data=urllib.parse.urlencode(data).encode()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url,data,head or {},method=method),timeout=300) as r:
+            return r if raw else json.loads(r.read() or b'{}')
+    except urllib.error.HTTPError as e: raise Stop(f'{e.code} '+e.read().decode('utf8','replace')[:300])
+    except (urllib.error.URLError,TimeoutError) as e: raise Stop(f'network: {e}')
+def key(n):
+    if not K.get(n): raise Stop(f'missing secret {n}')
+    return K[n].strip()
+same=lambda a,b:(a or '').lstrip('@').lower()==(b or '').lstrip('@').lower()!=''
+def youtube(q,handle,_):
+    t=call(YA+'/token',{'client_id':key('YT_CLIENT_ID'),'client_secret':key('YT_CLIENT_SECRET'),'refresh_token':key('YT_'+q['page'].upper()),'grant_type':'refresh_token'})['access_token']; h={'Authorization':'Bearer '+t}
+    me=call(YT+'/youtube/v3/channels?part=snippet&mine=true',head=h).get('items') or [{}]; got=me[0].get('snippet',{}).get('customUrl')
+    if not same(got,handle): raise Stop(f'wrong channel: key opens {got}, expected {handle}')
+    body=json.dumps({'snippet':{'title':q['title'][:100],'description':q['text'],'categoryId':'27'},'status':{'privacyStatus':'public','selfDeclaredMadeForKids':False}}).encode(); data=open(q['file'],'rb').read()
+    r=call(YT+'/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',body,{**h,'Content-Type':'application/json; charset=UTF-8','X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(len(data))},'POST',raw=True)
+    yield 'ready'
+    v=call(r.headers['Location'],data,{**h,'Content-Type':'video/mp4'},'PUT'); p=v.get('status',{}).get('privacyStatus')
+    yield {'link':'https://youtube.com/shorts/'+v['id'],'note':'' if p=='public' else f'YouTube set it to {p}'}
+def meta(base,pre,make,publish,field):
+    def go(q,handle,url):
+        t=key(pre+q['page'].upper()); me=call(f'{base}/me?fields=id,username&access_token='+urllib.parse.quote(t))
+        if not same(me.get('username'),handle): raise Stop(f"wrong account: key opens {me.get('username')}, expected {handle}")
+        u=me.get('user_id') or me['id']; c=call(f'{base}/{u}/{make}',{'media_type':'REELS' if pre=='IG_' else 'VIDEO','video_url':url,('caption' if pre=='IG_' else 'text'):q['text'],'access_token':t})['id']
+        for _ in range(40):
+            s=call(f'{base}/{c}?fields={field}&access_token='+urllib.parse.quote(t)).get(field)
+            if s=='FINISHED': break
+            if s in('ERROR','EXPIRED'): raise Stop(f'video rejected: {s}')
+            time.sleep(WAIT)
+        else: raise Stop('video took too long to process')
+        yield 'ready'
+        m=call(f'{base}/{u}/{publish}',{'creation_id':c,'access_token':t})['id']
+        try: link=call(f'{base}/{m}?fields=permalink&access_token='+urllib.parse.quote(t)).get('permalink','')
+        except Stop: link=''
+        yield {'link':link,'note':''}
+    return go
+SEND={'youtube':youtube,'instagram':meta(IG,'IG_','media','media_publish','status_code'),'threads':meta(TH,'TH_','threads','threads_publish','status')}
+def save(log):
+    json.dump(log,open('log.json','w'),indent=1)
+    if os.environ.get('GITHUB_ACTIONS'):
+        for c in(['git','add','log.json'],['git','commit','-qm','posting log'],['git','pull','-q','--rebase'],['git','push','-q']): subprocess.run(c,check=c[1]!='commit')
+def main():
+    queue=json.load(open('queue.json')); P=json.load(open('pages.json')); log=json.load(open('log.json')) if os.path.exists('log.json') else {}; now=datetime.now(timezone.utc); used={}
+    for k,v in log.items():
+        if v['state'] in('posted','sending'): used[(v['page'],v['app'],v['at'][:10])]=used.get((v['page'],v['app'],v['at'][:10]),0)+1
+        if v['state']=='sending': v['state']='check'; v['note']='Stopped while sending. Look at the app before trying again.'; save(log)
+    for q in sorted(queue,key=lambda q:q['at']):
+        at=datetime.fromisoformat(q['at']); old=log.get(q['id'],{})
+        if old.get('state') in('posted','check','failed') or at>now: continue
+        e={'page':q['page'],'app':q['app'],'at':now.isoformat(timespec='seconds'),'title':q['title']}; day=(q['page'],q['app'],e['at'][:10])
+        if now-at>timedelta(hours=24): log[q['id']]={**e,'state':'failed','note':'More than a day late, not posted'}; save(log); continue
+        if used.get(day,0)>=3: print('daily limit',q['id']); continue
+        handle=P['pages'].get(q['page'],{}).get(q['app'])
+        try:
+            if not handle: raise Stop('this page has no username in pages.json')
+            if q['app'] not in SEND: raise Stop('this app is not supported here')
+            if not os.path.isfile(q['file']): raise Stop('video file missing')
+            if DRY: print('would post',q['id'],'to',handle); continue
+            g=SEND[q['app']](q,handle,P['base'].rstrip('/')+'/'+q['file']); next(g)
+            log[q['id']]={**e,'state':'sending','note':''}; save(log)   # saved first, so a crash can never cause a double post
+            try: r=next(g); log[q['id']]={**e,'state':'posted',**r}; used[day]=used.get(day,0)+1
+            except Exception as x: log[q['id']]={**e,'state':'check','note':f'Unsure if it went out: {x}'[:300]}
+        except Exception as x:
+            n=old.get('tries',0)+1; log[q['id']]={**e,'state':'failed' if n>=3 else 'retry','tries':n,'note':str(x)[:300]}
+        save(log); print(q['id'],log[q['id']]['state'],log[q['id']].get('note',''))
+if __name__=='__main__': main()
