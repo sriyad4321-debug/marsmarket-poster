@@ -50,11 +50,31 @@ def meta(host,pre,make,publish,field):
         except Stop: link=''
         yield {'link':link,'note':''}
     return go
-SEND={'youtube':youtube,'instagram':meta(IG,'IG_','media','media_publish','status_code'),'threads':meta(TH,'TH_','threads','threads_publish','status')}
+def buffer(query,var):
+    d=call(B('BF_URL','https://api.buffer.com'),json.dumps({'query':query,'variables':var}).encode(),{'Content-Type':'application/json','Authorization':'Bearer '+key('BUFFER_KEY')},'POST')
+    if d.get('errors'): raise Stop('buffer: '+str(d['errors'][0].get('message'))[:200])
+    return d['data']
+def tiktok(q,handle,url):   # through Buffer, an approved TikTok partner
+    found=[c for o in buffer('query{account{organizations{id}}}',{})['account']['organizations'] for c in buffer('query($org:OrganizationId!){channels(input:{organizationId:$org}){id name service isDisconnected isLocked}}',{'org':o['id']})['channels'] if c['service']=='tiktok']
+    ok=[c for c in found if same(c['name'],handle)]
+    if not ok: raise Stop(f"wrong account: Buffer has {[c['name'] for c in found]}, expected {handle}")
+    if ok[0]['isDisconnected'] or ok[0]['isLocked']: raise Stop('TikTok needs reconnecting in Buffer')
+    yield 'ready'
+    r=buffer('mutation($in:CreatePostInput!){createPost(input:$in){__typename ... on PostActionSuccess{post{id}} ... on MutationError{message}}}',{'in':{'channelId':ok[0]['id'],'text':q['text'],'schedulingType':'automatic','mode':'shareNow','assets':[{'video':{'url':url}}],'metadata':{'tiktok':{'isAiGenerated':True}}}})['createPost']
+    if 'post' not in r: raise Stop(f"Buffer refused it: {r.get('message')}")
+    for _ in range(40):
+        p=buffer('query($in:PostInput!){post(input:$in){status externalLink error{message}}}',{'in':{'id':r['post']['id']}})['post']
+        if p['status']=='sent': break
+        if p['status']=='error': raise Stop('TikTok refused it: '+str((p.get('error') or {}).get('message')))
+        time.sleep(WAIT)
+    else: raise Stop('Buffer is still sending it')
+    yield {'link':p.get('externalLink') or '','note':''}
+SEND={'tiktok':tiktok,'youtube':youtube,'instagram':meta(IG,'IG_','media','media_publish','status_code'),'threads':meta(TH,'TH_','threads','threads_publish','status')}
 def save(log):
-    json.dump(log,open('log.json','w'),indent=1)
+    json.dump(log,open('log.json','w'),indent=1); commit(['log.json'],'posting log')
+def commit(files,msg):
     if os.environ.get('GITHUB_ACTIONS'):
-        for c in(['git','add','log.json'],['git','commit','-qm','posting log'],['git','pull','-q','--rebase'],['git','push','-q']): subprocess.run(c,check=c[1]!='commit')
+        for c in(['git','add',*files],['git','commit','-qm',msg],['git','pull','-q','--rebase'],['git','push','-q']): subprocess.run(c,check=c[1]!='commit')
 def main():
     queue=json.load(open('queue.json')); P=json.load(open('pages.json')); IDS.update(P.get('ids',{})); log=json.load(open('log.json')) if os.path.exists('log.json') else {}; now=datetime.now(timezone.utc); used={}
     for k,v in log.items():
@@ -79,4 +99,8 @@ def main():
         except Exception as x:
             n=old.get('tries',0)+1; log[q['id']]={**e,'state':'failed' if n>=3 else 'retry','tries':n,'note':str(x)[:300]}
         save(log); print(q['id'],log[q['id']]['state'],log[q['id']].get('note',''))
-if __name__=='__main__': main()
+if __name__=='__main__':
+    main()
+    if not DRY and '--no-scout' not in sys.argv:
+        try: import scout; scout.run()
+        except Exception as e: print('scout skipped:',str(e)[:200])
