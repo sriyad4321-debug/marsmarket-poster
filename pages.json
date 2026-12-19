@@ -1,1 +1,15 @@
-{"base":"https://sriyad4321-debug.github.io/marsmarket-poster/","pages":{"things":{"youtube":"@Mr.WhyDat","instagram":"mr.whydat","threads":""}}}
+{
+ "base": "https://sriyad4321-debug.github.io/marsmarket-poster/",
+ "pages": {
+  "things": {
+   "youtube": "@Mr.WhyDat",
+   "instagram": "mr.whydat",
+   "threads": ""
+  }
+ },
+ "ids": {
+  "things": {
+   "instagram": "17841412987836603"
+  }
+ }
+}
