@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T21:20:28+00:00",
+ "checked": "2026-12-19T21:50:23+00:00",
  "posts": {
   "window-youtube": {
    "views": 730,
@@ -10,15 +10,11 @@
   "jeans-instagram": {
    "likes": 0,
    "comments": 0,
-   "views_error": "400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ak6ucf0dCg8uQM7mcNw2RKg\"}}"
+   "views": 167
   },
   "jeans-tiktok": {
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "updated": "2026-12-19T18:22:44.229Z"
+   "waiting": "first count not in yet"
   }
  },
- "v": 2
+ "v": 3
 }
