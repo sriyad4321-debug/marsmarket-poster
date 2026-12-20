@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-20T20:43:05+00:00",
+ "checked": "2026-12-20T23:51:33+00:00",
  "posts": {
   "window-youtube": {
    "app": "youtube",
    "video": "window",
    "m": {
-    "hours": 27.6,
+    "hours": 30.7,
     "views": 1171,
     "skip": 61.2,
     "love": 3.4
@@ -24,7 +24,7 @@
    "app": "youtube",
    "video": "cat",
    "m": {
-    "hours": 21.9,
+    "hours": 25.0,
     "views": 1116,
     "skip": 52.0,
     "love": 0.9
@@ -48,10 +48,10 @@
    "app": "youtube",
    "video": "jeans",
    "m": {
-    "hours": 20.3,
-    "views": 2823,
+    "hours": 23.4,
+    "views": 3883,
     "skip": 39.2,
-    "love": 2.1
+    "love": 1.5
    },
    "views_at": {
     "hours": 12,
@@ -66,9 +66,9 @@
      "gap": -0.33
     },
     "love": {
-     "this": 2.1,
-     "middle": 2.5,
-     "gap": 0.14
+     "this": 1.5,
+     "middle": 2.4,
+     "gap": 0.38
     }
    },
    "strong": "skip",
@@ -78,10 +78,10 @@
    "app": "youtube",
    "video": "flamingo",
    "m": {
-    "hours": 19.9,
-    "views": 1080,
+    "hours": 23.0,
+    "views": 1086,
     "skip": 55.9,
-    "love": 1.9
+    "love": 1.8
    },
    "views_at": {
     "hours": 12,
@@ -102,8 +102,8 @@
    "app": "youtube",
    "video": "glass",
    "m": {
-    "hours": 19.4,
-    "views": 989,
+    "hours": 22.5,
+    "views": 992,
     "skip": 61.5,
     "love": 3.0
    },
@@ -127,8 +127,8 @@
    "app": "youtube",
    "video": "space",
    "m": {
-    "hours": 17.8,
-    "views": 1,
+    "hours": 20.9,
+    "views": 2,
     "love": 0.0
    },
    "views_at": {
@@ -144,7 +144,7 @@
    "app": "youtube",
    "video": "bridge",
    "m": {
-    "hours": 17.8,
+    "hours": 20.9,
     "views": 0
    },
    "views_at": {
@@ -160,7 +160,7 @@
    "app": "instagram",
    "video": "bridge",
    "m": {
-    "hours": 17.8,
+    "hours": 20.9,
     "views": 1739,
     "skip": 32.8,
     "watch": 8.91,
@@ -181,7 +181,7 @@
     },
     "kept": {
      "this": 68.8,
-     "middle": 57.8,
+     "middle": 57.7,
      "gap": -0.19
     },
     "love": {
@@ -197,11 +197,11 @@
    "app": "instagram",
    "video": "space",
    "m": {
-    "hours": 17.8,
+    "hours": 20.9,
     "views": 334,
-    "skip": 42.7,
-    "watch": 10.86,
-    "kept": 57.8,
+    "skip": 43.2,
+    "watch": 10.85,
+    "kept": 57.7,
     "love": 0.0
    },
    "views_at": {
@@ -212,13 +212,13 @@
    "level": "below",
    "compare": {
     "skip": {
-     "this": 42.7,
-     "middle": 38.4,
-     "gap": 0.11
+     "this": 43.2,
+     "middle": 38.5,
+     "gap": 0.12
     },
     "kept": {
-     "this": 57.8,
-     "middle": 60.6,
+     "this": 57.7,
+     "middle": 60.9,
      "gap": 0.05
     }
    },
@@ -228,11 +228,11 @@
    "app": "instagram",
    "video": "glass",
    "m": {
-    "hours": 19.4,
-    "views": 692,
-    "skip": 38.4,
-    "watch": 7.96,
-    "kept": 57.5,
+    "hours": 22.5,
+    "views": 694,
+    "skip": 38.5,
+    "watch": 7.94,
+    "kept": 57.4,
     "love": 7.2
    },
    "views_at": {
@@ -243,14 +243,14 @@
    "level": "normal",
    "compare": {
     "skip": {
-     "this": 38.4,
+     "this": 38.5,
      "middle": 38.6,
-     "gap": -0.01
+     "gap": -0.0
     },
     "kept": {
-     "this": 57.5,
-     "middle": 60.6,
-     "gap": 0.05
+     "this": 57.4,
+     "middle": 60.9,
+     "gap": 0.06
     }
    },
    "early": true
@@ -259,11 +259,11 @@
    "app": "instagram",
    "video": "flamingo",
    "m": {
-    "hours": 19.9,
-    "views": 373,
-    "skip": 42.2,
-    "watch": 8.9,
-    "kept": 60.6,
+    "hours": 23.0,
+    "views": 375,
+    "skip": 43.5,
+    "watch": 8.94,
+    "kept": 60.9,
     "love": 2.7
    },
    "views_at": {
@@ -274,23 +274,24 @@
    "level": "below",
    "compare": {
     "skip": {
-     "this": 42.2,
-     "middle": 38.4,
-     "gap": 0.1
+     "this": 43.5,
+     "middle": 38.5,
+     "gap": 0.13
     },
     "kept": {
-     "this": 60.6,
-     "middle": 57.8,
-     "gap": -0.05
+     "this": 60.9,
+     "middle": 57.7,
+     "gap": -0.06
     }
    },
+   "weak": "skip",
    "early": true
   },
   "cat-instagram": {
    "app": "instagram",
    "video": "cat",
    "m": {
-    "hours": 21.9,
+    "hours": 25.0,
     "views": 1441,
     "skip": 38.6,
     "watch": 8.28,
@@ -306,12 +307,12 @@
    "compare": {
     "skip": {
      "this": 38.6,
-     "middle": 38.4,
-     "gap": 0.01
+     "middle": 38.5,
+     "gap": 0.0
     },
     "kept": {
      "this": 65.7,
-     "middle": 57.8,
+     "middle": 57.7,
      "gap": -0.14
     },
     "love": {
@@ -327,7 +328,7 @@
    "app": "instagram",
    "video": "jeans",
    "m": {
-    "hours": 26.9,
+    "hours": 30.1,
     "views": 177,
     "skip": 37.4,
     "watch": 6.78,
@@ -342,8 +343,8 @@
     },
     "kept": {
      "this": 39.2,
-     "middle": 60.6,
-     "gap": 0.35
+     "middle": 60.9,
+     "gap": 0.36
     }
    },
    "weak": "kept",
@@ -353,7 +354,7 @@
    "app": "tiktok",
    "video": "bridge",
    "m": {
-    "hours": 17.8,
+    "hours": 20.9,
     "views": 0
    },
    "compare": {},
@@ -363,7 +364,7 @@
    "app": "tiktok",
    "video": "space",
    "m": {
-    "hours": 17.8,
+    "hours": 20.9,
     "views": 0
    },
    "compare": {},
@@ -373,7 +374,7 @@
    "app": "tiktok",
    "video": "glass",
    "m": {
-    "hours": 19.4,
+    "hours": 22.5,
     "views": 0
    },
    "compare": {},
@@ -383,7 +384,7 @@
    "app": "tiktok",
    "video": "flamingo",
    "m": {
-    "hours": 19.9,
+    "hours": 23.0,
     "views": 0
    },
    "compare": {},
@@ -393,7 +394,7 @@
    "app": "tiktok",
    "video": "cat",
    "m": {
-    "hours": 21.9,
+    "hours": 25.0,
     "views": 0
    },
    "compare": {},
@@ -403,7 +404,7 @@
    "app": "tiktok",
    "video": "jeans",
    "m": {
-    "hours": 26.3,
+    "hours": 29.5,
     "views": 0
    },
    "compare": {},
