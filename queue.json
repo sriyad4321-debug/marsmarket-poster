@@ -324,24 +324,6 @@
   "at": "2026-12-21T17:00:00+00:00"
  },
  {
-  "id": "pyramid-youtube",
-  "page": "lab",
-  "app": "youtube",
-  "file": "v/pyramid.mp4",
-  "title": "How many soccer balls fill the Great Pyramid?",
-  "text": "What should we fill next?\n\n#greatpyramid #egypt #pyramids #soccerball #shorts",
-  "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "pyramid-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/pyramid.mp4",
-  "title": "How many soccer balls fill the Great Pyramid?",
-  "text": "What should we fill next?\n\n#greatpyramid #egypt #pyramids #soccerball #simulation",
-  "at": "2026-12-21T17:00:00+00:00"
- },
- {
   "id": "titanic-youtube",
   "page": "lab",
   "app": "youtube",
@@ -357,6 +339,78 @@
   "file": "v/titanic.mp4",
   "title": "How many soccer balls fit in the Titanic?",
   "text": "What should we fill next?\n\n#titanic #ships #history #soccerball #simulation",
+  "at": "2026-12-21T12:00:00+00:00"
+ },
+ {
+  "id": "building02-nes-tok-whydat-youtube",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/building02_nes_tok.mp4",
+  "title": "Building Cup 2: Bird's Nest v Tokyo Dome",
+  "text": "Who wins the cup?\n\n#birdsnest #tokyodome #beijing #tokyo #shorts",
+  "at": "2026-12-21T12:00:00+00:00"
+ },
+ {
+  "id": "building03-pyr-emp-whydat-youtube",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/building03_pyr_emp.mp4",
+  "title": "Building Cup 3: Great Pyramid v Empire State",
+  "text": "Who wins the cup?\n\n#greatpyramid #empirestatebuilding #egypt #newyork #shorts",
+  "at": "2026-12-21T17:00:00+00:00"
+ },
+ {
+  "id": "ring-youtube",
+  "page": "lab",
+  "app": "youtube",
+  "file": "v/ring.mp4",
+  "title": "1 ball turns into 2,000",
+  "text": "Did you watch to the end?\n\n#bouncingballs #physics #simulation #satisfying #shorts",
+  "at": "2026-12-21T17:00:00+00:00"
+ },
+ {
+  "id": "ring-instagram",
+  "page": "things",
+  "app": "instagram",
+  "file": "v/ring.mp4",
+  "title": "1 ball turns into 2,000",
+  "text": "Did you watch to the end?\n\n#bouncingballs #physics #simulation #satisfying #oddlysatisfying",
+  "at": "2026-12-21T17:00:00+00:00"
+ },
+ {
+  "id": "ring-whydat-youtube",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/ring.mp4",
+  "title": "1 ball turns into 2,000",
+  "text": "Did you watch to the end?\n\n#bouncingballs #physics #simulation #satisfying #shorts",
+  "at": "2026-12-21T17:00:00+00:00"
+ },
+ {
+  "id": "stadium02-met-sol-whydat-youtube",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/stadium02_met_sol.mp4",
+  "title": "Stadium Cup 2: MetLife v Soldier Field",
+  "text": "Who wins the cup?\n\n#metlifestadium #soldierfield #nfl #stadiums #shorts",
+  "at": "2026-12-21T12:00:00+00:00"
+ },
+ {
+  "id": "stadium03-ber-old-whydat-youtube",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/stadium03_ber_old.mp4",
+  "title": "Stadium Cup 3: Bernabéu v Old Trafford",
+  "text": "Who wins the cup?\n\n#bernabeu #oldtrafford #realmadrid #manchesterunited #shorts",
+  "at": "2026-12-21T17:00:00+00:00"
+ },
+ {
+  "id": "titanic-whydat-youtube",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/titanic.mp4",
+  "title": "How many soccer balls fit in the Titanic?",
+  "text": "What should we fill next?\n\n#titanic #ships #history #soccerball #shorts",
   "at": "2026-12-21T12:00:00+00:00"
  }
 ]
