@@ -43,9 +43,12 @@ def run(now):
         for f,bad in(('skip',1),('kept',-1),('love',-1)):
             a=[out[q]['m'][f] for q in mates if out[q]['m'].get(f) is not None and out[q]['m'].get('views',0)>=100]
             if m.get(f) is None or len(a)<3 or m.get('views',0)<100: continue
-            mid=S.median(a); cmp[f]={'this':m[f],'middle':round(mid,1),'gap':round(bad*(m[f]-mid)/max(mid,1),2)}   # above 0 is worse than our middle
-        o['compare']=cmp; worst=max(cmp,key=lambda f:cmp[f]['gap'],default=None); best=min(cmp,key=lambda f:cmp[f]['gap'],default=None)
+            mid=S.median(a)
+            if f=='love' and m['views']*max(mid,m[f])/1000<5: continue   # one or two likes prove nothing
+            cmp[f]={'this':m[f],'middle':round(mid,1),'gap':round(bad*(m[f]-mid)/max(mid,1),2)}   # above 0 is worse than our middle
+        o['compare']=cmp; worst=max((f for f in cmp if f!='love'),key=lambda f:cmp[f]['gap'],default=None); best=min(cmp,key=lambda f:cmp[f]['gap'],default=None)
         if worst and cmp[worst]['gap']>.12: o['weak']=worst
         if best and cmp[best]['gap']<-.12: o['strong']=best
+        if not worst and cmp.get('love',{}).get('gap',0)>.3: o['weak']='love'
         o['early']=m['hours']<48
     json.dump({'checked':now.isoformat(timespec='seconds'),'posts':out},open('why.json','w'),indent=1,ensure_ascii=False); json.dump(H,open('history.json','w')); print('why.json saved',len(out)); return ['why.json','history.json']

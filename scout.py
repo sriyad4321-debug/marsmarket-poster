@@ -55,8 +55,8 @@ def own(h,now):
     log=json.load(open('log.json')); P=json.load(open('pages.json')); out={'checked':now.isoformat(timespec='seconds'),'posts':{}}
     y={v['link'].rsplit('/',1)[-1]:k for k,v in log.items() if v['app']=='youtube' and v['state']=='posted' and v.get('link')}
     if y:
-        for v in M.call(M.YT+'/youtube/v3/videos?'+Q({'part':'statistics,status','id':','.join(list(y)[-50:])}),head=h).get('items',[]):
-            t=v['statistics']; out['posts'][y[v['id']]]={'views':int(t.get('viewCount',0)),'likes':int(t.get('likeCount',0)),'comments':int(t.get('commentCount',0)),'privacy':v['status']['privacyStatus']}
+        for v in M.call(M.YT+'/youtube/v3/videos?'+Q({'part':'statistics,status,contentDetails','id':','.join(list(y)[-50:])}),head=h).get('items',[]):
+            t=v['statistics']; out['posts'][y[v['id']]]={'views':int(t.get('viewCount',0)),'likes':int(t.get('likeCount',0)),'comments':int(t.get('commentCount',0)),'privacy':v['status']['privacyStatus'],'upload':v['status'].get('uploadStatus'),**{a:v['status'][a] for a in('rejectionReason','failureReason') if v['status'].get(a)},**({'blocked':v['contentDetails']['regionRestriction']} if v['contentDetails'].get('regionRestriction') else {})}
     links={v['link']:k for k,v in log.items() if v['app']=='instagram' and v.get('link')}
     for page,i in P.get('ids',{}).items():
         try:
@@ -88,7 +88,7 @@ def own(h,now):
         except Exception as e: out['tiktok_error']=str(e)[:200]
     try: analytics(h,log,out)
     except Exception as e: out['youtube_watch_error']=re.sub(r'ya29\S+','',str(e))[:260]
-    out['v']=5
+    out['v']=6
     return out
 def analytics(h,log,out):
     """How long people keep watching on YouTube. Needs the read-only analytics permission. Google fills this in a day or more later."""
@@ -105,7 +105,7 @@ def fresh(f,hours,now):
     except Exception: return False
 def run():
     now=datetime.now(timezone.utc); h={'Authorization':'Bearer '+token()}; done=[]
-    old=fresh('stats.json',.9,now) and json.load(open('stats.json')).get('v')==5
+    old=fresh('stats.json',.9,now) and json.load(open('stats.json')).get('v')==6
     for skip,f,fn in((fresh('trends.json',.9,now),'trends.json',market),(old,'stats.json',own)):
         if skip: continue
         try: r=fn(h,now); json.dump(r,open(f,'w'),indent=1,ensure_ascii=False); done.append(f); print(f,'saved',r.get('videos_compared',len(r.get('posts',[]))),r.get('errors',''))
