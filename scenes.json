@@ -1,0 +1,267 @@
+{
+ "flamingo": {
+  "seconds": 14.69,
+  "scenes": [
+   [
+    0,
+    "This is a baby flamingo. Wait, not pink?"
+   ],
+   [
+    2.74,
+    "They hatch gray or white."
+   ],
+   [
+    4.27,
+    "Then they eat shrimp and algae, packed with color."
+   ],
+   [
+    6.79,
+    "Over a few years, that color fills their feathers."
+   ],
+   [
+    9.43,
+    "Stop eating it, and the pink fades."
+   ],
+   [
+    11.5,
+    "Bro tried one shrimp. Nothing happened."
+   ]
+  ]
+ },
+ "keys": {
+  "seconds": 12.31,
+  "scenes": [
+   [
+    0,
+    "Close your eyes and find F and J."
+   ],
+   [
+    2.33,
+    "Feel the two bumps?"
+   ],
+   [
+    3.64,
+    "They show your pointer fingers where to sit."
+   ],
+   [
+    5.8,
+    "So you can type without looking down."
+   ],
+   [
+    7.88,
+    "Many number pads hide one more, on the 5."
+   ],
+   [
+    10.36,
+    "Did you know that one?"
+   ]
+  ]
+ },
+ "pen": {
+  "seconds": 12.38,
+  "scenes": [
+   [
+    0,
+    "Be honest, you chew these."
+   ],
+   [
+    1.75,
+    "If one gets stuck in your throat,"
+   ],
+   [
+    3.35,
+    "this tiny hole helps some air get past."
+   ],
+   [
+    5.6,
+    "There is even a world safety rule for it."
+   ],
+   [
+    7.84,
+    "It lowers the risk. It is not magic."
+   ],
+   [
+    10.32,
+    "So spit it out, bro!"
+   ]
+  ]
+ },
+ "bridge": {
+  "seconds": 12.96,
+  "scenes": [
+   [
+    0,
+    "Why does this bridge have teeth?"
+   ],
+   [
+    1.78,
+    "Because bridges grow in the heat."
+   ],
+   [
+    3.64,
+    "With no gap, they can buckle and crack."
+   ],
+   [
+    5.88,
+    "So when it's hot, the teeth slide together."
+   ],
+   [
+    8.25,
+    "When it's cold, they slide apart."
+   ],
+   [
+    10.13,
+    "It's just a bridge with room to stretch."
+   ]
+  ]
+ },
+ "golf": {
+  "seconds": 12.87,
+  "scenes": [
+   [
+    0,
+    "He hit a perfectly smooth golf ball."
+   ],
+   [
+    2.22,
+    "It flew about half as far."
+   ],
+   [
+    3.84,
+    "Now the one full of dents. Gone!"
+   ],
+   [
+    5.82,
+    "Dents help air hug the ball, so less drags it back."
+   ],
+   [
+    8.68,
+    "Golfers noticed it because their old, beat up balls flew farther!"
+   ]
+  ]
+ },
+ "space": {
+  "seconds": 18.79,
+  "scenes": [
+   [
+    0,
+    "He thinks there is no gravity up here."
+   ],
+   [
+    2.56,
+    "Wrong! It's about 90 percent as strong as on the ground."
+   ],
+   [
+    6.54,
+    "So why is he floating? He's falling!"
+   ],
+   [
+    9.45,
+    "His space station is falling too, just as fast."
+   ],
+   [
+    12.66,
+    "But it's going sideways so fast, it keeps missing the Earth."
+   ],
+   [
+    16.11,
+    "So he falls all day long."
+   ]
+  ]
+ },
+ "glass": {
+  "seconds": 13.84,
+  "scenes": [
+   [
+    0,
+    "Ranking the most satisfying glass breaks."
+   ],
+   [
+    2.37,
+    "Number 3, a wine glass. Sharp shards. Ouch."
+   ],
+   [
+    5.11,
+    "Number 2, a windshield. It cracks, but a plastic layer holds it."
+   ],
+   [
+    8.54,
+    "Number 1, car side windows. They crumble into tiny cubes!"
+   ],
+   [
+    11.79,
+    "Would you rank them the same?"
+   ]
+  ]
+ },
+ "cat": {
+  "seconds": 12.61,
+  "scenes": [
+   [
+    0,
+    "Bro versus cat. Who lands better?"
+   ],
+   [
+    2.34,
+    "Bro lands on his face."
+   ],
+   [
+    3.8,
+    "The cat twists its front half first."
+   ],
+   [
+    5.72,
+    "Then the back half follows."
+   ],
+   [
+    7.2,
+    "Feet first, almost every time!"
+   ],
+   [
+    9.04,
+    "Its bendy spine does the trick. Please don't test it!"
+   ]
+  ]
+ },
+ "jeans": {
+  "seconds": 15.6,
+  "scenes": [
+   [
+    0,
+    "Bro got his finger stuck in the tiny pocket."
+   ],
+   [
+    2.63,
+    "It is not for fingers, or coins."
+   ],
+   [
+    4.67,
+    "It was made for a pocket watch!"
+   ],
+   [
+    6.48,
+    "Levi's says that was always the plan."
+   ],
+   [
+    8.69,
+    "The first jeans had only 4 pockets, and this was one of them."
+   ],
+   [
+    11.99,
+    "Wristwatches took over. The pocket never left."
+   ]
+  ]
+ },
+ "window": {
+  "seconds": 23.5,
+  "scenes": []
+ },
+ "jeans-instagram": {
+  "seconds": 17.28,
+  "scenes": []
+ },
+ "jeans-tiktok": {
+  "seconds": 17.28,
+  "scenes": []
+ }
+}
