@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T06:00:53+00:00",
+ "checked": "2026-12-20T09:02:25+00:00",
  "posts": {
   "window-youtube": {
    "views": 1177,
@@ -8,25 +8,25 @@
    "privacy": "public"
   },
   "cat-youtube": {
-   "views": 1100,
+   "views": 1074,
    "likes": 1,
    "comments": 0,
    "privacy": "public"
   },
   "jeans-youtube": {
-   "views": 766,
-   "likes": 5,
+   "views": 1166,
+   "likes": 4,
    "comments": 0,
    "privacy": "public"
   },
   "flamingo-youtube": {
-   "views": 658,
+   "views": 924,
    "likes": 2,
    "comments": 0,
    "privacy": "public"
   },
   "glass-youtube": {
-   "views": 608,
+   "views": 990,
    "likes": 3,
    "comments": 0,
    "privacy": "public"
@@ -44,34 +44,70 @@
    "privacy": "public"
   },
   "bridge-instagram": {
-   "likes": 6,
+   "likes": 7,
    "comments": 0,
-   "views": 1725
+   "views": 1726,
+   "reach": 1152,
+   "watch_raw": 8908,
+   "skip_rate": 32.8,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
   },
   "space-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 273
+   "views": 311,
+   "reach": 223,
+   "watch_raw": 9809,
+   "skip_rate": 42.4,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
   },
   "glass-instagram": {
    "likes": 5,
    "comments": 0,
-   "views": 645
+   "views": 676,
+   "reach": 509,
+   "watch_raw": 8083,
+   "skip_rate": 38,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
   },
   "flamingo-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 300
+   "views": 316,
+   "reach": 219,
+   "watch_raw": 9031,
+   "skip_rate": 45.7,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
   },
   "cat-instagram": {
    "likes": 18,
    "comments": 0,
-   "views": 1438
+   "views": 1438,
+   "reach": 1009,
+   "watch_raw": 8290,
+   "skip_rate": 38.5,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
   },
   "jeans-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 173
+   "views": 176,
+   "reach": 152,
+   "watch_raw": 6821,
+   "skip_rate": 37,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
   },
   "bridge-tiktok": {
    "waiting": "first count not in yet"
@@ -95,5 +131,6 @@
  "instagram_can_post": {
   "things": true
  },
- "v": 4
+ "youtube_watch_error": "403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 758339711122 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=",
+ "v": 5
 }
