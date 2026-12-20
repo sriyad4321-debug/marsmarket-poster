@@ -1,44 +1,86 @@
 {
- "checked": "2026-12-20T00:54:32+00:00",
+ "checked": "2026-12-20T06:00:53+00:00",
  "posts": {
   "window-youtube": {
-   "views": 882,
+   "views": 1177,
    "likes": 4,
    "comments": 0,
    "privacy": "public"
   },
   "cat-youtube": {
-   "views": 555,
+   "views": 1100,
    "likes": 1,
    "comments": 0,
    "privacy": "public"
   },
   "jeans-youtube": {
-   "views": 291,
-   "likes": 2,
+   "views": 766,
+   "likes": 5,
    "comments": 0,
    "privacy": "public"
   },
   "flamingo-youtube": {
+   "views": 658,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public"
+  },
+  "glass-youtube": {
+   "views": 608,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public"
+  },
+  "space-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public"
   },
-  "flamingo-instagram": {
+  "bridge-youtube": {
+   "views": 0,
    "likes": 0,
    "comments": 0,
-   "views": 0
+   "privacy": "public"
+  },
+  "bridge-instagram": {
+   "likes": 6,
+   "comments": 0,
+   "views": 1725
+  },
+  "space-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 273
+  },
+  "glass-instagram": {
+   "likes": 5,
+   "comments": 0,
+   "views": 645
+  },
+  "flamingo-instagram": {
+   "likes": 1,
+   "comments": 0,
+   "views": 300
   },
   "cat-instagram": {
-   "likes": 12,
+   "likes": 18,
    "comments": 0,
-   "views": 966
+   "views": 1438
   },
   "jeans-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 172
+   "views": 173
+  },
+  "bridge-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "space-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "glass-tiktok": {
+   "waiting": "first count not in yet"
   },
   "flamingo-tiktok": {
    "waiting": "first count not in yet"
