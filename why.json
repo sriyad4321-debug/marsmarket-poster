@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T09:02:25+00:00",
+ "checked": "2026-12-20T09:03:39+00:00",
  "posts": {
   "window-youtube": {
    "app": "youtube",
@@ -9,14 +9,7 @@
     "views": 1177,
     "love": 3.4
    },
-   "compare": {
-    "love": {
-     "this": 3.4,
-     "middle": 2.6,
-     "gap": -0.31
-    }
-   },
-   "strong": "love",
+   "compare": {},
    "early": true
   },
   "cat-youtube": {
@@ -24,17 +17,10 @@
    "video": "cat",
    "m": {
     "hours": 10.2,
-    "views": 1074,
+    "views": 1104,
     "love": 0.9
    },
-   "compare": {
-    "love": {
-     "this": 0.9,
-     "middle": 3.2,
-     "gap": 0.72
-    }
-   },
-   "weak": "love",
+   "compare": {},
    "early": true
   },
   "jeans-youtube": {
@@ -45,14 +31,7 @@
     "views": 1166,
     "love": 3.4
    },
-   "compare": {
-    "love": {
-     "this": 3.4,
-     "middle": 2.6,
-     "gap": -0.31
-    }
-   },
-   "strong": "love",
+   "compare": {},
    "early": true
   },
   "flamingo-youtube": {
@@ -63,14 +42,7 @@
     "views": 924,
     "love": 2.2
    },
-   "compare": {
-    "love": {
-     "this": 2.2,
-     "middle": 3.2,
-     "gap": 0.31
-    }
-   },
-   "weak": "love",
+   "compare": {},
    "early": true
   },
   "glass-youtube": {
@@ -81,13 +53,7 @@
     "views": 990,
     "love": 3.0
    },
-   "compare": {
-    "love": {
-     "this": 3.0,
-     "middle": 2.8,
-     "gap": -0.07
-    }
-   },
+   "compare": {},
    "early": true
   },
   "space-youtube": {
@@ -162,14 +128,9 @@
      "this": 52.2,
      "middle": 61.5,
      "gap": 0.15
-    },
-    "love": {
-     "this": 0.0,
-     "middle": 4.1,
-     "gap": 1.0
     }
    },
-   "weak": "love",
+   "weak": "kept",
    "early": true
   },
   "glass-instagram": {
@@ -224,14 +185,9 @@
      "this": 61.5,
      "middle": 58.4,
      "gap": -0.05
-    },
-    "love": {
-     "this": 3.2,
-     "middle": 4.1,
-     "gap": 0.22
     }
    },
-   "weak": "love",
+   "weak": "skip",
    "early": true
   },
   "cat-instagram": {
@@ -269,7 +225,7 @@
    "app": "instagram",
    "video": "jeans",
    "m": {
-    "hours": 15.2,
+    "hours": 15.3,
     "views": 176,
     "skip": 37,
     "watch": 6.82,
@@ -286,14 +242,9 @@
      "this": 39.5,
      "middle": 61.5,
      "gap": 0.36
-    },
-    "love": {
-     "this": 0.0,
-     "middle": 4.1,
-     "gap": 1.0
     }
    },
-   "weak": "love",
+   "weak": "kept",
    "early": true
   }
  }
