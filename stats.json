@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T12:03:19+00:00",
+ "checked": "2026-12-20T13:21:17+00:00",
  "posts": {
   "window-youtube": {
    "views": 1177,
@@ -9,7 +9,7 @@
    "upload": "processed"
   },
   "cat-youtube": {
-   "views": 1115,
+   "views": 1126,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -23,14 +23,14 @@
    "upload": "processed"
   },
   "flamingo-youtube": {
-   "views": 1063,
+   "views": 1066,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "glass-youtube": {
-   "views": 993,
+   "views": 995,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -53,10 +53,10 @@
   "bridge-instagram": {
    "likes": 7,
    "comments": 0,
-   "views": 1730,
-   "reach": 1155,
-   "watch_raw": 8900,
-   "skip_rate": 32.9,
+   "views": 1733,
+   "reach": 1157,
+   "watch_raw": 8904,
+   "skip_rate": 32.8,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -64,10 +64,10 @@
   "space-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 318,
-   "reach": 229,
-   "watch_raw": 9773,
-   "skip_rate": 42.6,
+   "views": 321,
+   "reach": 233,
+   "watch_raw": 9644,
+   "skip_rate": 43.3,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -75,10 +75,10 @@
   "glass-instagram": {
    "likes": 5,
    "comments": 0,
-   "views": 685,
-   "reach": 521,
-   "watch_raw": 7992,
-   "skip_rate": 38.5,
+   "views": 688,
+   "reach": 525,
+   "watch_raw": 7975,
+   "skip_rate": 38.7,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -86,10 +86,10 @@
   "flamingo-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 327,
-   "reach": 228,
-   "watch_raw": 8914,
-   "skip_rate": 45.6,
+   "views": 330,
+   "reach": 231,
+   "watch_raw": 8851,
+   "skip_rate": 45.5,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -138,6 +138,10 @@
  "instagram_can_post": {
   "things": true
  },
- "youtube_watch_error": "403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 758339711122 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=",
- "v": 6
+ "followers": {
+  "youtube": 0,
+  "instagram": 0
+ },
+ "youtube_watch_ok": true,
+ "v": 7
 }
