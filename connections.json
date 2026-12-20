@@ -6,8 +6,8 @@
   "subscribers": "0"
  },
  "lab": {
-  "ok": false,
-  "opens": "@mr.whydat",
+  "ok": true,
+  "opens": "@waitforitlab-m8z",
   "expected": "@WaitForItLab-m8z",
   "subscribers": "0"
  }
