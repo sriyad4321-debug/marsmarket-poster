@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T16:43:14+00:00",
+ "checked": "2026-12-20T20:43:05+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -9,28 +9,28 @@
    "upload": "processed"
   },
   "cat-youtube": {
-   "views": 1126,
+   "views": 1116,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "jeans-youtube": {
-   "views": 1789,
-   "likes": 4,
+   "views": 2823,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "flamingo-youtube": {
-   "views": 1071,
+   "views": 1080,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "glass-youtube": {
-   "views": 984,
+   "views": 989,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -53,10 +53,10 @@
   "bridge-instagram": {
    "likes": 7,
    "comments": 0,
-   "views": 1733,
-   "reach": 1157,
-   "watch_raw": 8897,
-   "skip_rate": 32.9,
+   "views": 1739,
+   "reach": 1161,
+   "watch_raw": 8907,
+   "skip_rate": 32.8,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -64,10 +64,10 @@
   "space-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 329,
-   "reach": 235,
-   "watch_raw": 9608,
-   "skip_rate": 43,
+   "views": 334,
+   "reach": 238,
+   "watch_raw": 10856,
+   "skip_rate": 42.7,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -75,10 +75,10 @@
   "glass-instagram": {
    "likes": 5,
    "comments": 0,
-   "views": 689,
-   "reach": 526,
-   "watch_raw": 7972,
-   "skip_rate": 38.6,
+   "views": 692,
+   "reach": 529,
+   "watch_raw": 7961,
+   "skip_rate": 38.4,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -86,10 +86,10 @@
   "flamingo-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 350,
-   "reach": 239,
-   "watch_raw": 8987,
-   "skip_rate": 43.8,
+   "views": 373,
+   "reach": 254,
+   "watch_raw": 8897,
+   "skip_rate": 42.2,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -97,10 +97,10 @@
   "cat-instagram": {
    "likes": 18,
    "comments": 0,
-   "views": 1440,
-   "reach": 1011,
-   "watch_raw": 8285,
-   "skip_rate": 38.5,
+   "views": 1441,
+   "reach": 1012,
+   "watch_raw": 8278,
+   "skip_rate": 38.6,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -117,22 +117,250 @@
    "reposts": 0
   },
   "bridge-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-20T17:13:54.921Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "space-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-20T17:13:54.921Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "glass-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-20T17:13:54.921Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "flamingo-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-20T17:13:54.922Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "cat-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-20T17:13:54.922Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "jeans-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-20T17:13:54.922Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   }
  },
  "instagram_can_post": {
