@@ -1,16 +1,50 @@
 {
- "checked": "2026-12-19T21:51:01+00:00",
+ "checked": "2026-12-20T00:54:32+00:00",
  "posts": {
   "window-youtube": {
-   "views": 730,
+   "views": 882,
    "likes": 4,
    "comments": 0,
    "privacy": "public"
   },
+  "cat-youtube": {
+   "views": 555,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public"
+  },
+  "jeans-youtube": {
+   "views": 291,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public"
+  },
+  "flamingo-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public"
+  },
+  "flamingo-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 0
+  },
+  "cat-instagram": {
+   "likes": 12,
+   "comments": 0,
+   "views": 966
+  },
   "jeans-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 167
+   "views": 172
+  },
+  "flamingo-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "cat-tiktok": {
+   "waiting": "first count not in yet"
   },
   "jeans-tiktok": {
    "waiting": "first count not in yet"
