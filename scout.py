@@ -86,9 +86,15 @@ def own(h,now):
                     if not u or datetime.fromisoformat(u.replace('Z','+00:00'))-datetime.fromisoformat(log[k]['at'])<timedelta(hours=1): out['posts'][k]={'waiting':'first count not in yet'}; continue   # zeros from the moment of posting are not real
                     m={x['type']:x['value'] for x in n.get('metrics') or []}; out['posts'][k]={a:int(m[b]) for a,b in (('views','views'),('likes','reactions'),('comments','comments'),('shares','shares')) if m.get(b) is not None}|{'updated':n.get('metricsUpdatedAt'),'raw':{x['type']:[x['value'],x.get('unit')] for x in n.get('metrics') or []}}
         except Exception as e: out['tiktok_error']=str(e)[:200]
+    out['followers']={}
+    try: out['followers']['youtube']=int(M.call(M.YT+'/youtube/v3/channels?'+Q({'part':'statistics','mine':'true'}),head=h)['items'][0]['statistics'].get('subscriberCount',0))
+    except Exception as e: print('subscribers not read',str(e)[:120])
+    for page,i in P.get('ids',{}).items():
+        try: t=M.key('IG_'+page.upper()); out['followers']['instagram']=M.call(f"{M.IG if t.startswith('IG') else M.FB}/{i['instagram']}?"+Q({'fields':'followers_count','access_token':t}))['followers_count']
+        except Exception as e: print('followers not read',re.sub(r'access_token=\S+','',str(e))[:120])
     try: analytics(h,log,out)
     except Exception as e: out['youtube_watch_error']=re.sub(r'ya29\S+','',str(e))[:260]
-    out['v']=6
+    out['v']=7
     return out
 def analytics(h,log,out):
     """How long people keep watching on YouTube. Needs the read-only analytics permission. Google fills this in a day or more later."""
@@ -103,14 +109,30 @@ def analytics(h,log,out):
 def fresh(f,hours,now):
     try: return now-datetime.fromisoformat(json.load(open(f))['checked'])<timedelta(hours=hours)
     except Exception: return False
+def totals(st):
+    t={'youtube':None,'instagram':None,'tiktok':None}
+    for k,p in st['posts'].items():
+        a=k.rsplit('-',1)[1]
+        if p.get('views') is not None: t[a]=(t.get(a) or 0)+p['views']
+    return t
+def growth(now):
+    """Total views per app over time, one point per check, for the graph in MarsMarket."""
+    try: g=json.load(open('growth.json'))
+    except Exception: g={'points':[]}
+    st=json.load(open('stats.json')); t=totals(st); g['points'].append([st['checked'][:16]+'Z',t['youtube'],t['instagram'],t['tiktok']]); p=g['points']
+    if len(p)>300:   # keep every point of the last 4 days, then one a day
+        cut=(now-timedelta(days=4)).strftime('%Y-%m-%dT%H:%MZ'); day={x[0][:10]:x for x in p if x[0]<cut}; p=[day[d] for d in sorted(day)]+[x for x in p if x[0]>=cut]
+    g['points']=p; g['followers']=st.get('followers',{}); json.dump(g,open('growth.json','w')); return ['growth.json']
 def run():
     now=datetime.now(timezone.utc); h={'Authorization':'Bearer '+token()}; done=[]
-    old=fresh('stats.json',.9,now) and json.load(open('stats.json')).get('v')==6
+    old=fresh('stats.json',.9,now) and json.load(open('stats.json')).get('v')==7
     for skip,f,fn in((fresh('trends.json',.9,now),'trends.json',market),(old,'stats.json',own)):
         if skip: continue
         try: r=fn(h,now); json.dump(r,open(f,'w'),indent=1,ensure_ascii=False); done.append(f); print(f,'saved',r.get('videos_compared',len(r.get('posts',[]))),r.get('errors',''))
         except Exception as e: print(f,'failed',str(e)[:200])
     if 'stats.json' in done:
+        try: done+=growth(now)
+        except Exception as e: print('growth skipped:',str(e)[:200])
         try: import why; done+=why.run(now)
         except Exception as e: print('why skipped:',str(e)[:200])
     if done: M.commit(done,'market and results check')
