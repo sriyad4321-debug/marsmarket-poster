@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T10:23:58+00:00",
+ "checked": "2026-12-20T12:03:19+00:00",
  "posts": {
   "window-youtube": {
    "views": 1177,
@@ -16,7 +16,7 @@
    "upload": "processed"
   },
   "jeans-youtube": {
-   "views": 1486,
+   "views": 1654,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -53,10 +53,10 @@
   "bridge-instagram": {
    "likes": 7,
    "comments": 0,
-   "views": 1729,
-   "reach": 1154,
-   "watch_raw": 8902,
-   "skip_rate": 32.8,
+   "views": 1730,
+   "reach": 1155,
+   "watch_raw": 8900,
+   "skip_rate": 32.9,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -64,10 +64,10 @@
   "space-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 314,
-   "reach": 226,
-   "watch_raw": 9861,
-   "skip_rate": 42.5,
+   "views": 318,
+   "reach": 229,
+   "watch_raw": 9773,
+   "skip_rate": 42.6,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -75,10 +75,10 @@
   "glass-instagram": {
    "likes": 5,
    "comments": 0,
-   "views": 681,
-   "reach": 516,
-   "watch_raw": 8028,
-   "skip_rate": 38.4,
+   "views": 685,
+   "reach": 521,
+   "watch_raw": 7992,
+   "skip_rate": 38.5,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -86,10 +86,10 @@
   "flamingo-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 323,
-   "reach": 224,
-   "watch_raw": 9021,
-   "skip_rate": 44.9,
+   "views": 327,
+   "reach": 228,
+   "watch_raw": 8914,
+   "skip_rate": 45.6,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -97,8 +97,8 @@
   "cat-instagram": {
    "likes": 18,
    "comments": 0,
-   "views": 1438,
-   "reach": 1009,
+   "views": 1439,
+   "reach": 1010,
    "watch_raw": 8290,
    "skip_rate": 38.5,
    "shares": 0,
