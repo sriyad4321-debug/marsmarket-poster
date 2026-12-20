@@ -13,6 +13,8 @@ def measure(k,p,v,hrs):
     if app=='instagram': w=seconds(p.get('watch_raw'),D); m['skip']=p.get('skip_rate')
     if app=='tiktok' and raw.get('averageTimeWatched',[0])[0]: w=raw['averageTimeWatched'][0]
     if app=='youtube' and p.get('watch'): w=p['watch'].get('averageViewDuration'); e=p['watch'].get('engagedViews'); t=p['watch'].get('views'); m['skip']=round(100*(1-e/t),1) if e is not None and t else None
+    z=L('studio.json',{}).get(k,{})   # read by hand from YouTube Studio or TikTok Studio
+    if z.get('swiped') is not None: m['skip']=z['swiped']
     if w and D: m['watch']=w; m['kept']=round(100*w/D,1)
     m['love']=round(1000*sum(p.get(x) or 0 for x in('likes','comments','shares','saved'))/n,1)
     return {a:b for a,b in m.items() if b is not None}
