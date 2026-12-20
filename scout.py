@@ -123,6 +123,21 @@ def growth(now):
     if len(p)>300:   # keep every point of the last 4 days, then one a day
         cut=(now-timedelta(days=4)).strftime('%Y-%m-%dT%H:%MZ'); day={x[0][:10]:x for x in p if x[0]<cut}; p=[day[d] for d in sorted(day)]+[x for x in p if x[0]>=cut]
     g['points']=p; g['followers']=st.get('followers',{}); json.dump(g,open('growth.json','w')); return ['growth.json']
+def connections(now):
+    """Read only: which channel does each YouTube key open? Writes no keys."""
+    out={}
+    for page,a in P_pages().items():
+        if not a.get('youtube'): continue
+        try:
+            t=token(page.upper()); me=(M.call(M.YT+'/youtube/v3/channels?'+Q({'part':'snippet,statistics','mine':'true'}),head={'Authorization':'Bearer '+t}).get('items') or [{}])[0]; got=me.get('snippet',{}).get('customUrl')
+            out[page]={'ok':M.same(got,a['youtube']),'opens':got,'expected':a['youtube'],'subscribers':me.get('statistics',{}).get('subscriberCount')}
+        except Exception as e: out[page]={'ok':False,'expected':a['youtube'],'problem':re.sub(r'\S{40,}','...',str(e))[:160]}
+    try: old=json.load(open('connections.json'))
+    except Exception: old=None
+    print('connections',out)
+    if out!=old: json.dump(out,open('connections.json','w'),indent=1); return ['connections.json']
+    return []
+def P_pages(): return json.load(open('pages.json'))['pages']
 def run():
     now=datetime.now(timezone.utc); h={'Authorization':'Bearer '+token()}; done=[]
     old=fresh('stats.json',.9,now) and json.load(open('stats.json')).get('v')==7
@@ -135,4 +150,6 @@ def run():
         except Exception as e: print('growth skipped:',str(e)[:200])
         try: import why; done+=why.run(now)
         except Exception as e: print('why skipped:',str(e)[:200])
+    try: done+=connections(now)
+    except Exception as e: print('connections skipped',str(e)[:120])
     if done: M.commit(done,'market and results check')
