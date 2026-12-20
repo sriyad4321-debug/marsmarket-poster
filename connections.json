@@ -1,0 +1,14 @@
+{
+ "things": {
+  "ok": true,
+  "opens": "@mr.whydat",
+  "expected": "@Mr.WhyDat",
+  "subscribers": "0"
+ },
+ "lab": {
+  "ok": false,
+  "opens": "@mr.whydat",
+  "expected": "@WaitForItLab-m8z",
+  "subscribers": "0"
+ }
+}

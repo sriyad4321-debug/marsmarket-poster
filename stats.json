@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-20T13:21:17+00:00",
+ "checked": "2026-12-20T16:43:14+00:00",
  "posts": {
   "window-youtube": {
-   "views": 1177,
+   "views": 1171,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -16,28 +16,28 @@
    "upload": "processed"
   },
   "jeans-youtube": {
-   "views": 1654,
+   "views": 1789,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "flamingo-youtube": {
-   "views": 1066,
+   "views": 1071,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "glass-youtube": {
-   "views": 995,
+   "views": 984,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "space-youtube": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -55,8 +55,8 @@
    "comments": 0,
    "views": 1733,
    "reach": 1157,
-   "watch_raw": 8904,
-   "skip_rate": 32.8,
+   "watch_raw": 8897,
+   "skip_rate": 32.9,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -64,10 +64,10 @@
   "space-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 321,
-   "reach": 233,
-   "watch_raw": 9644,
-   "skip_rate": 43.3,
+   "views": 329,
+   "reach": 235,
+   "watch_raw": 9608,
+   "skip_rate": 43,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -75,10 +75,10 @@
   "glass-instagram": {
    "likes": 5,
    "comments": 0,
-   "views": 688,
-   "reach": 525,
-   "watch_raw": 7975,
-   "skip_rate": 38.7,
+   "views": 689,
+   "reach": 526,
+   "watch_raw": 7972,
+   "skip_rate": 38.6,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -86,10 +86,10 @@
   "flamingo-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 330,
-   "reach": 231,
-   "watch_raw": 8851,
-   "skip_rate": 45.5,
+   "views": 350,
+   "reach": 239,
+   "watch_raw": 8987,
+   "skip_rate": 43.8,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -97,9 +97,9 @@
   "cat-instagram": {
    "likes": 18,
    "comments": 0,
-   "views": 1439,
-   "reach": 1010,
-   "watch_raw": 8290,
+   "views": 1440,
+   "reach": 1011,
+   "watch_raw": 8285,
    "skip_rate": 38.5,
    "shares": 0,
    "saved": 0,
@@ -108,10 +108,10 @@
   "jeans-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 176,
-   "reach": 152,
-   "watch_raw": 6821,
-   "skip_rate": 37,
+   "views": 177,
+   "reach": 153,
+   "watch_raw": 6780,
+   "skip_rate": 37.4,
    "shares": 0,
    "saved": 0,
    "reposts": 0
