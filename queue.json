@@ -18,15 +18,6 @@
   "at": "2026-12-19T19:00:00-05:00"
  },
  {
-  "id": "golf-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/golf.mp4",
-  "title": "He hit a smooth golf ball and regretted it 💀",
-  "text": "The smooth one flew about half as far. Did you know why they have dents?\n\n#golf #golfball #physics #howthingswork #shorts",
-  "at": "2026-12-20T19:00:00-05:00"
- },
- {
   "id": "pen-youtube",
   "page": "things",
   "app": "youtube",
@@ -52,15 +43,6 @@
   "title": "The pocket that was never for coins",
   "text": "It was never for coins. What do you keep in yours?\n\n#jeans #denim #fashionhistory #howthingswork",
   "at": "2026-12-19T17:47:03+00:00"
- },
- {
-  "id": "golf-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/golf.mp4",
-  "title": "He hit a smooth golf ball and regretted it 💀",
-  "text": "The smooth one flew about half as far. Did you know why they have dents?\n\n#golf #golfball #physics #howthingswork #reels",
-  "at": "2026-12-20T19:30:00-05:00"
  },
  {
   "id": "pen-instagram",
@@ -258,6 +240,24 @@
   "file": "v/building01_vab_col.mp4",
   "title": "Building Cup 1: NASA building v Colosseum",
   "text": "Who wins the cup?\n\n#buildings #satisfying #simulation #howmany #shorts",
+  "at": "2026-12-20T19:00:00-05:00"
+ },
+ {
+  "id": "canyon-youtube",
+  "page": "lab",
+  "app": "youtube",
+  "file": "v/canyon.mp4",
+  "title": "How many soccer balls fill the Grand Canyon?",
+  "text": "Guess before it is full. How close were you?\n\n#satisfying #simulation #soccer #guess #shorts",
+  "at": "2026-12-20T19:00:00-05:00"
+ },
+ {
+  "id": "ring-youtube",
+  "page": "lab",
+  "app": "youtube",
+  "file": "v/ring.mp4",
+  "title": "1 ball turns into 2,000",
+  "text": "Did you watch to the end?\n\n#satisfying #simulation #balls #oddlysatisfying #shorts",
   "at": "2026-12-21T19:00:00-05:00"
  }
 ]
