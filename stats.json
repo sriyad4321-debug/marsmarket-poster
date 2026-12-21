@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T23:51:33+00:00",
+ "checked": "2026-12-21T01:33:19+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -16,21 +16,21 @@
    "upload": "processed"
   },
   "jeans-youtube": {
-   "views": 3883,
+   "views": 4186,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "flamingo-youtube": {
-   "views": 1086,
+   "views": 1089,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "glass-youtube": {
-   "views": 992,
+   "views": 997,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -44,11 +44,86 @@
    "upload": "processed"
   },
   "bridge-youtube": {
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "stadium01-youtube": {
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "building01-youtube": {
+   "views": 9,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "canyon-youtube": {
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "stadium01-whydat-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
+  },
+  "building01-whydat-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "canyon-whydat-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "stadium01-wem-cam-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 0,
+   "reach": 0,
+   "watch_raw": 0,
+   "skip_rate": 0,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
+  },
+  "canyon-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 0,
+   "reach": 0,
+   "watch_raw": 0,
+   "skip_rate": 0,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
+  },
+  "building01-vab-col-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 0,
+   "reach": 0,
+   "watch_raw": 0,
+   "skip_rate": 0,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
   },
   "bridge-instagram": {
    "likes": 7,
@@ -64,10 +139,10 @@
   "space-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 334,
+   "views": 335,
    "reach": 240,
    "watch_raw": 10854,
-   "skip_rate": 43.2,
+   "skip_rate": 43,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -75,10 +150,10 @@
   "glass-instagram": {
    "likes": 5,
    "comments": 0,
-   "views": 694,
-   "reach": 530,
-   "watch_raw": 7940,
-   "skip_rate": 38.5,
+   "views": 696,
+   "reach": 531,
+   "watch_raw": 7936,
+   "skip_rate": 38.6,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -86,10 +161,10 @@
   "flamingo-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 375,
-   "reach": 261,
-   "watch_raw": 8943,
-   "skip_rate": 43.5,
+   "views": 376,
+   "reach": 262,
+   "watch_raw": 8962,
+   "skip_rate": 43.3,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -115,6 +190,15 @@
    "shares": 0,
    "saved": 0,
    "reposts": 0
+  },
+  "stadium01-wem-cam-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "canyon-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "building01-vab-col-tiktok": {
+   "waiting": "first count not in yet"
   },
   "bridge-tiktok": {
    "views": 0,
