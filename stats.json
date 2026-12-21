@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T12:32:13+00:00",
+ "checked": "2026-12-21T13:30:09+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -16,7 +16,7 @@
    "upload": "processed"
   },
   "jeans-youtube": {
-   "views": 4454,
+   "views": 4461,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -30,7 +30,7 @@
    "upload": "processed"
   },
   "glass-youtube": {
-   "views": 1000,
+   "views": 1002,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -97,40 +97,40 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "titanic-whydat-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "titanic-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 0,
-   "reach": 0,
-   "watch_raw": 0,
-   "skip_rate": 0,
+   "views": 143,
+   "reach": 79,
+   "watch_raw": 7812,
+   "skip_rate": 20.5,
    "shares": 0,
    "saved": 0,
    "reposts": 0
   },
   "stadium02-met-sol-instagram": {
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
-   "views": 0,
-   "reach": 0,
-   "watch_raw": 0,
-   "skip_rate": 0,
+   "views": 142,
+   "reach": 123,
+   "watch_raw": 8292,
+   "skip_rate": 28.1,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -138,10 +138,10 @@
   "building02-nes-tok-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 0,
-   "reach": 0,
-   "watch_raw": 0,
-   "skip_rate": 0,
+   "views": 140,
+   "reach": 120,
+   "watch_raw": 9471,
+   "skip_rate": 29.8,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -149,10 +149,10 @@
   "stadium01-wem-cam-instagram": {
    "likes": 6,
    "comments": 0,
-   "views": 1403,
-   "reach": 1168,
-   "watch_raw": 11226,
-   "skip_rate": 30.5,
+   "views": 1407,
+   "reach": 1169,
+   "watch_raw": 11225,
+   "skip_rate": 30.4,
    "shares": 0,
    "saved": 1,
    "reposts": 0
