@@ -28,7 +28,11 @@ def youtube(q,handle,_):
     r=call(YT+'/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',body,{**h,'Content-Type':'application/json; charset=UTF-8','X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(len(data))},'POST',raw=True)
     yield 'ready'
     v=call(r.headers['Location'],data,{**h,'Content-Type':'video/mp4'},'PUT'); p=v.get('status',{}).get('privacyStatus')
-    yield {'link':'https://youtube.com/shorts/'+v['id'],'note':'' if p=='public' else f'YouTube set it to {p}'}
+    note='' if p=='public' else f'YouTube set it to {p}'
+    if q.get('thumb') and os.path.isfile(q['thumb']):   # owner, 2026-12-22: cover image for long videos
+        try: call(YT+'/upload/youtube/v3/thumbnails/set?videoId='+v['id'],open(q['thumb'],'rb').read(),{**h,'Content-Type':'image/jpeg'},'POST')
+        except Exception as x: note=(note+' Cover not set: '+str(x))[:300].strip()
+    yield {'link':('https://youtube.com/watch?v=' if q.get('long') else 'https://youtube.com/shorts/')+v['id'],'note':note}
 def meta(host,pre,make,publish,field):
     def go(q,handle,url):
         t=key(pre+q['page'].upper()); base=host; who='me'
@@ -91,6 +95,8 @@ def main():
         try:
             if not handle: raise Stop('this page has no username in pages.json')
             if q['app'] not in SEND: raise Stop('this app is not supported here')
+            if q.get('src') and not os.path.isfile(q['file']):   # big files live in a GitHub release, fetched only when due
+                os.makedirs(os.path.dirname(q['file']) or '.',exist_ok=True); urllib.request.urlretrieve(q['src'],q['file'])
             if not os.path.isfile(q['file']): raise Stop('video file missing')
             if DRY: print('would post',q['id'],'to',handle); continue
             g=SEND[q['app']](q,handle,P['base'].rstrip('/')+'/'+q['file']); next(g)
