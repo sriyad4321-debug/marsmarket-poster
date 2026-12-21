@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T11:26:20+00:00",
+ "checked": "2026-12-21T12:32:13+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -92,13 +92,67 @@
    "privacy": "public",
    "upload": "processed"
   },
+  "building02-nes-tok-whydat-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "stadium02-met-sol-whydat-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "titanic-whydat-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "titanic-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 0,
+   "reach": 0,
+   "watch_raw": 0,
+   "skip_rate": 0,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
+  },
+  "stadium02-met-sol-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 0,
+   "reach": 0,
+   "watch_raw": 0,
+   "skip_rate": 0,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
+  },
+  "building02-nes-tok-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 0,
+   "reach": 0,
+   "watch_raw": 0,
+   "skip_rate": 0,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
+  },
   "stadium01-wem-cam-instagram": {
    "likes": 6,
    "comments": 0,
-   "views": 1398,
-   "reach": 1162,
-   "watch_raw": 11256,
-   "skip_rate": 30.6,
+   "views": 1403,
+   "reach": 1168,
+   "watch_raw": 11226,
+   "skip_rate": 30.5,
    "shares": 0,
    "saved": 1,
    "reposts": 0
