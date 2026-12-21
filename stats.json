@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T05:24:11+00:00",
+ "checked": "2026-12-21T11:26:20+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -16,7 +16,7 @@
    "upload": "processed"
   },
   "jeans-youtube": {
-   "views": 4434,
+   "views": 4454,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -30,7 +30,7 @@
    "upload": "processed"
   },
   "glass-youtube": {
-   "views": 997,
+   "views": 1000,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -51,21 +51,21 @@
    "upload": "processed"
   },
   "stadium01-youtube": {
-   "views": 658,
+   "views": 887,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "building01-youtube": {
-   "views": 743,
-   "likes": 5,
+   "views": 1488,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "canyon-youtube": {
-   "views": 937,
+   "views": 1816,
    "likes": 9,
    "comments": 1,
    "privacy": "public",
@@ -95,10 +95,10 @@
   "stadium01-wem-cam-instagram": {
    "likes": 6,
    "comments": 0,
-   "views": 1386,
-   "reach": 1154,
-   "watch_raw": 11251,
-   "skip_rate": 30.3,
+   "views": 1398,
+   "reach": 1162,
+   "watch_raw": 11256,
+   "skip_rate": 30.6,
    "shares": 0,
    "saved": 1,
    "reposts": 0
@@ -106,9 +106,9 @@
   "canyon-instagram": {
    "likes": 12,
    "comments": 0,
-   "views": 1551,
-   "reach": 1275,
-   "watch_raw": 13106,
+   "views": 1554,
+   "reach": 1277,
+   "watch_raw": 13120,
    "skip_rate": 18.2,
    "shares": 0,
    "saved": 0,
@@ -128,10 +128,10 @@
   "bridge-instagram": {
    "likes": 7,
    "comments": 0,
-   "views": 1741,
+   "views": 1742,
    "reach": 1162,
-   "watch_raw": 8915,
-   "skip_rate": 32.8,
+   "watch_raw": 8909,
+   "skip_rate": 32.9,
    "shares": 0,
    "saved": 0,
    "reposts": 0
