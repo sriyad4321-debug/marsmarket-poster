@@ -252,30 +252,12 @@
   "at": "2026-12-21T00:00:00+00:00"
  },
  {
-  "id": "building02-nes-tok-youtube",
-  "page": "lab",
-  "app": "youtube",
-  "file": "v/building02_nes_tok.mp4",
-  "title": "Building Cup 2: Bird's Nest v Tokyo Dome",
-  "text": "Who wins the cup?\n\n#birdsnest #tokyodome #beijing #tokyo #shorts",
-  "at": "2026-12-21T12:00:00+00:00"
- },
- {
   "id": "building02-nes-tok-instagram",
   "page": "things",
   "app": "instagram",
   "file": "v/building02_nes_tok.mp4",
   "title": "Building Cup 2: Bird's Nest v Tokyo Dome",
   "text": "Who wins the cup?\n\n#birdsnest #tokyodome #beijing #tokyo #simulation",
-  "at": "2026-12-21T12:00:00+00:00"
- },
- {
-  "id": "stadium02-met-sol-youtube",
-  "page": "lab",
-  "app": "youtube",
-  "file": "v/stadium02_met_sol.mp4",
-  "title": "Stadium Cup 2: MetLife v Soldier Field",
-  "text": "Who wins the cup?\n\n#metlifestadium #soldierfield #nfl #stadiums #shorts",
   "at": "2026-12-21T12:00:00+00:00"
  },
  {
@@ -288,30 +270,12 @@
   "at": "2026-12-21T12:00:00+00:00"
  },
  {
-  "id": "stadium03-ber-old-youtube",
-  "page": "lab",
-  "app": "youtube",
-  "file": "v/stadium03_ber_old.mp4",
-  "title": "Stadium Cup 3: Bernabéu v Old Trafford",
-  "text": "Who wins the cup?\n\n#bernabeu #oldtrafford #realmadrid #manchesterunited #shorts",
-  "at": "2026-12-21T17:00:00+00:00"
- },
- {
   "id": "stadium03-ber-old-instagram",
   "page": "things",
   "app": "instagram",
   "file": "v/stadium03_ber_old.mp4",
   "title": "Stadium Cup 3: Bernabéu v Old Trafford",
   "text": "Who wins the cup?\n\n#bernabeu #oldtrafford #realmadrid #manchesterunited #stadiums",
-  "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "building03-pyr-emp-youtube",
-  "page": "lab",
-  "app": "youtube",
-  "file": "v/building03_pyr_emp.mp4",
-  "title": "Building Cup 3: Great Pyramid v Empire State",
-  "text": "Who wins the cup?\n\n#greatpyramid #empirestatebuilding #egypt #newyork #shorts",
   "at": "2026-12-21T17:00:00+00:00"
  },
  {
@@ -322,15 +286,6 @@
   "title": "Building Cup 3: Great Pyramid v Empire State",
   "text": "Who wins the cup?\n\n#greatpyramid #empirestatebuilding #egypt #newyork #simulation",
   "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "titanic-youtube",
-  "page": "lab",
-  "app": "youtube",
-  "file": "v/titanic.mp4",
-  "title": "How many soccer balls fit in the Titanic?",
-  "text": "What should we fill next?\n\n#titanic #ships #history #soccerball #shorts",
-  "at": "2026-12-21T12:00:00+00:00"
  },
  {
   "id": "titanic-instagram",
@@ -357,15 +312,6 @@
   "file": "v/building03_pyr_emp.mp4",
   "title": "Building Cup 3: Great Pyramid v Empire State",
   "text": "Who wins the cup?\n\n#greatpyramid #empirestatebuilding #egypt #newyork #shorts",
-  "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "ring-youtube",
-  "page": "lab",
-  "app": "youtube",
-  "file": "v/ring.mp4",
-  "title": "1 ball turns into 2,000",
-  "text": "Did you watch to the end?\n\n#bouncingballs #physics #simulation #satisfying #shorts",
   "at": "2026-12-21T17:00:00+00:00"
  },
  {
@@ -411,60 +357,6 @@
   "file": "v/titanic.mp4",
   "title": "How many soccer balls fit in the Titanic?",
   "text": "What should we fill next?\n\n#titanic #ships #history #soccerball #shorts",
-  "at": "2026-12-21T12:00:00+00:00"
- },
- {
-  "id": "building02-nes-tok-tiktok",
-  "page": "things",
-  "app": "tiktok",
-  "file": "v/building02_nes_tok.mp4",
-  "title": "Building Cup 2: Bird's Nest v Tokyo Dome",
-  "text": "Who wins the cup?\n\n#birdsnest #tokyodome #beijing #tokyo #fyp",
-  "at": "2026-12-21T12:00:00+00:00"
- },
- {
-  "id": "building03-pyr-emp-tiktok",
-  "page": "things",
-  "app": "tiktok",
-  "file": "v/building03_pyr_emp.mp4",
-  "title": "Building Cup 3: Great Pyramid v Empire State",
-  "text": "Who wins the cup?\n\n#greatpyramid #empirestatebuilding #egypt #newyork #fyp",
-  "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "ring-tiktok",
-  "page": "things",
-  "app": "tiktok",
-  "file": "v/ring.mp4",
-  "title": "1 ball turns into 2,000",
-  "text": "Did you watch to the end?\n\n#bouncingballs #physics #simulation #satisfying #fyp",
-  "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "stadium02-met-sol-tiktok",
-  "page": "things",
-  "app": "tiktok",
-  "file": "v/stadium02_met_sol.mp4",
-  "title": "Stadium Cup 2: MetLife v Soldier Field",
-  "text": "Who wins the cup?\n\n#metlifestadium #soldierfield #nfl #stadiums #fyp",
-  "at": "2026-12-21T12:00:00+00:00"
- },
- {
-  "id": "stadium03-ber-old-tiktok",
-  "page": "things",
-  "app": "tiktok",
-  "file": "v/stadium03_ber_old.mp4",
-  "title": "Stadium Cup 3: Bernabéu v Old Trafford",
-  "text": "Who wins the cup?\n\n#bernabeu #oldtrafford #realmadrid #manchesterunited #fyp",
-  "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "titanic-tiktok",
-  "page": "things",
-  "app": "tiktok",
-  "file": "v/titanic.mp4",
-  "title": "How many soccer balls fit in the Titanic?",
-  "text": "What should we fill next?\n\n#titanic #ships #history #soccerball #fyp",
   "at": "2026-12-21T12:00:00+00:00"
  },
  {
