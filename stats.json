@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T17:05:06+00:00",
+ "checked": "2026-12-21T18:03:54+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -51,14 +51,14 @@
    "upload": "processed"
   },
   "stadium01-youtube": {
-   "views": 897,
+   "views": 894,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "building01-youtube": {
-   "views": 1492,
+   "views": 1496,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -100,7 +100,7 @@
    "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -128,15 +128,15 @@
    "upload": "processed"
   },
   "phones-youtube": {
-   "views": 470,
+   "views": 678,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evochicken-youtube": {
-   "views": 474,
-   "likes": 5,
+   "views": 652,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -149,15 +149,15 @@
    "upload": "processed"
   },
   "hair-youtube": {
-   "views": 290,
+   "views": 519,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evowhale-youtube": {
-   "views": 288,
-   "likes": 3,
+   "views": 485,
+   "likes": 11,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -170,20 +170,41 @@
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 0,
-   "likes": 0,
+   "views": 242,
+   "likes": 1,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evosnake-youtube": {
+   "views": 277,
+   "likes": 4,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "stadium04-att-sof-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "school-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "uploaded"
   },
-  "catknock-instagram": {
+  "evogiraffe-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "stadium04-att-sof-instagram": {
    "likes": 0,
    "comments": 0,
    "views": 0,
@@ -194,13 +215,24 @@
    "saved": 0,
    "reposts": 0
   },
-  "stadium03-ber-old-instagram": {
+  "catknock-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 134,
-   "reach": 111,
-   "watch_raw": 10902,
-   "skip_rate": 25.7,
+   "views": 105,
+   "reach": 82,
+   "watch_raw": 4389,
+   "skip_rate": 43.2,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
+  },
+  "stadium03-ber-old-instagram": {
+   "likes": 2,
+   "comments": 0,
+   "views": 139,
+   "reach": 117,
+   "watch_raw": 11196,
+   "skip_rate": 25.6,
    "shares": 0,
    "saved": 1,
    "reposts": 0
@@ -208,10 +240,10 @@
   "ring-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 127,
-   "reach": 118,
+   "views": 128,
+   "reach": 119,
    "watch_raw": 6239,
-   "skip_rate": 41,
+   "skip_rate": 40.7,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -219,10 +251,10 @@
   "building03-pyr-emp-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 145,
-   "reach": 121,
-   "watch_raw": 12289,
-   "skip_rate": 24,
+   "views": 147,
+   "reach": 122,
+   "watch_raw": 12198,
+   "skip_rate": 24.6,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -239,12 +271,12 @@
    "reposts": 0
   },
   "stadium02-met-sol-instagram": {
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
-   "views": 171,
-   "reach": 155,
-   "watch_raw": 8800,
-   "skip_rate": 28.6,
+   "views": 178,
+   "reach": 159,
+   "watch_raw": 8749,
+   "skip_rate": 28.9,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -263,10 +295,10 @@
   "stadium01-wem-cam-instagram": {
    "likes": 6,
    "comments": 0,
-   "views": 1422,
-   "reach": 1184,
-   "watch_raw": 11252,
-   "skip_rate": 30.3,
+   "views": 1424,
+   "reach": 1188,
+   "watch_raw": 11243,
+   "skip_rate": 30.4,
    "shares": 0,
    "saved": 1,
    "reposts": 0
