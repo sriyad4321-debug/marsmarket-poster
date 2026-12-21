@@ -423,15 +423,6 @@
   "at": "2026-12-22T12:00:00+00:00"
  },
  {
-  "id": "empire-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/empire.mp4",
-  "title": "How many basketballs fill the Empire State Building?",
-  "text": "How close was your guess?\n\n#empirestatebuilding #newyork #basketball #simulation #satisfying",
-  "at": "2026-12-22T03:00:00+00:00"
- },
- {
   "id": "everywhere-instagram",
   "page": "things",
   "app": "instagram",
@@ -520,24 +511,6 @@
   "title": "Stadium Cup 4: AT&T Stadium v SoFi Stadium",
   "text": "Who wins the cup?\n\n#attstadium #sofistadium #nfl #stadiums #simulation",
   "at": "2026-12-21T18:00:00+00:00"
- },
- {
-  "id": "stadium05-dor-all-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/stadium05_dor_all.mp4",
-  "title": "Stadium Cup 5: Dortmund v Allianz Arena",
-  "text": "Who wins the cup?\n\n#borussiadortmund #allianzarena #bundesliga #stadiums #football",
-  "at": "2026-12-22T00:00:00+00:00"
- },
- {
-  "id": "stadium06-lam-arr-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/stadium06_lam_arr.mp4",
-  "title": "Stadium Cup 6: Lambeau Field v Arrowhead",
-  "text": "Who wins the cup?\n\n#lambeaufield #arrowheadstadium #nfl #stadiums #simulation",
-  "at": "2026-12-22T06:00:00+00:00"
  },
  {
   "id": "stadium07-san-tot-instagram",
@@ -1114,5 +1087,32 @@
   "title": "Who wins? Ghost vs Fire vs Love",
   "text": "Comment your team\n\n#ghost #fire #love #satisfying #fyp",
   "at": "2026-12-22T08:00:00+00:00"
+ },
+ {
+  "id": "battle07-instagram",
+  "page": "things",
+  "app": "instagram",
+  "file": "v/battle07.mp4",
+  "title": "Who wins? Ice vs Forest vs Storm vs Ocean",
+  "text": "Did you guess right?\n\n#ice #forest #storm #satisfying #simulation",
+  "at": "2026-12-22T03:00:00+00:00"
+ },
+ {
+  "id": "battle04-instagram",
+  "page": "things",
+  "app": "instagram",
+  "file": "v/battle04.mp4",
+  "title": "Who wins? King vs Pirate vs Ocean vs Love",
+  "text": "Which one were you?\n\n#king #pirate #ocean #satisfying #simulation",
+  "at": "2026-12-22T00:00:00+00:00"
+ },
+ {
+  "id": "battle10-instagram",
+  "page": "things",
+  "app": "instagram",
+  "file": "v/battle10.mp4",
+  "title": "Who wins? Storm vs Ocean vs Night vs King",
+  "text": "Was it close?\n\n#storm #ocean #night #satisfying #simulation",
+  "at": "2026-12-22T06:00:00+00:00"
  }
 ]
