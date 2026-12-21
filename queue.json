@@ -387,15 +387,6 @@
   "at": "2026-12-21T00:00:00+00:00"
  },
  {
-  "id": "aiegypt-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/aiegypt.mp4",
-  "title": "What if Ancient Egypt had AI?",
-  "text": "Which time should get AI next?\n\n#ancientegypt #pyramids #ai #whatif #shorts",
-  "at": "2026-12-22T10:00:00+00:00"
- },
- {
   "id": "aiegypt-instagram",
   "page": "things",
   "app": "instagram",
@@ -405,15 +396,6 @@
   "at": "2026-12-22T10:00:00+00:00"
  },
  {
-  "id": "aihuman-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/aihuman.mp4",
-  "title": "What if every AI became a human?",
-  "text": "Which AI would you kick out first?\n\n#ai #whatif #flatmates #comedy #shorts",
-  "at": "2026-12-21T19:00:00+00:00"
- },
- {
   "id": "aihuman-instagram",
   "page": "things",
   "app": "instagram",
@@ -421,15 +403,6 @@
   "title": "What if every AI became a human?",
   "text": "Which AI would you kick out first?\n\n#ai #whatif #flatmates #comedy #techhumor",
   "at": "2026-12-21T19:00:00+00:00"
- },
- {
-  "id": "aiteacher-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/aiteacher.mp4",
-  "title": "What if every teacher was an AI?",
-  "text": "Would you want an AI teacher?\n\n#aiteacher #schoollife #whatif #homework #shorts",
-  "at": "2026-12-22T01:00:00+00:00"
  },
  {
   "id": "aiteacher-instagram",
@@ -475,15 +448,6 @@
   "title": "Why do cats knock things off tables?",
   "text": "Has your cat done this to you?\n\n#catsoftiktok #catbehavior #catfacts #catlife #funnycats",
   "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "catreflex-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/catreflex.mp4",
-  "title": "What if you had a cat's reflexes?",
-  "text": "Which cat power would you pick?\n\n#catfacts #catears #whatif #superpowers #shorts",
-  "at": "2026-12-22T08:00:00+00:00"
  },
  {
   "id": "catreflex-instagram",
@@ -585,15 +549,6 @@
   "at": "2026-12-22T14:00:00+00:00"
  },
  {
-  "id": "hair-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/hair.mp4",
-  "title": "What if your hair never stopped growing?",
-  "text": "Where would you even get a haircut?\n\n#hairgrowth #whatif #longhair #haircut #shorts",
-  "at": "2026-12-21T23:00:00+00:00"
- },
- {
   "id": "hair-instagram",
   "page": "things",
   "app": "instagram",
@@ -639,15 +594,6 @@
   "at": "2026-12-22T19:00:00+00:00"
  },
  {
-  "id": "onecountry-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/onecountry.mp4",
-  "title": "What if the whole world was one country?",
-  "text": "What should the country be called?\n\n#whatif #timezones #onecountry #geography #shorts",
-  "at": "2026-12-22T07:00:00+00:00"
- },
- {
   "id": "onecountry-instagram",
   "page": "things",
   "app": "instagram",
@@ -657,15 +603,6 @@
   "at": "2026-12-22T07:00:00+00:00"
  },
  {
-  "id": "phones-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/phones.mp4",
-  "title": "What if everyone threw out their phones?",
-  "text": "Could you last one day?\n\n#nophone #digitaldetox #whatif #screentime #shorts",
-  "at": "2026-12-21T22:00:00+00:00"
- },
- {
   "id": "phones-instagram",
   "page": "things",
   "app": "instagram",
@@ -673,15 +610,6 @@
   "title": "What if everyone threw out their phones?",
   "text": "Could you last one day?\n\n#nophone #digitaldetox #whatif #screentime #challenge",
   "at": "2026-12-21T22:00:00+00:00"
- },
- {
-  "id": "pigeon-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/pigeon.mp4",
-  "title": "What if you swapped minds with a pigeon?",
-  "text": "Which animal would you swap with?\n\n#pigeons #homingpigeon #whatif #animalfacts #shorts",
-  "at": "2026-12-22T05:00:00+00:00"
  },
  {
   "id": "pigeon-instagram",
@@ -745,15 +673,6 @@
   "title": "Colosseum or Wembley: which fills first?",
   "text": "Which old place should we fill next?\n\n#colosseum #wembley #rome #soccerball #simulation",
   "at": "2026-12-22T17:00:00+00:00"
- },
- {
-  "id": "school-youtube",
-  "page": "things",
-  "app": "youtube",
-  "file": "v/school.mp4",
-  "title": "What if school closed forever tomorrow?",
-  "text": "What would you miss first?\n\n#schoollife #whatif #noschool #friends #shorts",
-  "at": "2026-12-22T04:00:00+00:00"
  },
  {
   "id": "school-instagram",
@@ -871,5 +790,86 @@
   "title": "Dallas or Houston: which fills first?",
   "text": "Who did you pick?\n\n#dallas #houston #texas #stadiums #simulation",
   "at": "2026-12-22T18:00:00+00:00"
+ },
+ {
+  "id": "aiegypt-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/aiegypt.mp4",
+  "title": "What if Ancient Egypt had AI?",
+  "text": "Which time should get AI next?\n\n#ancientegypt #pyramids #ai #whatif #shorts",
+  "at": "2026-12-22T10:00:00+00:00"
+ },
+ {
+  "id": "aihuman-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/aihuman.mp4",
+  "title": "What if every AI became a human?",
+  "text": "Which AI would you kick out first?\n\n#ai #whatif #flatmates #comedy #shorts",
+  "at": "2026-12-21T19:00:00+00:00"
+ },
+ {
+  "id": "aiteacher-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/aiteacher.mp4",
+  "title": "What if every teacher was an AI?",
+  "text": "Would you want an AI teacher?\n\n#aiteacher #schoollife #whatif #homework #shorts",
+  "at": "2026-12-22T01:00:00+00:00"
+ },
+ {
+  "id": "catreflex-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/catreflex.mp4",
+  "title": "What if you had a cat's reflexes?",
+  "text": "Which cat power would you pick?\n\n#catfacts #catears #whatif #superpowers #shorts",
+  "at": "2026-12-22T08:00:00+00:00"
+ },
+ {
+  "id": "hair-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/hair.mp4",
+  "title": "What if your hair never stopped growing?",
+  "text": "Where would you even get a haircut?\n\n#hairgrowth #whatif #longhair #haircut #shorts",
+  "at": "2026-12-21T23:00:00+00:00"
+ },
+ {
+  "id": "onecountry-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/onecountry.mp4",
+  "title": "What if the whole world was one country?",
+  "text": "What should the country be called?\n\n#whatif #timezones #onecountry #geography #shorts",
+  "at": "2026-12-22T07:00:00+00:00"
+ },
+ {
+  "id": "phones-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/phones.mp4",
+  "title": "What if everyone threw out their phones?",
+  "text": "Could you last one day?\n\n#nophone #digitaldetox #whatif #screentime #shorts",
+  "at": "2026-12-21T22:00:00+00:00"
+ },
+ {
+  "id": "pigeon-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/pigeon.mp4",
+  "title": "What if you swapped minds with a pigeon?",
+  "text": "Which animal would you swap with?\n\n#pigeons #homingpigeon #whatif #animalfacts #shorts",
+  "at": "2026-12-22T05:00:00+00:00"
+ },
+ {
+  "id": "school-youtube",
+  "page": "whatif",
+  "app": "youtube",
+  "file": "v/school.mp4",
+  "title": "What if school closed forever tomorrow?",
+  "text": "What would you miss first?\n\n#schoollife #whatif #noschool #friends #shorts",
+  "at": "2026-12-22T04:00:00+00:00"
  }
 ]
