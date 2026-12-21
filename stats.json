@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T21:07:53+00:00",
+ "checked": "2026-12-21T22:05:18+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -1071,14 +1071,14 @@
    "upload": "processed"
   },
   "stadium01-youtube": {
-   "views": 906,
+   "views": 902,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "building01-youtube": {
-   "views": 1501,
+   "views": 1502,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -1155,7 +1155,7 @@
    "upload": "processed"
   },
   "evochicken-youtube": {
-   "views": 1130,
+   "views": 1137,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -1169,14 +1169,14 @@
    "upload": "processed"
   },
   "hair-youtube": {
-   "views": 1005,
-   "likes": 4,
+   "views": 1016,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evowhale-youtube": {
-   "views": 1000,
+   "views": 1032,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
@@ -1190,21 +1190,21 @@
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 733,
+   "views": 825,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evosnake-youtube": {
-   "views": 854,
+   "views": 940,
    "likes": 14,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "stadium04-att-sof-youtube": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1218,7 +1218,7 @@
    "upload": "processed"
   },
   "evogiraffe-youtube": {
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1232,7 +1232,7 @@
    "upload": "processed"
   },
   "evopenguin-youtube": {
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1257,23 +1257,44 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evoelephant-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "battle01-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
+   "upload": "processed"
+  },
+  "battle02-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "jump-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
    "upload": "uploaded"
   },
-  "building04-pal-pen-instagram": {
+  "evotiger-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "battle02-instagram": {
    "likes": 0,
    "comments": 0,
    "views": 0,
@@ -1284,13 +1305,24 @@
    "saved": 0,
    "reposts": 0
   },
+  "building04-pal-pen-instagram": {
+   "likes": 0,
+   "comments": 0,
+   "views": 148,
+   "reach": 96,
+   "watch_raw": 7858,
+   "skip_rate": 29.1,
+   "shares": 0,
+   "saved": 0,
+   "reposts": 0
+  },
   "faces-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 141,
-   "reach": 95,
-   "watch_raw": 6515,
-   "skip_rate": 35.7,
+   "views": 147,
+   "reach": 115,
+   "watch_raw": 6894,
+   "skip_rate": 40.7,
    "shares": 1,
    "saved": 0,
    "reposts": 0
@@ -1309,10 +1341,10 @@
   "stadium04-att-sof-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 152,
-   "reach": 128,
-   "watch_raw": 8939,
-   "skip_rate": 32,
+   "views": 160,
+   "reach": 136,
+   "watch_raw": 9234,
+   "skip_rate": 32.4,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -1375,9 +1407,9 @@
   "stadium02-met-sol-instagram": {
    "likes": 2,
    "comments": 0,
-   "views": 210,
-   "reach": 184,
-   "watch_raw": 9337,
+   "views": 217,
+   "reach": 189,
+   "watch_raw": 9341,
    "skip_rate": 29.3,
    "shares": 0,
    "saved": 0,
@@ -1409,7 +1441,7 @@
    "likes": 12,
    "comments": 0,
    "views": 1554,
-   "reach": 1279,
+   "reach": 1280,
    "watch_raw": 13120,
    "skip_rate": 18.2,
    "shares": 0,
@@ -1492,6 +1524,9 @@
    "shares": 0,
    "saved": 0,
    "reposts": 0
+  },
+  "battle02-tiktok": {
+   "waiting": "first count not in yet"
   },
   "stadium01-wem-cam-tiktok": {
    "waiting": "first count not in yet"
