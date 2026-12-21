@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T22:05:18+00:00",
+ "checked": "2026-12-21T23:10:10+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -1071,7 +1071,7 @@
    "upload": "processed"
   },
   "stadium01-youtube": {
-   "views": 902,
+   "views": 911,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -1120,7 +1120,7 @@
    "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube": {
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1190,14 +1190,14 @@
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 825,
+   "views": 983,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evosnake-youtube": {
-   "views": 940,
+   "views": 1117,
    "likes": 14,
    "comments": 0,
    "privacy": "public",
@@ -1246,7 +1246,7 @@
    "upload": "processed"
   },
   "evohorse-youtube": {
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1285,245 +1285,30 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evotiger-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
-  "battle02-instagram": {
-   "likes": 0,
-   "comments": 0,
+  "battle03-youtube": {
    "views": 0,
-   "reach": 0,
-   "watch_raw": 0,
-   "skip_rate": 0,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "building04-pal-pen-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 148,
-   "reach": 96,
-   "watch_raw": 7858,
-   "skip_rate": 29.1,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
+   "privacy": "public",
+   "upload": "processed"
   },
-  "faces-instagram": {
-   "likes": 1,
-   "comments": 0,
-   "views": 147,
-   "reach": 115,
-   "watch_raw": 6894,
-   "skip_rate": 40.7,
-   "shares": 1,
-   "saved": 0,
-   "reposts": 0
+  "battle03-tiktok": {
+   "waiting": "first count not in yet"
   },
-  "everywhere-instagram": {
-   "likes": 0,
-   "comments": 0,
-   "views": 121,
-   "reach": 106,
-   "watch_raw": 4848,
-   "skip_rate": 39.6,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
+  "evotiger-tiktok": {
+   "waiting": "first count not in yet"
   },
-  "stadium04-att-sof-instagram": {
-   "likes": 0,
-   "comments": 0,
-   "views": 160,
-   "reach": 136,
-   "watch_raw": 9234,
-   "skip_rate": 32.4,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "catknock-instagram": {
-   "likes": 1,
-   "comments": 0,
-   "views": 113,
-   "reach": 103,
-   "watch_raw": 4560,
-   "skip_rate": 52,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "stadium03-ber-old-instagram": {
-   "likes": 2,
-   "comments": 0,
-   "views": 141,
-   "reach": 119,
-   "watch_raw": 11463,
-   "skip_rate": 25.4,
-   "shares": 0,
-   "saved": 1,
-   "reposts": 0
-  },
-  "ring-instagram": {
-   "likes": 0,
-   "comments": 0,
-   "views": 129,
-   "reach": 121,
-   "watch_raw": 6255,
-   "skip_rate": 41.2,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "building03-pyr-emp-instagram": {
-   "likes": 1,
-   "comments": 0,
-   "views": 147,
-   "reach": 122,
-   "watch_raw": 12198,
-   "skip_rate": 24.6,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "titanic-instagram": {
-   "likes": 0,
-   "comments": 0,
-   "views": 150,
-   "reach": 134,
-   "watch_raw": 9132,
-   "skip_rate": 29.3,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "stadium02-met-sol-instagram": {
-   "likes": 2,
-   "comments": 0,
-   "views": 217,
-   "reach": 189,
-   "watch_raw": 9341,
-   "skip_rate": 29.3,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "building02-nes-tok-instagram": {
-   "likes": 0,
-   "comments": 0,
-   "views": 141,
-   "reach": 127,
-   "watch_raw": 9619,
-   "skip_rate": 30.4,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "stadium01-wem-cam-instagram": {
-   "likes": 6,
-   "comments": 0,
-   "views": 1425,
-   "reach": 1190,
-   "watch_raw": 11233,
-   "skip_rate": 30.4,
-   "shares": 0,
-   "saved": 1,
-   "reposts": 0
-  },
-  "canyon-instagram": {
-   "likes": 12,
-   "comments": 0,
-   "views": 1554,
-   "reach": 1280,
-   "watch_raw": 13120,
-   "skip_rate": 18.2,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "building01-vab-col-instagram": {
-   "likes": 2,
-   "comments": 0,
-   "views": 142,
-   "reach": 127,
-   "watch_raw": 9784,
-   "skip_rate": 23,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "bridge-instagram": {
-   "likes": 7,
-   "comments": 0,
-   "views": 1742,
-   "reach": 1162,
-   "watch_raw": 8909,
-   "skip_rate": 32.9,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "space-instagram": {
-   "likes": 0,
-   "comments": 0,
-   "views": 335,
-   "reach": 241,
-   "watch_raw": 10838,
-   "skip_rate": 43.4,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "glass-instagram": {
-   "likes": 5,
-   "comments": 0,
-   "views": 696,
-   "reach": 531,
-   "watch_raw": 7936,
-   "skip_rate": 38.6,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "flamingo-instagram": {
-   "likes": 1,
-   "comments": 0,
-   "views": 376,
-   "reach": 262,
-   "watch_raw": 8962,
-   "skip_rate": 43.3,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "cat-instagram": {
-   "likes": 18,
-   "comments": 0,
-   "views": 1441,
-   "reach": 1012,
-   "watch_raw": 8278,
-   "skip_rate": 38.6,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
-  },
-  "jeans-instagram": {
-   "likes": 0,
-   "comments": 0,
-   "views": 177,
-   "reach": 153,
-   "watch_raw": 6780,
-   "skip_rate": 37.4,
-   "shares": 0,
-   "saved": 0,
-   "reposts": 0
+  "jump-tiktok": {
+   "waiting": "first count not in yet"
   },
   "battle02-tiktok": {
    "waiting": "first count not in yet"
@@ -1785,11 +1570,11 @@
   }
  },
  "instagram_can_post": {
-  "things": true
+  "things": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Gr"
  },
+ "instagram_error": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not su",
  "followers": {
-  "youtube": 0,
-  "instagram": 0
+  "youtube": 0
  },
  "youtube_watch_ok": true,
  "v": 7
