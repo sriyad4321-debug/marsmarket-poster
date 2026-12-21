@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T01:33:19+00:00",
+ "checked": "2026-12-21T05:24:11+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -16,14 +16,14 @@
    "upload": "processed"
   },
   "jeans-youtube": {
-   "views": 4186,
+   "views": 4434,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "flamingo-youtube": {
-   "views": 1089,
+   "views": 1091,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -51,23 +51,23 @@
    "upload": "processed"
   },
   "stadium01-youtube": {
-   "views": 1,
-   "likes": 0,
+   "views": 658,
+   "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "building01-youtube": {
-   "views": 9,
-   "likes": 0,
+   "views": 743,
+   "likes": 5,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "canyon-youtube": {
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
+   "views": 937,
+   "likes": 9,
+   "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
@@ -93,34 +93,34 @@
    "upload": "processed"
   },
   "stadium01-wem-cam-instagram": {
-   "likes": 0,
+   "likes": 6,
    "comments": 0,
-   "views": 0,
-   "reach": 0,
-   "watch_raw": 0,
-   "skip_rate": 0,
+   "views": 1386,
+   "reach": 1154,
+   "watch_raw": 11251,
+   "skip_rate": 30.3,
    "shares": 0,
-   "saved": 0,
+   "saved": 1,
    "reposts": 0
   },
   "canyon-instagram": {
-   "likes": 0,
+   "likes": 12,
    "comments": 0,
-   "views": 0,
-   "reach": 0,
-   "watch_raw": 0,
-   "skip_rate": 0,
+   "views": 1551,
+   "reach": 1275,
+   "watch_raw": 13106,
+   "skip_rate": 18.2,
    "shares": 0,
    "saved": 0,
    "reposts": 0
   },
   "building01-vab-col-instagram": {
-   "likes": 0,
+   "likes": 2,
    "comments": 0,
-   "views": 0,
-   "reach": 0,
-   "watch_raw": 0,
-   "skip_rate": 0,
+   "views": 142,
+   "reach": 127,
+   "watch_raw": 9784,
+   "skip_rate": 23,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -128,9 +128,9 @@
   "bridge-instagram": {
    "likes": 7,
    "comments": 0,
-   "views": 1739,
+   "views": 1741,
    "reach": 1162,
-   "watch_raw": 8907,
+   "watch_raw": 8915,
    "skip_rate": 32.8,
    "shares": 0,
    "saved": 0,
@@ -140,9 +140,9 @@
    "likes": 0,
    "comments": 0,
    "views": 335,
-   "reach": 240,
-   "watch_raw": 10854,
-   "skip_rate": 43,
+   "reach": 241,
+   "watch_raw": 10838,
+   "skip_rate": 43.4,
    "shares": 0,
    "saved": 0,
    "reposts": 0
