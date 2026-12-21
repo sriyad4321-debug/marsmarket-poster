@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T16:04:23+00:00",
+ "checked": "2026-12-21T17:05:06+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -16,7 +16,7 @@
    "upload": "processed"
   },
   "jeans-youtube": {
-   "views": 4461,
+   "views": 4442,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -30,14 +30,14 @@
    "upload": "processed"
   },
   "glass-youtube": {
-   "views": 1002,
+   "views": 1001,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "space-youtube": {
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -58,14 +58,14 @@
    "upload": "processed"
   },
   "building01-youtube": {
-   "views": 1495,
+   "views": 1492,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "canyon-youtube": {
-   "views": 1820,
+   "views": 1805,
    "likes": 9,
    "comments": 1,
    "privacy": "public",
@@ -128,15 +128,15 @@
    "upload": "processed"
   },
   "phones-youtube": {
-   "views": 272,
-   "likes": 3,
+   "views": 470,
+   "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evochicken-youtube": {
-   "views": 247,
-   "likes": 2,
+   "views": 474,
+   "likes": 5,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -149,20 +149,41 @@
    "upload": "processed"
   },
   "hair-youtube": {
-   "views": 0,
-   "likes": 0,
+   "views": 290,
+   "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evowhale-youtube": {
+   "views": 288,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "catknock-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
-  "stadium03-ber-old-instagram": {
+  "aiteacher-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "evosnake-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "catknock-instagram": {
    "likes": 0,
    "comments": 0,
    "views": 0,
@@ -173,13 +194,24 @@
    "saved": 0,
    "reposts": 0
   },
+  "stadium03-ber-old-instagram": {
+   "likes": 1,
+   "comments": 0,
+   "views": 134,
+   "reach": 111,
+   "watch_raw": 10902,
+   "skip_rate": 25.7,
+   "shares": 0,
+   "saved": 1,
+   "reposts": 0
+  },
   "ring-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 126,
-   "reach": 116,
-   "watch_raw": 6274,
-   "skip_rate": 40.5,
+   "views": 127,
+   "reach": 118,
+   "watch_raw": 6239,
+   "skip_rate": 41,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -188,8 +220,8 @@
    "likes": 1,
    "comments": 0,
    "views": 145,
-   "reach": 120,
-   "watch_raw": 12355,
+   "reach": 121,
+   "watch_raw": 12289,
    "skip_rate": 24,
    "shares": 0,
    "saved": 0,
@@ -198,10 +230,10 @@
   "titanic-instagram": {
    "likes": 0,
    "comments": 0,
-   "views": 148,
-   "reach": 132,
-   "watch_raw": 9121,
-   "skip_rate": 29.8,
+   "views": 149,
+   "reach": 133,
+   "watch_raw": 9088,
+   "skip_rate": 29.5,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -209,10 +241,10 @@
   "stadium02-met-sol-instagram": {
    "likes": 1,
    "comments": 0,
-   "views": 168,
-   "reach": 151,
-   "watch_raw": 8845,
-   "skip_rate": 28.5,
+   "views": 171,
+   "reach": 155,
+   "watch_raw": 8800,
+   "skip_rate": 28.6,
    "shares": 0,
    "saved": 0,
    "reposts": 0
@@ -231,9 +263,9 @@
   "stadium01-wem-cam-instagram": {
    "likes": 6,
    "comments": 0,
-   "views": 1420,
-   "reach": 1180,
-   "watch_raw": 11260,
+   "views": 1422,
+   "reach": 1184,
+   "watch_raw": 11252,
    "skip_rate": 30.3,
    "shares": 0,
    "saved": 1,
