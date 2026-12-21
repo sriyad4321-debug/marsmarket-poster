@@ -10,5 +10,16 @@
   "opens": "@waitforitlab-m8z",
   "expected": "@WaitForItLab-m8z",
   "subscribers": "3"
+ },
+ "whatif": {
+  "ok": true,
+  "opens": "@mrwhatifdat",
+  "expected": "@MrWhatIfDat",
+  "subscribers": "0"
+ },
+ "evolution": {
+  "ok": false,
+  "expected": "@MrEvolutionDat",
+  "problem": "missing secret YT_EVOLUTION"
  }
 }
