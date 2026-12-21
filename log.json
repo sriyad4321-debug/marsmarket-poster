@@ -544,7 +544,8 @@
   "app": "youtube",
   "at": "2026-12-21T20:03:20+00:00",
   "title": "The first horse was dog-sized",
-  "state": "sending",
+  "state": "posted",
+  "link": "https://youtube.com/shorts/aDZJTFB96K8",
   "note": ""
  }
 }
