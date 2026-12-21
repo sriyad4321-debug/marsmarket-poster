@@ -15,12 +15,12 @@
   "ok": true,
   "opens": "@mrwhatifdat",
   "expected": "@MrWhatIfDat",
-  "subscribers": "0"
+  "subscribers": "1"
  },
  "evolution": {
   "ok": true,
   "opens": "@mrevolutiondat",
   "expected": "@MrEvolutionDat",
-  "subscribers": "0"
+  "subscribers": "1"
  }
 }
