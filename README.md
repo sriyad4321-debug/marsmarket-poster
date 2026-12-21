@@ -9,5 +9,5 @@ Posts short videos to your own YouTube, Instagram and Threads pages through the 
 4. Put your usernames in `pages.json`. The poster refuses to post if a key opens a different account.
 5. Actions > MarsMarket Poster > Run workflow.
 
-It checks the queue twice an hour, posts at most 9 a day per place, and never repeats a post it is unsure about. Results are in `log.json`.
+It checks the queue twice an hour, posts at most 24 a day per place, and never repeats a post it is unsure about. Results are in `log.json`.
 Instagram and Threads keys last 60 days and must be renewed.

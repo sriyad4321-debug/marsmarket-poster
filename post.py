@@ -85,7 +85,7 @@ def main():
         if old.get('state') in('posted','check','failed') or at>now: continue
         e={'page':q['page'],'app':q['app'],'at':now.isoformat(timespec='seconds'),'title':q['title']}; day=(q['page'],q['app'],e['at'][:10])
         if now-at>timedelta(hours=24): log[q['id']]={**e,'state':'failed','note':'More than a day late, not posted'}; save(log); continue
-        if used.get(day,0)>=9:   # owner, 2026-12-20: three videos at three times a day
+        if used.get(day,0)>=24:   # owner, 2026-12-21: one video an hour (was 9 a day)
             print('daily limit',q['id']); continue
         handle=P['pages'].get(q['page'],{}).get(q['app'])
         try:
