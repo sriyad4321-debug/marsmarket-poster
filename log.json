@@ -943,5 +943,14 @@
   "state": "retry",
   "tries": 1,
   "note": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMet"
+ },
+ "aiteachers-long-youtube": {
+  "page": "whatif",
+  "app": "youtube",
+  "at": "2026-12-22T03:07:09+00:00",
+  "title": "What If AI Was Your Teacher? Claude vs Gemini vs ChatGPT vs Grok vs DeepSeek",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n     "
  }
 }
