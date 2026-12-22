@@ -1,13 +1,6 @@
 {
- "checked": "2026-12-22T05:07:42+00:00",
+ "checked": "2026-12-22T06:03:28+00:00",
  "posts": {
-  "flamingo-youtube": {
-   "views": 1091,
-   "likes": 2,
-   "comments": 0,
-   "privacy": "public",
-   "upload": "processed"
-  },
   "glass-youtube": {
    "views": 1001,
    "likes": 3,
@@ -37,7 +30,7 @@
    "upload": "processed"
   },
   "building01-youtube": {
-   "views": 1504,
+   "views": 1506,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -114,7 +107,7 @@
    "upload": "processed"
   },
   "evochicken-youtube": {
-   "views": 1153,
+   "views": 1169,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -149,14 +142,14 @@
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 999,
+   "views": 1018,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evosnake-youtube": {
-   "views": 1143,
+   "views": 1170,
    "likes": 14,
    "comments": 0,
    "privacy": "public",
@@ -177,7 +170,7 @@
    "upload": "processed"
   },
   "evogiraffe-youtube": {
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -261,21 +254,21 @@
    "upload": "processed"
   },
   "battle04-youtube": {
-   "views": 952,
+   "views": 1041,
    "likes": 6,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "moon-youtube": {
-   "views": 801,
+   "views": 871,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoeagle-youtube": {
-   "views": 748,
+   "views": 939,
    "likes": 11,
    "comments": 0,
    "privacy": "public",
@@ -289,8 +282,8 @@
    "upload": "processed"
   },
   "battle05-youtube": {
-   "views": 786,
-   "likes": 7,
+   "views": 879,
+   "likes": 8,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -303,15 +296,15 @@
    "upload": "processed"
   },
   "battle06-youtube": {
-   "views": 599,
+   "views": 719,
    "likes": 4,
-   "comments": 0,
+   "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "evogorilla-youtube": {
-   "views": 403,
-   "likes": 4,
+   "views": 421,
+   "likes": 5,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -338,6 +331,13 @@
    "upload": "processed"
   },
   "battle09-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "battle10-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
