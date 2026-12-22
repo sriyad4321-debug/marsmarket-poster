@@ -1248,5 +1248,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/NdoalT9ToHM",
   "note": "Old copy 91c67Quy-1s NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "battle05-youtube-nm": {
+  "page": "lab",
+  "app": "youtube",
+  "at": "2026-12-22T23:59:10+00:00",
+  "title": "Who wins? Diamond vs King",
+  "state": "sending",
+  "note": ""
  }
 }
