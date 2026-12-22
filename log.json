@@ -814,7 +814,8 @@
   "app": "youtube",
   "at": "2026-12-22T01:03:49+00:00",
   "title": "What If The Whole World Became ONE Country?",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/watch?v=W7Vdw54Z0Tk",
+  "note": "Cover not set: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\","
  }
 }
