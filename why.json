@@ -1,77 +1,36 @@
 {
- "checked": "2026-12-22T03:08:28+00:00",
+ "checked": "2026-12-22T04:12:18+00:00",
  "posts": {
-  "cat-youtube": {
-   "app": "youtube",
-   "video": "cat",
-   "m": {
-    "hours": 52.3,
-    "views": 1116,
-    "skip": 52.0,
-    "watch": 14,
-    "kept": 111.0,
-    "love": 0.9
-   },
-   "drop": {
-    "second": 0.8,
-    "lost": 16.9,
-    "scene": "Bro versus cat. Who lands better?"
-   },
-   "views_at": {
-    "hours": 24,
-    "this": 1116,
-    "middle": 915
-   },
-   "level": "normal",
-   "compare": {
-    "skip": {
-     "this": 52.0,
-     "middle": 55.9,
-     "gap": -0.07
-    },
-    "love": {
-     "this": 0.9,
-     "middle": 6.7,
-     "gap": 0.86
-    }
-   },
-   "early": false
-  },
   "jeans-youtube": {
    "app": "youtube",
    "video": "jeans",
    "m": {
-    "hours": 50.7,
-    "views": 4445,
+    "hours": 51.8,
+    "views": 4446,
     "skip": 39.2,
     "love": 1.3
    },
    "views_at": {
     "hours": 24,
     "this": 3990,
-    "middle": 915
+    "middle": 460.0
    },
    "level": "above",
    "compare": {
-    "skip": {
-     "this": 39.2,
-     "middle": 55.9,
-     "gap": -0.3
-    },
     "love": {
      "this": 1.3,
-     "middle": 6.7,
-     "gap": 0.8
+     "middle": 7.8,
+     "gap": 0.83
     }
    },
-   "strong": "skip",
+   "weak": "love",
    "early": false
   },
   "flamingo-youtube": {
    "app": "youtube",
    "video": "flamingo",
    "m": {
-    "hours": 50.3,
+    "hours": 51.3,
     "views": 1091,
     "skip": 55.9,
     "love": 1.8
@@ -79,28 +38,24 @@
    "views_at": {
     "hours": 24,
     "this": 1088,
-    "middle": 915
+    "middle": 460.0
    },
-   "level": "normal",
+   "level": "above",
    "compare": {
-    "skip": {
-     "this": 55.9,
-     "middle": 52.0,
-     "gap": 0.07
-    },
     "love": {
      "this": 1.8,
-     "middle": 6.7,
-     "gap": 0.73
+     "middle": 7.8,
+     "gap": 0.77
     }
    },
+   "weak": "love",
    "early": false
   },
   "glass-youtube": {
    "app": "youtube",
    "video": "glass",
    "m": {
-    "hours": 49.8,
+    "hours": 50.9,
     "views": 1001,
     "skip": 61.5,
     "love": 3.0
@@ -108,36 +63,31 @@
    "views_at": {
     "hours": 24,
     "this": 996,
-    "middle": 915
+    "middle": 460.0
    },
-   "level": "normal",
+   "level": "above",
    "compare": {
-    "skip": {
-     "this": 61.5,
-     "middle": 52.0,
-     "gap": 0.18
-    },
     "love": {
      "this": 3.0,
-     "middle": 6.7,
-     "gap": 0.55
+     "middle": 7.8,
+     "gap": 0.62
     }
    },
-   "weak": "skip",
+   "weak": "love",
    "early": false
   },
   "space-youtube": {
    "app": "youtube",
    "video": "space",
    "m": {
-    "hours": 48.2,
+    "hours": 49.3,
     "views": 3,
     "love": 0.0
    },
    "views_at": {
     "hours": 24,
     "this": 2,
-    "middle": 996
+    "middle": 955.5
    },
    "level": "below",
    "compare": {},
@@ -147,14 +97,14 @@
    "app": "youtube",
    "video": "bridge",
    "m": {
-    "hours": 48.2,
+    "hours": 49.3,
     "views": 5,
     "love": 0.0
    },
    "views_at": {
     "hours": 24,
     "this": 5,
-    "middle": 996
+    "middle": 955.5
    },
    "level": "below",
    "compare": {},
@@ -164,21 +114,21 @@
    "app": "youtube",
    "video": "stadium01",
    "m": {
-    "hours": 25.7,
-    "views": 923,
-    "love": 3.3
+    "hours": 26.8,
+    "views": 925,
+    "love": 3.2
    },
    "views_at": {
     "hours": 24,
     "this": 915,
-    "middle": 996
+    "middle": 500.5
    },
-   "level": "normal",
+   "level": "above",
    "compare": {
     "love": {
-     "this": 3.3,
-     "middle": 6.7,
-     "gap": 0.5
+     "this": 3.2,
+     "middle": 7.8,
+     "gap": 0.59
     }
    },
    "weak": "love",
@@ -188,21 +138,21 @@
    "app": "youtube",
    "video": "building01",
    "m": {
-    "hours": 25.7,
+    "hours": 26.8,
     "views": 1504,
     "love": 4.0
    },
    "views_at": {
     "hours": 24,
     "this": 1504,
-    "middle": 915
+    "middle": 460.0
    },
    "level": "above",
    "compare": {
     "love": {
      "this": 4.0,
-     "middle": 6.7,
-     "gap": 0.4
+     "middle": 7.8,
+     "gap": 0.49
     }
    },
    "weak": "love",
@@ -212,21 +162,21 @@
    "app": "youtube",
    "video": "canyon",
    "m": {
-    "hours": 25.7,
+    "hours": 26.8,
     "views": 1815,
     "love": 5.5
    },
    "views_at": {
     "hours": 24,
     "this": 1814,
-    "middle": 915
+    "middle": 460.0
    },
    "level": "above",
    "compare": {
     "love": {
      "this": 5.5,
-     "middle": 6.3,
-     "gap": 0.13
+     "middle": 7.8,
+     "gap": 0.29
     }
    },
    "early": true
@@ -235,13 +185,13 @@
    "app": "youtube",
    "video": "stadium01-whydat",
    "m": {
-    "hours": 25.7,
+    "hours": 26.8,
     "views": 0
    },
    "views_at": {
     "hours": 24,
     "this": 0,
-    "middle": 996
+    "middle": 955.5
    },
    "level": "below",
    "compare": {},
@@ -251,13 +201,13 @@
    "app": "youtube",
    "video": "building01-whydat",
    "m": {
-    "hours": 25.7,
+    "hours": 26.8,
     "views": 0
    },
    "views_at": {
     "hours": 24,
     "this": 0,
-    "middle": 996
+    "middle": 955.5
    },
    "level": "below",
    "compare": {},
@@ -267,13 +217,13 @@
    "app": "youtube",
    "video": "canyon-whydat",
    "m": {
-    "hours": 25.7,
+    "hours": 26.8,
     "views": 0
    },
    "views_at": {
     "hours": 24,
     "this": 0,
-    "middle": 996
+    "middle": 955.5
    },
    "level": "below",
    "compare": {},
@@ -283,7 +233,7 @@
    "app": "youtube",
    "video": "building02-nes-tok-whydat",
    "m": {
-    "hours": 14.7,
+    "hours": 15.7,
     "views": 2,
     "love": 0.0
    },
@@ -300,7 +250,7 @@
    "app": "youtube",
    "video": "stadium02-met-sol-whydat",
    "m": {
-    "hours": 14.7,
+    "hours": 15.7,
     "views": 6,
     "love": 0.0
    },
@@ -317,7 +267,7 @@
    "app": "youtube",
    "video": "titanic-whydat",
    "m": {
-    "hours": 14.7,
+    "hours": 15.7,
     "views": 0
    },
    "views_at": {
@@ -333,7 +283,7 @@
    "app": "youtube",
    "video": "building03-pyr-emp-whydat",
    "m": {
-    "hours": 13.1,
+    "hours": 14.2,
     "views": 0
    },
    "views_at": {
@@ -349,7 +299,7 @@
    "app": "youtube",
    "video": "ring-whydat",
    "m": {
-    "hours": 12.1,
+    "hours": 13.2,
     "views": 0
    },
    "views_at": {
@@ -365,8 +315,8 @@
    "app": "youtube",
    "video": "phones",
    "m": {
-    "hours": 12.1,
-    "views": 1212,
+    "hours": 13.2,
+    "views": 1217,
     "love": 3.3
    },
    "views_at": {
@@ -378,8 +328,8 @@
    "compare": {
     "love": {
      "this": 3.3,
-     "middle": 6.7,
-     "gap": 0.5
+     "middle": 7.8,
+     "gap": 0.58
     }
    },
    "weak": "love",
@@ -389,8 +339,8 @@
    "app": "youtube",
    "video": "evochicken",
    "m": {
-    "hours": 12.1,
-    "views": 1153,
+    "hours": 13.2,
+    "views": 1154,
     "love": 7.8
    },
    "views_at": {
@@ -402,8 +352,8 @@
    "compare": {
     "love": {
      "this": 7.8,
-     "middle": 5.2,
-     "gap": -0.51
+     "middle": 5.6,
+     "gap": -0.39
     }
    },
    "strong": "love",
@@ -413,14 +363,14 @@
    "app": "youtube",
    "video": "stadium03-ber-old-whydat",
    "m": {
-    "hours": 11.1,
+    "hours": 12.2,
     "views": 1,
     "love": 0.0
    },
    "views_at": {
-    "hours": 6,
+    "hours": 12,
     "this": 1,
-    "middle": 2
+    "middle": 446.0
    },
    "level": "below",
    "compare": {},
@@ -430,20 +380,20 @@
    "app": "youtube",
    "video": "hair",
    "m": {
-    "hours": 11.1,
-    "views": 1042,
-    "love": 4.8
+    "hours": 12.2,
+    "views": 1075,
+    "love": 5.6
    },
    "views_at": {
-    "hours": 6,
-    "this": 1016,
-    "middle": 2
+    "hours": 12,
+    "this": 1069,
+    "middle": 3.5
    },
    "level": "above",
    "compare": {
     "love": {
-     "this": 4.8,
-     "middle": 6.7,
+     "this": 5.6,
+     "middle": 7.8,
      "gap": 0.28
     }
    },
@@ -453,21 +403,21 @@
    "app": "youtube",
    "video": "evowhale",
    "m": {
-    "hours": 11.1,
-    "views": 1038,
+    "hours": 12.2,
+    "views": 1037,
     "love": 12.5
    },
    "views_at": {
-    "hours": 6,
-    "this": 1032,
-    "middle": 2
+    "hours": 12,
+    "this": 1037,
+    "middle": 3.5
    },
    "level": "above",
    "compare": {
     "love": {
      "this": 12.5,
-     "middle": 5.2,
-     "gap": -1.43
+     "middle": 5.6,
+     "gap": -1.23
     }
    },
    "strong": "love",
@@ -477,13 +427,13 @@
    "app": "youtube",
    "video": "catknock",
    "m": {
-    "hours": 10.1,
+    "hours": 11.1,
     "views": 0
    },
    "views_at": {
     "hours": 6,
     "this": 0,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "below",
    "compare": {},
@@ -493,21 +443,21 @@
    "app": "youtube",
    "video": "aiteacher",
    "m": {
-    "hours": 10.1,
+    "hours": 11.1,
     "views": 999,
     "love": 4.0
    },
    "views_at": {
     "hours": 6,
     "this": 969,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "above",
    "compare": {
     "love": {
      "this": 4.0,
-     "middle": 6.7,
-     "gap": 0.4
+     "middle": 7.8,
+     "gap": 0.49
     }
    },
    "weak": "love",
@@ -517,21 +467,21 @@
    "app": "youtube",
    "video": "evosnake",
    "m": {
-    "hours": 10.1,
-    "views": 1143,
+    "hours": 11.1,
+    "views": 1150,
     "love": 12.2
    },
    "views_at": {
     "hours": 6,
     "this": 1101,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "above",
    "compare": {
     "love": {
      "this": 12.2,
-     "middle": 5.2,
-     "gap": -1.37
+     "middle": 5.6,
+     "gap": -1.18
     }
    },
    "strong": "love",
@@ -541,14 +491,14 @@
    "app": "youtube",
    "video": "stadium04-att-sof",
    "m": {
-    "hours": 9.1,
-    "views": 4,
+    "hours": 10.2,
+    "views": 5,
     "love": 0.0
    },
    "views_at": {
     "hours": 6,
     "this": 0,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "below",
    "compare": {},
@@ -558,14 +508,14 @@
    "app": "youtube",
    "video": "school",
    "m": {
-    "hours": 9.1,
-    "views": 14,
-    "love": 71.4
+    "hours": 10.2,
+    "views": 23,
+    "love": 43.5
    },
    "views_at": {
     "hours": 6,
     "this": 2,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "normal",
    "compare": {},
@@ -575,14 +525,14 @@
    "app": "youtube",
    "video": "evogiraffe",
    "m": {
-    "hours": 9.1,
+    "hours": 10.2,
     "views": 6,
     "love": 0.0
    },
    "views_at": {
     "hours": 6,
     "this": 3,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "normal",
    "compare": {},
@@ -592,14 +542,14 @@
    "app": "youtube",
    "video": "aihuman",
    "m": {
-    "hours": 8.1,
+    "hours": 9.2,
     "views": 4,
     "love": 0.0
    },
    "views_at": {
     "hours": 6,
     "this": 4,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "above",
    "compare": {},
@@ -609,14 +559,14 @@
    "app": "youtube",
    "video": "evopenguin",
    "m": {
-    "hours": 8.1,
+    "hours": 9.2,
     "views": 5,
     "love": 0.0
    },
    "views_at": {
     "hours": 6,
     "this": 4,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "above",
    "compare": {},
@@ -626,14 +576,14 @@
    "app": "youtube",
    "video": "pigeon",
    "m": {
-    "hours": 7.1,
+    "hours": 8.1,
     "views": 1,
     "love": 0.0
    },
    "views_at": {
     "hours": 6,
     "this": 0,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "below",
    "compare": {},
@@ -643,14 +593,14 @@
    "app": "youtube",
    "video": "evohorse",
    "m": {
-    "hours": 7.1,
+    "hours": 8.1,
     "views": 12,
     "love": 0.0
    },
    "views_at": {
     "hours": 6,
     "this": 6,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "above",
    "compare": {},
@@ -660,13 +610,13 @@
    "app": "youtube",
    "video": "onecountry",
    "m": {
-    "hours": 6.0,
+    "hours": 7.1,
     "views": 0
    },
    "views_at": {
     "hours": 6,
     "this": 0,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "below",
    "compare": {},
@@ -676,14 +626,14 @@
    "app": "youtube",
    "video": "evoelephant",
    "m": {
-    "hours": 6.0,
+    "hours": 7.1,
     "views": 2,
     "love": 0.0
    },
    "views_at": {
     "hours": 6,
     "this": 2,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "normal",
    "compare": {},
@@ -693,13 +643,13 @@
    "app": "youtube",
    "video": "battle01",
    "m": {
-    "hours": 6.0,
+    "hours": 7.1,
     "views": 0
    },
    "views_at": {
     "hours": 6,
     "this": 0,
-    "middle": 2
+    "middle": 2.0
    },
    "level": "below",
    "compare": {},
@@ -709,15 +659,15 @@
    "app": "youtube",
    "video": "battle02",
    "m": {
-    "hours": 5.1,
+    "hours": 6.2,
     "views": 0
    },
    "views_at": {
-    "hours": 3,
+    "hours": 6,
     "this": 0,
-    "middle": 0
+    "middle": 2.0
    },
-   "level": "normal",
+   "level": "below",
    "compare": {},
    "early": true
   },
@@ -725,14 +675,14 @@
    "app": "youtube",
    "video": "jump",
    "m": {
-    "hours": 5.1,
+    "hours": 6.2,
     "views": 2,
     "love": 0.0
    },
    "views_at": {
-    "hours": 3,
-    "this": 0,
-    "middle": 0
+    "hours": 6,
+    "this": 2,
+    "middle": 2.0
    },
    "level": "normal",
    "compare": {},
@@ -742,16 +692,16 @@
    "app": "youtube",
    "video": "evotiger",
    "m": {
-    "hours": 5.1,
+    "hours": 6.2,
     "views": 1,
     "love": 0.0
    },
    "views_at": {
-    "hours": 3,
-    "this": 0,
-    "middle": 0
+    "hours": 6,
+    "this": 1,
+    "middle": 2.0
    },
-   "level": "normal",
+   "level": "below",
    "compare": {},
    "early": true
   },
@@ -759,7 +709,7 @@
    "app": "youtube",
    "video": "battle03",
    "m": {
-    "hours": 4.1,
+    "hours": 5.1,
     "views": 0
    },
    "views_at": {
@@ -775,9 +725,9 @@
    "app": "youtube",
    "video": "battle04",
    "m": {
-    "hours": 3.1,
-    "views": 615,
-    "love": 9.8
+    "hours": 4.1,
+    "views": 810,
+    "love": 12.3
    },
    "views_at": {
     "hours": 3,
@@ -787,9 +737,9 @@
    "level": "above",
    "compare": {
     "love": {
-     "this": 9.8,
-     "middle": 5.2,
-     "gap": -0.9
+     "this": 12.3,
+     "middle": 5.6,
+     "gap": -1.2
     }
    },
    "strong": "love",
@@ -799,9 +749,9 @@
    "app": "youtube",
    "video": "moon",
    "m": {
-    "hours": 3.1,
-    "views": 550,
-    "love": 10.9
+    "hours": 4.1,
+    "views": 668,
+    "love": 10.5
    },
    "views_at": {
     "hours": 3,
@@ -811,9 +761,9 @@
    "level": "above",
    "compare": {
     "love": {
-     "this": 10.9,
-     "middle": 5.2,
-     "gap": -1.12
+     "this": 10.5,
+     "middle": 5.6,
+     "gap": -0.88
     }
    },
    "strong": "love",
@@ -823,9 +773,9 @@
    "app": "youtube",
    "video": "evoeagle",
    "m": {
-    "hours": 3.1,
-    "views": 544,
-    "love": 18.4
+    "hours": 4.1,
+    "views": 710,
+    "love": 15.5
    },
    "views_at": {
     "hours": 3,
@@ -835,9 +785,9 @@
    "level": "above",
    "compare": {
     "love": {
-     "this": 18.4,
-     "middle": 5.2,
-     "gap": -2.57
+     "this": 15.5,
+     "middle": 5.6,
+     "gap": -1.77
     }
    },
    "strong": "love",
@@ -847,9 +797,15 @@
    "app": "youtube",
    "video": "lines-adam",
    "m": {
-    "hours": 2.1,
+    "hours": 3.1,
     "views": 0
    },
+   "views_at": {
+    "hours": 3,
+    "this": 0,
+    "middle": 0
+   },
+   "level": "normal",
    "compare": {},
    "early": true
   },
@@ -857,15 +813,21 @@
    "app": "youtube",
    "video": "battle05",
    "m": {
-    "hours": 2.1,
-    "views": 393,
-    "love": 17.8
+    "hours": 3.1,
+    "views": 573,
+    "love": 10.5
    },
+   "views_at": {
+    "hours": 3,
+    "this": 555,
+    "middle": 0
+   },
+   "level": "above",
    "compare": {
     "love": {
-     "this": 17.8,
-     "middle": 5.2,
-     "gap": -2.46
+     "this": 10.5,
+     "middle": 5.6,
+     "gap": -0.88
     }
    },
    "strong": "love",
@@ -875,7 +837,7 @@
    "app": "youtube",
    "video": "tickle-adam",
    "m": {
-    "hours": 1.5,
+    "hours": 2.6,
     "views": 0
    },
    "compare": {},
@@ -885,9 +847,9 @@
    "app": "youtube",
    "video": "battle06",
    "m": {
-    "hours": 1.1,
-    "views": 151,
-    "love": 13.2
+    "hours": 2.1,
+    "views": 383,
+    "love": 7.8
    },
    "compare": {},
    "early": true
@@ -896,9 +858,9 @@
    "app": "youtube",
    "video": "evogorilla",
    "m": {
-    "hours": 1.1,
-    "views": 227,
-    "love": 22.0
+    "hours": 2.1,
+    "views": 300,
+    "love": 13.3
    },
    "compare": {},
    "early": true
@@ -907,7 +869,7 @@
    "app": "youtube",
    "video": "golf-adam",
    "m": {
-    "hours": 0.0,
+    "hours": 1.1,
     "views": 0
    },
    "compare": {},
@@ -917,7 +879,17 @@
    "app": "youtube",
    "video": "battle07",
    "m": {
-    "hours": 0.0,
+    "hours": 1.1,
+    "views": 0
+   },
+   "compare": {},
+   "early": true
+  },
+  "battle08-youtube": {
+   "app": "youtube",
+   "video": "battle08",
+   "m": {
+    "hours": 0.1,
     "views": 0
    },
    "compare": {},
@@ -927,7 +899,7 @@
    "app": "tiktok",
    "video": "bridge",
    "m": {
-    "hours": 48.2,
+    "hours": 49.3,
     "views": 0
    },
    "views_at": {
@@ -943,7 +915,7 @@
    "app": "tiktok",
    "video": "space",
    "m": {
-    "hours": 48.2,
+    "hours": 49.3,
     "views": 0
    },
    "views_at": {
@@ -959,7 +931,7 @@
    "app": "tiktok",
    "video": "glass",
    "m": {
-    "hours": 49.8,
+    "hours": 50.9,
     "views": 0
    },
    "views_at": {
@@ -975,7 +947,7 @@
    "app": "tiktok",
    "video": "flamingo",
    "m": {
-    "hours": 50.3,
+    "hours": 51.3,
     "views": 0
    },
    "views_at": {
@@ -991,7 +963,7 @@
    "app": "tiktok",
    "video": "cat",
    "m": {
-    "hours": 52.3,
+    "hours": 53.4,
     "views": 0
    },
    "views_at": {
@@ -1007,7 +979,7 @@
    "app": "tiktok",
    "video": "jeans",
    "m": {
-    "hours": 56.8,
+    "hours": 57.8,
     "views": 0
    },
    "compare": {},
