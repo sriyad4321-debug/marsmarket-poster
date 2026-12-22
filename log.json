@@ -781,5 +781,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/sIQhQHPyipk",
   "note": ""
+ },
+ "battle05-youtube": {
+  "page": "lab",
+  "app": "youtube",
+  "at": "2026-12-22T01:03:49+00:00",
+  "title": "Who wins? Diamond vs King",
+  "state": "sending",
+  "note": ""
  }
 }
