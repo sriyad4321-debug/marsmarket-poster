@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T01:06:17+00:00",
+ "checked": "2026-12-22T02:08:07+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -1155,8 +1155,8 @@
    "upload": "processed"
   },
   "evochicken-youtube": {
-   "views": 1137,
-   "likes": 8,
+   "views": 1153,
+   "likes": 9,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -1176,7 +1176,7 @@
    "upload": "processed"
   },
   "evowhale-youtube": {
-   "views": 1032,
+   "views": 1038,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
@@ -1288,7 +1288,7 @@
    "upload": "processed"
   },
   "evotiger-youtube": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1302,22 +1302,22 @@
    "upload": "processed"
   },
   "battle04-youtube": {
-   "views": 172,
-   "likes": 5,
+   "views": 401,
+   "likes": 4,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "moon-youtube": {
-   "views": 204,
-   "likes": 1,
+   "views": 414,
+   "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoeagle-youtube": {
-   "views": 240,
-   "likes": 3,
+   "views": 406,
+   "likes": 8,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -1330,11 +1330,41 @@
    "upload": "processed"
   },
   "battle05-youtube": {
+   "views": 194,
+   "likes": 2,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "tickle-adam-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
+  },
+  "battle06-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "evogorilla-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "evogorilla-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "sunout-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "battle06-tiktok": {
+   "waiting": "first count not in yet"
   },
   "battle05-tiktok": {
    "waiting": "first count not in yet"
