@@ -1,27 +1,6 @@
 {
- "checked": "2026-12-22T14:10:02+00:00",
+ "checked": "2026-12-22T17:59:16+00:00",
  "posts": {
-  "stadium01-youtube": {
-   "views": 1797,
-   "likes": 6,
-   "comments": 0,
-   "privacy": "public",
-   "upload": "processed"
-  },
-  "building01-youtube": {
-   "views": 1736,
-   "likes": 10,
-   "comments": 0,
-   "privacy": "public",
-   "upload": "processed"
-  },
-  "canyon-youtube": {
-   "views": 1837,
-   "likes": 9,
-   "comments": 1,
-   "privacy": "public",
-   "upload": "processed"
-  },
   "stadium01-whydat-youtube": {
    "views": 0,
    "likes": 0,
@@ -51,7 +30,7 @@
    "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube": {
-   "views": 7,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -79,14 +58,14 @@
    "upload": "processed"
   },
   "phones-youtube": {
-   "views": 1262,
+   "views": 1293,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evochicken-youtube": {
-   "views": 1182,
+   "views": 1179,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -100,7 +79,7 @@
    "upload": "processed"
   },
   "hair-youtube": {
-   "views": 1189,
+   "views": 1209,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -114,56 +93,56 @@
    "upload": "processed"
   },
   "catknock-youtube": {
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 1037,
+   "views": 1039,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evosnake-youtube": {
-   "views": 1186,
+   "views": 1183,
    "likes": 14,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "stadium04-att-sof-youtube": {
-   "views": 11,
-   "likes": 0,
-   "comments": 0,
-   "privacy": "public",
-   "upload": "processed"
-  },
-  "school-youtube": {
-   "views": 38,
-   "likes": 1,
-   "comments": 0,
-   "privacy": "public",
-   "upload": "processed"
-  },
-  "evogiraffe-youtube": {
    "views": 12,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
+  "school-youtube": {
+   "views": 48,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "evogiraffe-youtube": {
+   "views": 15,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
   "aihuman-youtube": {
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evopenguin-youtube": {
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -177,21 +156,21 @@
    "upload": "processed"
   },
   "evohorse-youtube": {
-   "views": 23,
+   "views": 28,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "onecountry-youtube": {
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoelephant-youtube": {
-   "views": 18,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -212,7 +191,7 @@
    "upload": "processed"
   },
   "jump-youtube": {
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -226,70 +205,70 @@
    "upload": "processed"
   },
   "battle03-youtube": {
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle04-youtube": {
-   "views": 1059,
+   "views": 1076,
    "likes": 6,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "moon-youtube": {
-   "views": 892,
+   "views": 884,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoeagle-youtube": {
-   "views": 956,
+   "views": 972,
    "likes": 11,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "lines-adam-youtube": {
-   "views": 992,
+   "views": 993,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle05-youtube": {
-   "views": 1177,
+   "views": 1236,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "tickle-adam-youtube": {
-   "views": 1030,
+   "views": 1051,
    "likes": 1,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "battle06-youtube": {
-   "views": 1034,
+   "views": 1062,
    "likes": 2,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "evogorilla-youtube": {
-   "views": 593,
-   "likes": 4,
+   "views": 678,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "golf-adam-youtube": {
-   "views": 1018,
+   "views": 1017,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -310,14 +289,14 @@
    "upload": "processed"
   },
   "battle09-youtube": {
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle10-youtube": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -342,52 +321,605 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
+   "upload": "processed"
+  },
+  "aiegypt-youtube-nm": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "evocroc-youtube-nm": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "scrape-youtube-nm": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
    "upload": "uploaded"
   },
   "evocamel-tiktok": {
    "waiting": "first count not in yet"
   },
   "icemelt-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "battle08-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "battle07-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "evogorilla-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "sunout-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "battle06-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "battle05-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "evoeagle-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "moon-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "battle04-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "battle03-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.436Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "evotiger-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.437Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "jump-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.437Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "battle02-tiktok": {
-   "waiting": "first count not in yet"
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "updated": "2026-12-22T15:24:46.437Z",
+   "raw": {
+    "reactions": [
+     0,
+     "count"
+    ],
+    "comments": [
+     0,
+     "count"
+    ],
+    "engagementRate": [
+     0,
+     "percentage"
+    ],
+    "views": [
+     0,
+     "count"
+    ],
+    "shares": [
+     0,
+     "count"
+    ],
+    "reach": [
+     0,
+     "count"
+    ],
+    "totalTimeWatched": [
+     0,
+     "count"
+    ],
+    "averageTimeWatched": [
+     0,
+     "count"
+    ]
+   }
   },
   "stadium01-wem-cam-tiktok": {
    "waiting": "first count not in yet"
