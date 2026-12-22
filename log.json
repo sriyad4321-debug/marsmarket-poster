@@ -1281,7 +1281,8 @@
   "app": "youtube",
   "at": "2026-12-22T23:59:10+00:00",
   "title": "Who wins? Sun vs Night",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/e-nC8nskKgQ",
+  "note": "Old copy VWRNZ9Ntm0E NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
