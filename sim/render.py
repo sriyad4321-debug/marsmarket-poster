@@ -68,14 +68,12 @@ last=-1
 for l in open('ev.txt'):
     k,t,n=l.split(); t=float(t); n=int(n)
     if k=='burst' or t-last<.028: continue
-    last=t; lv=math.log2(n+1); s=int(lv*2+rng.integers(0,3)); f=196*2**((12*(s//5)+pent[s%5])/12); add(t,tone(min(f,2600),11,.34 if n<60 else .20))
+    last=t; lv=math.log2(n+1); s=int(lv*2+rng.integers(0,3)); m=int(sr*.04); add(t,rng.normal(0,1,m)*np.exp(-np.arange(m)/sr*120)*(.2 if n<60 else .12))   # no music: tap
 N=len(A); ts=np.arange(N)/sr; w=rng.normal(0,1,N)
 low=np.convolve(w,np.ones(220)/220,'same')*6; env=np.clip((ts-13)/(BT-13),0,1)**2*(ts<BT); A+=low*env*.5+.22*env*np.sin(2*np.pi*(45*ts+np.clip(ts-13,0,None)**2*2.2))
 for k in range(26): t=15+(BT-15)*(1-(1-k/26)**1.6); m=int(sr*.06); add(t,rng.normal(0,1,m)*np.exp(-np.arange(m)/sr*90)*(.2+.4*k/26))
 m=int(sr*2.2); q=np.arange(m)/sr; add(BT,1.1*np.sin(2*np.pi*(38*q+60*(1-np.exp(-q*9))/9*1.0))*np.exp(-q*2.6)+rng.normal(0,1,m)*np.exp(-q*5)*.55)
-for _ in range(90): add(BT+.02+rng.exponential(.45),tone(rng.uniform(1800,5200),14,.10))
-for _ in range(220): add(BT+.5+rng.uniform(0,2.2),tone(rng.uniform(400,1400),40,.06))
-for k,n in enumerate([0,3,5,7,12]): add(BT+2.6+k*.11,tone(392*2**(n/12),6,.28))
+for _ in range(220): m=int(sr*.03); add(BT+.5+rng.uniform(0,2.2),rng.normal(0,1,m)*np.exp(-np.arange(m)/sr*150)*.08)   # debris ticks, no notes
 A=np.tanh(A*.9)[:int(sr*T)]; A/=np.abs(A).max()*1.08; wavfile.write('a.wav',sr,(A*32767).astype('i2'))
 p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','a.wav','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart','ring1.mp4'],stdin=subprocess.PIPE)
 for i in range(len(fr)): p.stdin.write(frame(i).tobytes())

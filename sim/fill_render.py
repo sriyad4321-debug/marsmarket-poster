@@ -71,13 +71,10 @@ if len(sys.argv)>1: cv2.imwrite('sheet.png',np.hstack([cv2.resize(frame(int(floa
 sr=44100; D=len(fr)/FPS; n=int(sr*D); A=np.zeros(n+sr*3); tt=np.arange(int(sr*.35))/sr; pent=[0,2,4,7,9]
 def add(t,s,g=1): k=int(t*sr); A[k:k+len(s)]+=s[:max(0,len(A)-k)]*g
 for k in range(int(SEC*13)):
-    t=.12+k/13+rg.uniform(-.015,.015); a=t/SEC; s=int(a*13)+int(rg.integers(0,4)); f=220*2**((12*(s//5)+pent[s%5])/12); add(t,np.exp(-tt*16)*(np.sin(2*np.pi*f*tt)+.3*np.sin(2*np.pi*f*3*tt)*np.exp(-tt*30)),.13)
+    t=.12+k/13+rg.uniform(-.015,.015); a=t/SEC; s=int(a*13)+int(rg.integers(0,4)); q=np.arange(int(sr*.04))/sr; add(t,rg.normal(0,1,len(q))*np.exp(-q*120),.07)   # no music: tap
 w=rg.normal(0,1,n); r=np.convolve(w,np.ones(9)/9,'same'); ts=np.arange(n)/sr; A[:n]+=r*.09*np.clip(ts*4,0,1)*(ts<SEC+.3)
-for b in range(int(SLAM/.5)):   # soft pulse
-    q=np.arange(int(sr*.22))/sr; add(b*.5,np.sin(2*np.pi*(52*q+18*(1-np.exp(-q*40))/40*3))*np.exp(-q*16),.32)
 q=np.arange(int(sr*.28))/sr; add(SLAM-.28,np.convolve(rg.normal(0,1,len(q)),np.ones(5)/5,'same')*(q/.28)**2,.5)
 q=np.arange(int(sr*1.6))/sr; add(SLAM,np.sin(2*np.pi*(40*q+70*(1-np.exp(-q*10))/10))*np.exp(-q*3.4)+rg.normal(0,1,len(q))*np.exp(-q*14)*.5,.95)
-for k,s in enumerate([0,4,7,12,16]): add(SLAM+.1+k*.07,np.interp(np.arange(int(sr*.9)),np.arange(int(sr*.9)),np.sin(2*np.pi*523*2**(s/12)*np.arange(int(sr*.9))/sr)*np.exp(-np.arange(int(sr*.9))/sr*4)),.16)
 vt=[.05,3.15,9.0,14.3,19.3,21.5]; V=np.zeros(len(A)); import scipy.signal as sg
 for i,t in enumerate(vt):
     x,s0=sf.read(f'v{i}.wav'); x=sg.resample_poly(x,sr,s0) if s0!=sr else x; k=int(t*sr); V[k:k+len(x)]+=x
