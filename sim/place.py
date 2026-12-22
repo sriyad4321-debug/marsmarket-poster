@@ -105,12 +105,10 @@ if len(sys.argv)>2: cv2.imwrite(TAG+'_s.png',np.hstack([cv2.resize(frame(int(flo
 sr=44100; n=int(sr*len(fr)/FPS); M=np.zeros(n+sr*4); tt=np.arange(int(sr*.32))/sr; pent=dict(canyon=[0,2,4,7,9],pyramid=[0,1,4,5,7],titanic=[0,2,3,7,8])[TAG]; root=dict(canyon=196,pyramid=208,titanic=185)[TAG]
 def add(t,x,g=1): k=int(t*sr); M[k:k+len(x)]+=x[:max(0,len(M)-k)]*g
 for k in range(int(FILL*12)):
-    t=.35+k/12+rg.uniform(-.015,.015); a=t/18; s=int(a*13)+int(rg.integers(0,4)); f=root*2**((12*(s//5)+pent[s%5])/12); add(t,np.exp(-tt*17)*(np.sin(2*np.pi*f*tt)+.35*np.sin(2*np.pi*f*3*tt)*np.exp(-tt*32)),.13)
+    t=.35+k/12+rg.uniform(-.015,.015); a=t/18; s=int(a*13)+int(rg.integers(0,4)); q=np.arange(int(sr*.04))/sr; add(t,rg.normal(0,1,len(q))*np.exp(-q*120),.07)   # no music: tap
 w=rg.normal(0,1,n); ts=np.arange(n)/sr; M[:n]+=np.convolve(w,np.ones(9)/9,'same')*.08*np.clip(ts*4,0,1)*(ts<FILL+.6)
 if TAG!='pyramid': b1,a1=sg.butter(2,(500 if TAG=='titanic' else 800)/(sr/2)); M[:n]+=sg.lfilter(b1,a1,w)*(.16+.12*np.sin(2*np.pi*.17*ts))
-for b in range(int(SLAM/.5)): q=np.arange(int(sr*.22))/sr; add(b*.5,np.sin(2*np.pi*(52*q+1.4*(1-np.exp(-q*40))))*np.exp(-q*16),.32)
 q=np.arange(int(sr*.3))/sr; add(SLAM-.3,rg.normal(0,1,len(q))*(q/.3)**2,.22); q=np.arange(int(sr*1.6))/sr; add(SLAM,np.sin(2*np.pi*(40*q+7*(1-np.exp(-q*10))))*np.exp(-q*3.4)+rg.normal(0,1,len(q))*np.exp(-q*14)*.5,.9)
-for k,s in enumerate([0,4,7,12,16]): q=np.arange(int(sr*.9))/sr; add(SLAM+.1+k*.07,np.sin(2*np.pi*523*2**(s/12)*q)*np.exp(-q*4),.15)
 VT=[.05,3.35,9.35,18.95,21.75]; Y=np.zeros(len(M))
 for i,t in enumerate(VT): x,s0=sf.read(f'{TAG}_{i}.wav'); x=sg.resample_poly(x,sr,s0) if s0!=sr else x; k=int(t*sr); Y[k:k+len(x)]+=x
 dk=1-.62*np.clip(np.convolve(np.abs(Y),np.ones(3000)/3000,'same')*14,0,1); o=np.tanh(1.25*(Y*1.3+M*dk*.8))[:n]; sf.write(TAG+'_mix.wav',o/np.abs(o).max()*.89,sr)

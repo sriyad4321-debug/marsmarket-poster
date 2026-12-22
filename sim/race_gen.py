@@ -107,13 +107,10 @@ sr=44100; DUR=NF/FPS; n=int(sr*DUR); M=np.zeros(n+sr*4)
 def add(t,x,g=1): k=int(t*sr); M[k:k+len(x)]+=x[:max(0,len(M)-k)]*g
 tt=np.arange(int(sr*.3))/sr; pent=[0,2,4,7,9]
 for kk in range(int(17.6*11)):   # ball knocks rise as they fill
-    t=.4+kk/11+rg.uniform(-.02,.02); a=t/18; s=int(a*11)+int(rg.integers(0,4)); f=196*2**((12*(s//5)+pent[s%5])/12); add(t,np.exp(-tt*20)*(np.sin(2*np.pi*f*tt)+.4*np.sin(2*np.pi*f*2*tt)*np.exp(-tt*35)),.12)
+    t=.4+kk/11+rg.uniform(-.02,.02); a=t/18; s=int(a*11)+int(rg.integers(0,4)); q=np.arange(int(sr*.04))/sr; add(t,rg.normal(0,1,len(q))*np.exp(-q*120),.07)   # no music: tap
 w=rg.normal(0,1,n); b1,a1=sg.butter(2,[300/(sr/2),1600/(sr/2)],'band'); crowd=sg.lfilter(b1,a1,w); ts=np.arange(n)/sr; env=.10+.05*np.sin(2*np.pi*.23*ts)+.10*np.clip(ts/18,0,1)
 for s in A: env+=.55*np.where(ts>=s['t'],np.exp(-(ts-s['t'])*.95),0)
 M[:n]+=crowd*env*.9
-for b in range(int(18.2/.46)):
-    q=np.arange(int(sr*.2))/sr; add(b*.46,np.sin(2*np.pi*(54*q+1.4*(1-np.exp(-q*40))))*np.exp(-q*17),.34)
-    if b%2: q=np.arange(int(sr*.09))/sr; add(b*.46,rg.normal(0,1,len(q))*np.exp(-q*55),.10)
 for s in A:
     q=np.arange(int(sr*1.3))/sr; add(s['t'],np.sin(2*np.pi*(42*q+7*(1-np.exp(-q*10))))*np.exp(-q*3.6)+rg.normal(0,1,len(q))*np.exp(-q*15)*.45,.85)
     q=np.arange(int(sr*.5))/sr; add(s['t']+.12,np.sin(2*np.pi*2350*q+6*np.sin(2*np.pi*38*q))*np.exp(-q*5),.13)
