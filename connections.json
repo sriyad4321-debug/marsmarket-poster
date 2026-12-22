@@ -9,7 +9,7 @@
   "ok": true,
   "opens": "@waitforitlab-m8z",
   "expected": "@WaitForItLab-m8z",
-  "subscribers": "3"
+  "subscribers": "4"
  },
  "whatif": {
   "ok": true,

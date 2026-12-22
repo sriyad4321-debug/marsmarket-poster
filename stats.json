@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T17:59:16+00:00",
+ "checked": "2026-12-22T19:19:18+00:00",
  "posts": {
   "stadium01-whydat-youtube": {
    "views": 0,
@@ -58,14 +58,14 @@
    "upload": "processed"
   },
   "phones-youtube": {
-   "views": 1293,
+   "views": 1322,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evochicken-youtube": {
-   "views": 1179,
+   "views": 1181,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -79,7 +79,7 @@
    "upload": "processed"
   },
   "hair-youtube": {
-   "views": 1209,
+   "views": 1250,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -100,7 +100,7 @@
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 1039,
+   "views": 1045,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -121,8 +121,8 @@
    "upload": "processed"
   },
   "school-youtube": {
-   "views": 48,
-   "likes": 1,
+   "views": 68,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -212,21 +212,21 @@
    "upload": "processed"
   },
   "battle04-youtube": {
-   "views": 1076,
+   "views": 1094,
    "likes": 6,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "moon-youtube": {
-   "views": 884,
+   "views": 894,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoeagle-youtube": {
-   "views": 972,
+   "views": 975,
    "likes": 11,
    "comments": 0,
    "privacy": "public",
@@ -254,14 +254,14 @@
    "upload": "processed"
   },
   "battle06-youtube": {
-   "views": 1062,
-   "likes": 2,
+   "views": 1068,
+   "likes": 3,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "evogorilla-youtube": {
-   "views": 678,
+   "views": 696,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -324,25 +324,25 @@
    "upload": "processed"
   },
   "aiegypt-youtube-nm": {
-   "views": 0,
-   "likes": 0,
+   "views": 368,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evocroc-youtube-nm": {
-   "views": 0,
-   "likes": 0,
+   "views": 275,
+   "likes": 3,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "scrape-youtube-nm": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evocamel-tiktok": {
    "waiting": "first count not in yet"
