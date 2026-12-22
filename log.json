@@ -889,5 +889,14 @@
   "state": "posted",
   "link": "https://tiktok.com/@mr.whydat/video/7721943919486848277",
   "note": ""
+ },
+ "evogorilla-instagram": {
+  "page": "things",
+  "app": "instagram",
+  "at": "2026-12-22T02:03:56+00:00",
+  "title": "Gorillas are your cousins",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMet"
  }
 }
