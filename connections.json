@@ -9,13 +9,13 @@
   "ok": true,
   "opens": "@waitforitlab-m8z",
   "expected": "@WaitForItLab-m8z",
-  "subscribers": "3"
+  "subscribers": "4"
  },
  "whatif": {
   "ok": true,
   "opens": "@mrwhatifdat",
   "expected": "@MrWhatIfDat",
-  "subscribers": "2"
+  "subscribers": "3"
  },
  "evolution": {
   "ok": true,
