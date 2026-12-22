@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T08:07:36+00:00",
+ "checked": "2026-12-22T10:25:12+00:00",
  "posts": {
   "bridge-youtube": {
    "views": 5,
@@ -9,21 +9,21 @@
    "upload": "processed"
   },
   "stadium01-youtube": {
-   "views": 928,
+   "views": 1777,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "building01-youtube": {
-   "views": 1506,
-   "likes": 6,
+   "views": 1535,
+   "likes": 7,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "canyon-youtube": {
-   "views": 1826,
+   "views": 1834,
    "likes": 9,
    "comments": 1,
    "privacy": "public",
@@ -86,14 +86,14 @@
    "upload": "processed"
   },
   "phones-youtube": {
-   "views": 1217,
+   "views": 1246,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evochicken-youtube": {
-   "views": 1173,
+   "views": 1170,
    "likes": 9,
    "comments": 0,
    "privacy": "public",
@@ -107,14 +107,14 @@
    "upload": "processed"
   },
   "hair-youtube": {
-   "views": 1075,
+   "views": 1141,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evowhale-youtube": {
-   "views": 1042,
+   "views": 1046,
    "likes": 13,
    "comments": 0,
    "privacy": "public",
@@ -128,35 +128,35 @@
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 1018,
+   "views": 1037,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evosnake-youtube": {
-   "views": 1171,
+   "views": 1173,
    "likes": 14,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "stadium04-att-sof-youtube": {
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "school-youtube": {
-   "views": 35,
+   "views": 37,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evogiraffe-youtube": {
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -240,64 +240,64 @@
    "upload": "processed"
   },
   "battle04-youtube": {
-   "views": 1041,
+   "views": 1059,
    "likes": 6,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "moon-youtube": {
-   "views": 878,
+   "views": 890,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoeagle-youtube": {
-   "views": 933,
+   "views": 947,
    "likes": 11,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "lines-adam-youtube": {
-   "views": 691,
-   "likes": 3,
+   "views": 703,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle05-youtube": {
-   "views": 1046,
-   "likes": 8,
+   "views": 1114,
+   "likes": 7,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "tickle-adam-youtube": {
-   "views": 701,
+   "views": 991,
    "likes": 1,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "battle06-youtube": {
-   "views": 1004,
+   "views": 1005,
    "likes": 2,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "evogorilla-youtube": {
-   "views": 542,
+   "views": 574,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "golf-adam-youtube": {
-   "views": 329,
-   "likes": 1,
+   "views": 800,
+   "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -335,14 +335,14 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "battle12-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evocamel-tiktok": {
    "waiting": "first count not in yet"
