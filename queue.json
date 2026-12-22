@@ -414,15 +414,6 @@
   "at": "2026-12-21T17:00:00+00:00"
  },
  {
-  "id": "doorway-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/doorway.mp4",
-  "title": "Why you walk in and forget why",
-  "text": "Why do you forget what you came in for? Scientists tested it, then it got complicated.\n\n#psychology #memory #brainfacts #doorwayeffect #forgetful",
-  "at": "2026-12-22T12:00:00+00:00"
- },
- {
   "id": "everywhere-instagram",
   "page": "things",
   "app": "instagram",
@@ -441,15 +432,6 @@
   "at": "2026-12-21T20:00:00+00:00"
  },
  {
-  "id": "golf-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/golf.mp4",
-  "title": "He hit a smooth golf ball and regretted it \ud83d\udc80",
-  "text": "The smooth one flew about half as far. Did you know why they have dents?\n\n#golf #golfball #physics #howthingswork #sportsscience",
-  "at": "2026-12-22T14:00:00+00:00"
- },
- {
   "id": "nest-instagram",
   "page": "things",
   "app": "instagram",
@@ -457,42 +439,6 @@
   "title": "Wembley or the Bird's Nest: which fills first?",
   "text": "Who did you pick?\n\n#wembley #birdsnest #stadiums #soccerball #simulation",
   "at": "2026-12-22T09:00:00+00:00"
- },
- {
-  "id": "nola-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/nola.mp4",
-  "title": "Superdome or Dallas: which fills first?",
-  "text": "Who did you pick?\n\n#superdome #dallas #stadiums #soccerball #simulation",
-  "at": "2026-12-22T19:00:00+00:00"
- },
- {
-  "id": "pyramid-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/pyramid.mp4",
-  "title": "How many soccer balls fill the Great Pyramid?",
-  "text": "What should we fill next?\n\n#greatpyramid #egypt #pyramids #soccerball #simulation",
-  "at": "2026-12-22T13:00:00+00:00"
- },
- {
-  "id": "race-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/race.mp4",
-  "title": "Wembley or Dallas: which fills first?",
-  "text": "Who did you pick?\n\n#wembley #dallas #stadiums #soccerball #simulation",
-  "at": "2026-12-22T16:00:00+00:00"
- },
- {
-  "id": "rome-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/rome.mp4",
-  "title": "Colosseum or Wembley: which fills first?",
-  "text": "Which old place should we fill next?\n\n#colosseum #wembley #rome #soccerball #simulation",
-  "at": "2026-12-22T17:00:00+00:00"
  },
  {
   "id": "stadium04-att-sof-youtube",
@@ -513,42 +459,6 @@
   "at": "2026-12-21T18:00:00+00:00"
  },
  {
-  "id": "stadium07-san-tot-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/stadium07_san_tot.mp4",
-  "title": "Stadium Cup 7: San Siro v Tottenham",
-  "text": "Who wins the cup?\n\n#sansiro #tottenham #milan #stadiums #football",
-  "at": "2026-12-22T11:00:00+00:00"
- },
- {
-  "id": "stadium08-mil-sup-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/stadium08_mil_sup.mp4",
-  "title": "Stadium Cup 8: Mile High v Superdome",
-  "text": "Who wins the cup?\n\n#milehigh #superdome #nfl #stadiums #simulation",
-  "at": "2026-12-22T15:00:00+00:00"
- },
- {
-  "id": "texas-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/texas.mp4",
-  "title": "Dallas or Houston: which fills first?",
-  "text": "Who did you pick?\n\n#dallas #houston #texas #stadiums #simulation",
-  "at": "2026-12-22T18:00:00+00:00"
- },
- {
-  "id": "aiegypt-youtube",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/aiegypt.mp4",
-  "title": "What if Ancient Egypt had AI?",
-  "text": "Which time should get AI next?\n\n#ancientegypt #pyramids #ai #whatif #shorts",
-  "at": "2026-12-22T16:00:00+00:00"
- },
- {
   "id": "aihuman-youtube",
   "page": "whatif",
   "app": "youtube",
@@ -565,15 +475,6 @@
   "title": "What if every teacher was an AI?",
   "text": "Would you want an AI teacher?\n\n#aiteacher #schoollife #whatif #homework #shorts",
   "at": "2026-12-21T17:00:00+00:00"
- },
- {
-  "id": "catreflex-youtube",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/catreflex.mp4",
-  "title": "What if you had a cat's reflexes?",
-  "text": "Which cat power would you pick?\n\n#catfacts #catears #whatif #superpowers #shorts",
-  "at": "2026-12-22T15:00:00+00:00"
  },
  {
   "id": "hair-youtube",
@@ -682,132 +583,6 @@
   "title": "Whales used to walk on land",
   "text": "Which animal should we do next?\n\n#whales #pakicetus #evolution #hippo #shorts",
   "at": "2026-12-21T16:00:00+00:00"
- },
- {
-  "id": "aibrain-youtube",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/aibrain.mp4",
-  "title": "What if you had an AI in your brain?",
-  "text": "Would you get the chip?\n\n#ai #whatif #braintech #future #shorts",
-  "at": "2026-12-22T17:00:00+00:00"
- },
- {
-  "id": "antsize-youtube",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/antsize.mp4",
-  "title": "What if you were the size of an ant?",
-  "text": "What would you do first?\n\n#antsize #whatif #tiny #ants #shorts",
-  "at": "2026-12-22T21:00:00+00:00"
- },
- {
-  "id": "evobat-youtube",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evobat.mp4",
-  "title": "One of the oldest bats ever found",
-  "text": "Which animal should we do next?\n\n#bats #fossils #evolution #onychonycteris #shorts",
-  "at": "2026-12-22T16:00:00+00:00"
- },
- {
-  "id": "evocats-youtube",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evocats.mp4",
-  "title": "Where lions and tigers came from",
-  "text": "Lion or tiger: who wins?\n\n#lions #tigers #bigcats #evolution #shorts",
-  "at": "2026-12-22T19:00:00+00:00"
- },
- {
-  "id": "evocroc-youtube",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evocroc.mp4",
-  "title": "Crocodiles outlived the dinosaurs",
-  "text": "Which animal should we do next?\n\n#crocodiles #dinosaurs #evolution #reptiles #shorts",
-  "at": "2026-12-22T20:00:00+00:00"
- },
- {
-  "id": "evodog-youtube",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evodog.mp4",
-  "title": "Every dog came from wolves",
-  "text": "What kind of dog do you have?\n\n#dogs #wolves #evolution #doglovers #shorts",
-  "at": "2026-12-22T15:00:00+00:00"
- },
- {
-  "id": "evofrog-youtube",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evofrog.mp4",
-  "title": "The first frogs had tails",
-  "text": "Which animal should we do next?\n\n#frogs #amphibians #evolution #fossils #shorts",
-  "at": "2026-12-22T17:00:00+00:00"
- },
- {
-  "id": "evoorca-youtube",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evoorca.mp4",
-  "title": "Killer whales are dolphins",
-  "text": "Which animal should we do next?\n\n#orca #killerwhale #dolphins #oceanlife #shorts",
-  "at": "2026-12-22T18:00:00+00:00"
- },
- {
-  "id": "evoshark-youtube",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evoshark.mp4",
-  "title": "Sharks are older than trees",
-  "text": "Which animal should we do next?\n\n#sharks #trees #evolution #oceanlife #shorts",
-  "at": "2026-12-22T21:00:00+00:00"
- },
- {
-  "id": "lines-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/lines.mp4",
-  "title": "Which line is longer?",
-  "text": "Top or bottom: which did you pick?\n\n#illusion #opticalillusion #brainteaser #mullerlyer #braintest",
-  "at": "2026-12-22T20:00:00+00:00"
- },
- {
-  "id": "sameclothes-youtube",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/sameclothes.mp4",
-  "title": "What if you wore one outfit forever?",
-  "text": "Which outfit would you pick?\n\n#outfit #whatif #fashion #funny #shorts",
-  "at": "2026-12-22T18:00:00+00:00"
- },
- {
-  "id": "streaming-youtube",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/streaming.mp4",
-  "title": "What if you started streaming tonight?",
-  "text": "What would you stream?\n\n#streaming #whatif #streamer #viral #shorts",
-  "at": "2026-12-22T20:00:00+00:00"
- },
- {
-  "id": "swapminds-youtube",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/swapminds.mp4",
-  "title": "What if you swapped minds with someone nearby?",
-  "text": "Whose body would you want?\n\n#bodyswap #whatif #school #funny #shorts",
-  "at": "2026-12-22T19:00:00+00:00"
- },
- {
-  "id": "tickle-instagram",
-  "page": "things",
-  "app": "instagram",
-  "file": "v/tickle.mp4",
-  "title": "Why you can't tickle yourself",
-  "text": "Did it work on you?\n\n#tickle #brainfacts #cerebellum #braintest #science",
-  "at": "2026-12-22T21:00:00+00:00"
  },
  {
   "id": "battle01-youtube",
@@ -1116,15 +891,6 @@
   "at": "2026-12-22T00:00:00+00:00"
  },
  {
-  "id": "sunout-youtube-r2",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/sunout.mp4",
-  "title": "What if the Sun disappeared?",
-  "text": "What would you do in 8 minutes?\n\n#whatif #sun #space #physics #shorts",
-  "at": "2026-12-22T18:00:00Z"
- },
- {
   "id": "evogorilla-youtube",
   "page": "evolution",
   "app": "youtube",
@@ -1141,33 +907,6 @@
   "title": "What if all the ice melted?",
   "text": "Would your home stay dry?\n\n#whatif #sealevel #ice #antarctica #shorts",
   "at": "2026-12-22T10:00:00Z"
- },
- {
-  "id": "evocamel-youtube-r2",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evocamel.mp4",
-  "title": "Camels came from America",
-  "text": "Did you know?\n\n#camel #evolution #fossil #northamerica #shorts",
-  "at": "2026-12-22T14:00:00Z"
- },
- {
-  "id": "herodad-youtube",
-  "page": "whatif",
-  "app": "youtube",
-  "file": "v/herodad.mp4",
-  "title": "What if a genius hero raised you?",
-  "text": "Dad, teacher or principal?\n\n#whatif #superhero #genius #school #shorts",
-  "at": "2026-12-22T12:00:00Z"
- },
- {
-  "id": "evopolar-youtube-r2",
-  "page": "evolution",
-  "app": "youtube",
-  "file": "v/evopolar.mp4",
-  "title": "Polar bears came from brown bears",
-  "text": "Which bear would you meet?\n\n#polarbear #evolution #brownbear #arctic #shorts",
-  "at": "2026-12-22T17:00:00Z"
  },
  {
   "id": "jump-instagram",
