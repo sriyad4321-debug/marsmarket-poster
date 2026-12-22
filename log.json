@@ -1059,5 +1059,14 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/10_C8PvVSUQ",
   "note": ""
+ },
+ "battle10-instagram": {
+  "page": "things",
+  "app": "instagram",
+  "at": "2026-12-22T06:03:01+00:00",
+  "title": "Who wins? Storm vs Ocean vs Night vs King",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMet"
  }
 }
