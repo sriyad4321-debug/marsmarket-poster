@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T00:09:45+00:00",
+ "checked": "2026-12-22T01:06:17+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -1036,7 +1036,7 @@
    ]
   },
   "jeans-youtube": {
-   "views": 4444,
+   "views": 4445,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -1071,14 +1071,14 @@
    "upload": "processed"
   },
   "stadium01-youtube": {
-   "views": 906,
+   "views": 915,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "building01-youtube": {
-   "views": 1502,
+   "views": 1504,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -1120,7 +1120,7 @@
    "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube": {
-   "views": 5,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1148,7 +1148,7 @@
    "upload": "processed"
   },
   "phones-youtube": {
-   "views": 1188,
+   "views": 1202,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -1169,7 +1169,7 @@
    "upload": "processed"
   },
   "hair-youtube": {
-   "views": 1041,
+   "views": 1042,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -1190,7 +1190,7 @@
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 983,
+   "views": 984,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -1204,28 +1204,28 @@
    "upload": "processed"
   },
   "stadium04-att-sof-youtube": {
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "school-youtube": {
-   "views": 2,
-   "likes": 0,
+   "views": 12,
+   "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evogiraffe-youtube": {
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "aihuman-youtube": {
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1260,7 +1260,7 @@
    "upload": "processed"
   },
   "evoelephant-youtube": {
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1302,25 +1302,42 @@
    "upload": "processed"
   },
   "battle04-youtube": {
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
+   "views": 172,
+   "likes": 5,
+   "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "moon-youtube": {
-   "views": 0,
-   "likes": 0,
+   "views": 204,
+   "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoeagle-youtube": {
+   "views": 240,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "lines-adam-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
+  },
+  "battle05-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "battle05-tiktok": {
+   "waiting": "first count not in yet"
   },
   "evoeagle-tiktok": {
    "waiting": "first count not in yet"
