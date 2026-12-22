@@ -1077,5 +1077,14 @@
   "state": "retry",
   "tries": 1,
   "note": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMet"
+ },
+ "evopolar-instagram": {
+  "page": "things",
+  "app": "instagram",
+  "at": "2026-12-22T06:03:01+00:00",
+  "title": "Polar bears came from brown bears",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMet"
  }
 }
