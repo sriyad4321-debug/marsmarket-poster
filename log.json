@@ -709,5 +709,14 @@
   "state": "posted",
   "link": "https://tiktok.com/@mr.whydat/video/7721912543224007954",
   "note": ""
+ },
+ "battle04-instagram": {
+  "page": "things",
+  "app": "instagram",
+  "at": "2026-12-22T00:04:29+00:00",
+  "title": "Who wins? King vs Pirate vs Ocean vs Love",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMet"
  }
 }
