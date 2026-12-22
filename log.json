@@ -790,5 +790,14 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/RxTLCnXfoXE",
   "note": ""
+ },
+ "battle05-instagram": {
+  "page": "things",
+  "app": "instagram",
+  "at": "2026-12-22T01:03:49+00:00",
+  "title": "Who wins? Diamond vs King",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMet"
  }
 }
