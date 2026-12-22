@@ -817,5 +817,13 @@
   "state": "posted",
   "link": "https://youtube.com/watch?v=W7Vdw54Z0Tk",
   "note": "Cover not set: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\","
+ },
+ "tickle-adam-youtube": {
+  "page": "things",
+  "app": "youtube",
+  "at": "2026-12-22T01:38:32+00:00",
+  "title": "Why can't you tickle yourself?",
+  "state": "sending",
+  "note": ""
  }
 }
