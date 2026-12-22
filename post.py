@@ -32,6 +32,9 @@ def youtube(q,handle,_):
     if q.get('thumb') and os.path.isfile(q['thumb']):   # owner, 2026-12-22: cover image for long videos
         try: call(YT+'/upload/youtube/v3/thumbnails/set?videoId='+v['id'],open(q['thumb'],'rb').read(),{**h,'Content-Type':'image/jpeg'},'POST')
         except Exception as x: note=(note+' Cover not set: '+str(x))[:300].strip()
+    if q.get('hide'):   # owner, 2026-12-22: after the music-free copy is up, make the old copy with music private (not deleted)
+        try: call(YT+'/youtube/v3/videos?part=status',json.dumps({'id':q['hide'],'status':{'privacyStatus':'private','selfDeclaredMadeForKids':False}}).encode(),{**h,'Content-Type':'application/json'},'PUT'); note=(note+' Old copy '+q['hide']+' made private.').strip()
+        except Exception as x: note=(note+' Old copy '+q['hide']+' NOT hidden: '+str(x))[:300].strip()
     yield {'link':('https://youtube.com/watch?v=' if q.get('long') else 'https://youtube.com/shorts/')+v['id'],'note':note}
 def meta(host,pre,make,publish,field):
     def go(q,handle,url):

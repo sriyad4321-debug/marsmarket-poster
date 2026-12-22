@@ -183,15 +183,12 @@ import voices; cwd=os.getcwd(); os.chdir('/home/claude/fac'); VO=[v for v in jso
 sr=44100; DUR=NF/FPS; n=int(sr*DUR); M=np.zeros(n+sr*4)
 def add(t,x,g=1): k=int(t*sr); M[k:k+len(x)]+=x[:max(0,len(M)-k)]*g
 tt=np.arange(int(sr*.3))/sr; pent=[0,2,4,7,9]
-for kk in range(int(FILL*11)): t=.4+kk/11+rg.uniform(-.02,.02); a=t/15; q=int(a*11)+int(rg.integers(0,4)); f=196*2**((12*(q//5)+pent[q%5])/12); add(t,np.exp(-tt*20)*(np.sin(2*np.pi*f*tt)+.4*np.sin(2*np.pi*f*2*tt)*np.exp(-tt*35)),.12)
+for kk in range(int(FILL*11)): t=.4+kk/11+rg.uniform(-.02,.02); q=np.arange(int(sr*.04))/sr; add(t,rg.normal(0,1,len(q))*np.exp(-q*120),.07)   # no music (Dec 22): ball taps, no notes
 w=rg.normal(0,1,n); b1,a1=sg.butter(2,[300/(sr/2),1600/(sr/2)],'band'); crowd=sg.lfilter(b1,a1,w); ts=np.arange(n)/sr; env=.10+.05*np.sin(2*np.pi*.23*ts)+.10*np.clip(ts/15,0,1); HIT=[s['t'] for s in SH]
 for x in HIT+[MAIN+2.2]: env+=.5*np.where(ts>=x,np.exp(-(ts-x)*.95),0)
 M[:n]+=crowd*env*.9
-for b in range(int((DUR-.5)/.46)):
-    q=np.arange(int(sr*.2))/sr; add(b*.46,np.sin(2*np.pi*(54*q+1.4*(1-np.exp(-q*40))))*np.exp(-q*17),.34)
-    if b%2: q=np.arange(int(sr*.09))/sr; add(b*.46,rg.normal(0,1,len(q))*np.exp(-q*55),.10)
 for x in HIT+[MAIN+2.2]: q=np.arange(int(sr*1.3))/sr; add(x,np.sin(2*np.pi*(42*q+7*(1-np.exp(-q*10))))*np.exp(-q*3.6)+rg.normal(0,1,len(q))*np.exp(-q*15)*.45,.85 if x in HIT else .5)
-for k,x in enumerate([0,4,7,12]): q=np.arange(int(sr*.7))/sr; add(MAIN+.4+k*.45,np.sin(2*np.pi*392*2**(x/12)*q)*np.exp(-q*5),.16)
+# (fanfare notes removed: no music)
 Y=np.zeros(len(M)); end=0
 for (t,x),wv in zip(LN,WV):
     wv=sg.resample_poly(wv,sr,voices.SR) if voices.SR!=sr else wv; t=max(t,end+.08); k=int(t*sr); Y[k:k+len(wv)]+=wv; end=t+len(wv)/sr; print('  %.2f-%.2f %s'%(t,end,x))
