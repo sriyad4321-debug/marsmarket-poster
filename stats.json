@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T23:10:10+00:00",
+ "checked": "2026-12-22T00:09:45+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -1071,7 +1071,7 @@
    "upload": "processed"
   },
   "stadium01-youtube": {
-   "views": 911,
+   "views": 906,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -1085,7 +1085,7 @@
    "upload": "processed"
   },
   "canyon-youtube": {
-   "views": 1810,
+   "views": 1814,
    "likes": 9,
    "comments": 1,
    "privacy": "public",
@@ -1120,7 +1120,7 @@
    "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube": {
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1169,8 +1169,8 @@
    "upload": "processed"
   },
   "hair-youtube": {
-   "views": 1016,
-   "likes": 6,
+   "views": 1041,
+   "likes": 5,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -1204,7 +1204,7 @@
    "upload": "processed"
   },
   "stadium04-att-sof-youtube": {
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1218,7 +1218,7 @@
    "upload": "processed"
   },
   "evogiraffe-youtube": {
-   "views": 4,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1246,7 +1246,7 @@
    "upload": "processed"
   },
   "evohorse-youtube": {
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -1300,6 +1300,36 @@
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
+  },
+  "battle04-youtube": {
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "moon-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "evoeagle-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "evoeagle-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "moon-tiktok": {
+   "waiting": "first count not in yet"
+  },
+  "battle04-tiktok": {
+   "waiting": "first count not in yet"
   },
   "battle03-tiktok": {
    "waiting": "first count not in yet"
