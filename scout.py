@@ -55,7 +55,9 @@ def own(h,now):
     log=json.load(open('log.json')); P=json.load(open('pages.json')); out={'checked':now.isoformat(timespec='seconds'),'posts':{}}
     y={v['link'].rsplit('/',1)[-1]:k for k,v in log.items() if v['app']=='youtube' and v['state']=='posted' and v.get('link')}
     if y:
-        for v in M.call(M.YT+'/youtube/v3/videos?'+Q({'part':'statistics,status,contentDetails','id':','.join(list(y)[-50:])}),head=h).get('items',[]):
+        ids=list(y); items=[]
+        for i in range(0,len(ids),50): items+=M.call(M.YT+'/youtube/v3/videos?'+Q({'part':'statistics,status,contentDetails','id':','.join(ids[i:i+50])}),head=h).get('items',[])   # every post, 50 per call (was only the last 50)
+        for v in items:
             t=v['statistics']; out['posts'][y[v['id']]]={'views':int(t.get('viewCount',0)),'likes':int(t.get('likeCount',0)),'comments':int(t.get('commentCount',0)),'privacy':v['status']['privacyStatus'],'upload':v['status'].get('uploadStatus'),**{a:v['status'][a] for a in('rejectionReason','failureReason') if v['status'].get(a)},**({'blocked':v['contentDetails']['regionRestriction']} if v['contentDetails'].get('regionRestriction') else {})}
     links={v['link']:k for k,v in log.items() if v['app']=='instagram' and v.get('link')}
     for page,i in P.get('ids',{}).items():
