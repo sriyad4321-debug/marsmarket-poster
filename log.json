@@ -1380,7 +1380,8 @@
   "app": "youtube",
   "at": "2026-12-23T09:56:52+00:00",
   "title": "Ranking the most satisfying glass breaks \ud83d\udca5",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/bIxStq0xfJk",
+  "note": "Old copy LqSZ7wXaAUE NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
