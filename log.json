@@ -1362,7 +1362,8 @@
   "app": "youtube",
   "at": "2026-12-23T04:19:12+00:00",
   "title": "1 ball turns into 2,000",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/suTUaxMXZqk",
+  "note": "Old copy sn7OYaGlo9Y NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
