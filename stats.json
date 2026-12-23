@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T16:37:41+00:00",
+ "checked": "2026-12-23T17:36:27+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -2234,7 +2234,7 @@
    "upload": "processed"
   },
   "aiteacher-youtube": {
-   "views": 1260,
+   "views": 1277,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -2367,7 +2367,7 @@
    "upload": "processed"
   },
   "lines-adam-youtube": {
-   "views": 1331,
+   "views": 1439,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -2381,7 +2381,7 @@
    "upload": "processed"
   },
   "tickle-adam-youtube": {
-   "views": 1064,
+   "views": 1065,
    "likes": 1,
    "comments": 1,
    "privacy": "public",
@@ -2479,7 +2479,7 @@
    "upload": "processed"
   },
   "catreflex-youtube-nm": {
-   "views": 1191,
+   "views": 1185,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -2577,7 +2577,7 @@
    "upload": "processed"
   },
   "golf-adam-youtube-nm": {
-   "views": 802,
+   "views": 805,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -2654,7 +2654,7 @@
    "upload": "processed"
   },
   "building05-vab-pyr-lab-youtube": {
-   "views": 954,
+   "views": 955,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -2701,6 +2701,20 @@
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
+  },
+  "evodog-youtube-nm": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "stadium11-dor-san-lab-youtube": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
   },
   "evocamel-tiktok": {
    "waiting": "first count not in yet"
@@ -3542,6 +3556,6 @@
  "followers": {
   "youtube": 3
  },
- "youtube_watch_error": "500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }",
+ "youtube_watch_ok": true,
  "v": 8
 }
