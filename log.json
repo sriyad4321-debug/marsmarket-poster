@@ -1416,7 +1416,8 @@
   "app": "youtube",
   "at": "2026-12-23T12:44:36+00:00",
   "title": "Bro vs cat: who lands better? \ud83d\ude02",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/B6JMgs0r_3g",
+  "note": "Old copy oyc4RUoSZvE NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
