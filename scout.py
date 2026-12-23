@@ -96,7 +96,7 @@ def own(h,now):
         except Exception as e: print('followers not read',re.sub(r'access_token=\S+','',str(e))[:120])
     try: analytics(h,log,out)
     except Exception as e: out['youtube_watch_error']=re.sub(r'ya29\S+','',str(e))[:260]
-    out['v']=7
+    out['v']=8
     return out
 def analytics(h,log,out):
     """How long people keep watching on YouTube. Needs the read-only analytics permission. Google fills this in a day or more later."""
@@ -142,7 +142,7 @@ def connections(now):
 def P_pages(): return json.load(open('pages.json'))['pages']
 def run():
     now=datetime.now(timezone.utc); h={'Authorization':'Bearer '+token()}; done=[]
-    old=fresh('stats.json',.9,now) and json.load(open('stats.json')).get('v')==7
+    old=fresh('stats.json',.9,now) and json.load(open('stats.json')).get('v')==8
     for skip,f,fn in((fresh('trends.json',.9,now),'trends.json',market),(old,'stats.json',own)):
         if skip: continue
         try: r=fn(h,now); json.dump(r,open(f,'w'),indent=1,ensure_ascii=False); done.append(f); print(f,'saved',r.get('videos_compared',len(r.get('posts',[]))),r.get('errors',''))
