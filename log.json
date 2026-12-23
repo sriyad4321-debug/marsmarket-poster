@@ -1500,5 +1500,14 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/YFw8ZffXMek",
   "note": ""
+ },
+ "building06-nes-pal-lab-youtube": {
+  "page": "lab",
+  "app": "youtube",
+  "at": "2026-12-23T21:36:18+00:00",
+  "title": "Building Cup 6: Bird's Nest v Palace Of Parliament (Semi-Finals)",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n     "
  }
 }
