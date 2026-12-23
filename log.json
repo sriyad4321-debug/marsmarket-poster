@@ -1290,7 +1290,8 @@
   "app": "youtube",
   "at": "2026-12-22T23:59:10+00:00",
   "title": "Snakes used to have legs",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/aB2dvlLKzGs",
+  "note": "Old copy ctxTuwSVgFY NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
