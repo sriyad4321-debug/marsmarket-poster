@@ -1419,5 +1419,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/B6JMgs0r_3g",
   "note": "Old copy oyc4RUoSZvE NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "stadium09-wem-ber-lab-youtube": {
+  "page": "lab",
+  "app": "youtube",
+  "at": "2026-12-23T13:36:56+00:00",
+  "title": "Stadium Cup 9: Wembley v Bernab\u00e9u (Quarter-Finals)",
+  "state": "sending",
+  "note": ""
  }
 }
