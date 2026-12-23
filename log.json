@@ -1473,5 +1473,14 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/T74i-sxfG08",
   "note": ""
+ },
+ "sameclothes-youtube-nm": {
+  "page": "whatif",
+  "app": "youtube",
+  "at": "2026-12-23T17:36:15+00:00",
+  "title": "What if you wore one outfit forever?",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n     "
  }
 }
