@@ -3,7 +3,7 @@
   "ok": true,
   "opens": "@mr.whydat",
   "expected": "@Mr.WhyDat",
-  "subscribers": "2"
+  "subscribers": "3"
  },
  "lab": {
   "ok": true,
