@@ -1338,5 +1338,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/Q5AJpj1AImU",
   "note": "Old copy cv2uxDCBrzA NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "phones-youtube-nm": {
+  "page": "whatif",
+  "app": "youtube",
+  "at": "2026-12-22T23:59:10+00:00",
+  "title": "What if everyone threw out their phones?",
+  "state": "sending",
+  "note": ""
  }
 }
