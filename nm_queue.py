@@ -25,7 +25,7 @@ for name, path in pairs:
         if q['page'] in seen: continue
         seen.add(q['page'])
         nid = q['id'] + '-nm'
-        if any(x['id'] == nid for x in Q): continue
+        if any(x['id'] == nid for x in Q) or any(x.get('id') == nid for x in (H if isinstance(H, list) else H.values())) or nid in L: continue   # held or done: never re-add
         dst = f'v/{name}_nm.mp4'
         if not os.path.exists(dst): shutil.copy(path, dst)
         e = {k: v for k, v in q.items() if k in ('page', 'app', 'title', 'text')}
