@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T21:36:21+00:00",
+ "checked": "2026-12-23T22:37:18+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -8,8 +8,8 @@
    "privacy": "public",
    "upload": "processed",
    "watch": {
-    "views": 1174,
-    "engagedViews": 529,
+    "views": 1171,
+    "engagedViews": 528,
     "averageViewDuration": 11,
     "averageViewPercentage": 49.55,
     "shares": 0,
@@ -525,8 +525,8 @@
    "privacy": "public",
    "upload": "processed",
    "watch": {
-    "views": 1129,
-    "engagedViews": 442,
+    "views": 1114,
+    "engagedViews": 441,
     "averageViewDuration": 14,
     "averageViewPercentage": 108.37999999999998,
     "shares": 0,
@@ -2631,14 +2631,14 @@
    "upload": "processed"
   },
   "lines-adam-youtube": {
-   "views": 1473,
+   "views": 1528,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle05-youtube": {
-   "views": 1319,
+   "views": 1322,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -2722,7 +2722,7 @@
    "upload": "processed"
   },
   "aiegypt-youtube-nm": {
-   "views": 720,
+   "views": 724,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -2743,7 +2743,7 @@
    "upload": "processed"
   },
   "catreflex-youtube-nm": {
-   "views": 1193,
+   "views": 1191,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -2771,7 +2771,7 @@
    "upload": "processed"
   },
   "swapminds-youtube-nm": {
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2806,7 +2806,7 @@
    "upload": "processed"
   },
   "evochicken-youtube-nm": {
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2848,7 +2848,7 @@
    "upload": "processed"
   },
   "hair-youtube-nm": {
-   "views": 12,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2876,7 +2876,7 @@
    "upload": "processed"
   },
   "tickle-adam-youtube-nm": {
-   "views": 966,
+   "views": 965,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -2897,7 +2897,7 @@
    "upload": "processed"
   },
   "glass-youtube-nm": {
-   "views": 2,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2918,7 +2918,7 @@
    "upload": "processed"
   },
   "building05-vab-pyr-lab-youtube": {
-   "views": 967,
+   "views": 973,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -2932,7 +2932,7 @@
    "upload": "processed"
   },
   "stadium09-wem-ber-lab-youtube": {
-   "views": 4,
+   "views": 5,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -2946,14 +2946,14 @@
    "upload": "processed"
   },
   "herodad-youtube-nm": {
-   "views": 4,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "stadium10-met-att-lab-youtube": {
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2974,7 +2974,7 @@
    "upload": "processed"
   },
   "stadium11-dor-san-lab-youtube": {
-   "views": 3,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
