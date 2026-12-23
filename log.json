@@ -1383,5 +1383,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/bIxStq0xfJk",
   "note": "Old copy LqSZ7wXaAUE NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "aibrain-youtube-nm": {
+  "page": "whatif",
+  "app": "youtube",
+  "at": "2026-12-23T11:36:37+00:00",
+  "title": "What if you had an AI in your brain?",
+  "state": "sending",
+  "note": ""
  }
 }
