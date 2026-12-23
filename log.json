@@ -1461,7 +1461,8 @@
   "app": "youtube",
   "at": "2026-12-23T15:36:49+00:00",
   "title": "Flamingos are not born pink \ud83d\ude33",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/Zq_p3ksGf3o",
+  "note": "Old copy eqcgxoI1KdY NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
