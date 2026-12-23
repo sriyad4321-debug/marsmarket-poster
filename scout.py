@@ -114,7 +114,7 @@ def fresh(f,hours,now):
 def totals(st):
     t={'youtube':None,'instagram':None,'tiktok':None}
     for k,p in st['posts'].items():
-        a=k.rsplit('-',1)[1]
+        a=next((x for x in ('youtube','instagram','tiktok') if x in k.split('-')),k.rsplit('-',1)[1])   # ids can end in -nm
         if p.get('views') is not None: t[a]=(t.get(a) or 0)+p['views']
     return t
 def growth(now):
