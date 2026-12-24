@@ -1533,7 +1533,8 @@
   "app": "youtube",
   "at": "2026-12-24T06:36:28+00:00",
   "title": "Early elephants had no trunk",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/94QPXpp6nJg",
+  "note": "Old copy kwQOSK0iKSg NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
