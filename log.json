@@ -1617,5 +1617,14 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/iT4lwvpvM64",
   "note": ""
+ },
+ "jump-youtube-nm": {
+  "page": "whatif",
+  "app": "youtube",
+  "at": "2026-12-24T20:36:45+00:00",
+  "title": "What if everyone jumped at once?",
+  "state": "retry",
+  "tries": 1,
+  "note": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n     "
  }
 }
