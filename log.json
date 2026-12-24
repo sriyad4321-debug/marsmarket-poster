@@ -1581,5 +1581,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/88EE0NDN_PU",
   "note": "Old copy WBLAOqQqCBw NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "aihuman-youtube-nm": {
+  "page": "whatif",
+  "app": "youtube",
+  "at": "2026-12-24T14:36:39+00:00",
+  "title": "What if every AI became a human?",
+  "state": "sending",
+  "note": ""
  }
 }
