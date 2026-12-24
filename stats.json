@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T15:37:15+00:00",
+ "checked": "2026-12-24T17:18:18+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -2220,7 +2220,7 @@
    }
   },
   "stadium02-met-sol-whydat-youtube": {
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2250,7 +2250,7 @@
    }
   },
   "building03-pyr-emp-whydat-youtube": {
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2280,7 +2280,7 @@
    }
   },
   "phones-youtube": {
-   "views": 1366,
+   "views": 1365,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -2295,7 +2295,7 @@
    }
   },
   "evochicken-youtube": {
-   "views": 1303,
+   "views": 1305,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
@@ -2415,7 +2415,7 @@
    }
   },
   "school-youtube": {
-   "views": 151,
+   "views": 105,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -2445,7 +2445,7 @@
    }
   },
   "aihuman-youtube": {
-   "views": 40,
+   "views": 41,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2494,123 +2494,59 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed",
-   "watch": {
-    "views": 0,
-    "engagedViews": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   }
+   "upload": "processed"
   },
   "onecountry-youtube": {
-   "views": 17,
+   "views": 22,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed",
-   "watch": {
-    "views": 0,
-    "engagedViews": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   }
+   "upload": "processed"
   },
   "evoelephant-youtube": {
    "views": 32,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed",
-   "watch": {
-    "views": 0,
-    "engagedViews": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   }
+   "upload": "processed"
   },
   "battle01-youtube": {
    "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed",
-   "watch": {
-    "views": 0,
-    "engagedViews": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   }
+   "upload": "processed"
   },
   "battle02-youtube": {
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed",
-   "watch": {
-    "views": 0,
-    "engagedViews": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   }
+   "upload": "processed"
   },
   "jump-youtube": {
    "views": 14,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed",
-   "watch": {
-    "views": 0,
-    "engagedViews": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   }
+   "upload": "processed"
   },
   "evotiger-youtube": {
    "views": 11,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed",
-   "watch": {
-    "views": 0,
-    "engagedViews": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   }
+   "upload": "processed"
   },
   "battle03-youtube": {
    "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed",
-   "watch": {
-    "views": 0,
-    "engagedViews": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
-    "shares": 0,
-    "subscribersGained": 0
-   }
+   "upload": "processed"
   },
   "battle04-youtube": {
-   "views": 1202,
+   "views": 1201,
    "likes": 6,
    "comments": 1,
    "privacy": "public",
@@ -2631,14 +2567,14 @@
    "upload": "processed"
   },
   "lines-adam-youtube": {
-   "views": 1569,
+   "views": 1567,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle05-youtube": {
-   "views": 1331,
+   "views": 1332,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -2652,21 +2588,21 @@
    "upload": "processed"
   },
   "battle06-youtube": {
-   "views": 1202,
+   "views": 1203,
    "likes": 3,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "evogorilla-youtube": {
-   "views": 1086,
+   "views": 1087,
    "likes": 9,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "golf-adam-youtube": {
-   "views": 1052,
+   "views": 1053,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -2946,7 +2882,7 @@
    "upload": "processed"
   },
   "herodad-youtube-nm": {
-   "views": 21,
+   "views": 26,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2974,8 +2910,8 @@
    "upload": "processed"
   },
   "sameclothes-youtube-nm": {
-   "views": 927,
-   "likes": 3,
+   "views": 990,
+   "likes": 4,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -3023,7 +2959,7 @@
    "upload": "processed"
   },
   "streaming-youtube-nm": {
-   "views": 871,
+   "views": 918,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -3037,22 +2973,22 @@
    "upload": "processed"
   },
   "stadium01-whydat-youtube-nm": {
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "sunout-youtube-r2-nm": {
-   "views": 837,
+   "views": 942,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube-nm": {
-   "views": 439,
-   "likes": 3,
+   "views": 500,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -3069,14 +3005,14 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "stadium03-ber-old-whydat-youtube-nm": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evocamel-tiktok": {
    "waiting": "first count not in yet"
@@ -3918,6 +3854,6 @@
  "followers": {
   "youtube": 4
  },
- "youtube_watch_ok": true,
+ "youtube_watch_error": "500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }",
  "v": 8
 }
