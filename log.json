@@ -1569,7 +1569,8 @@
   "app": "youtube",
   "at": "2026-12-24T09:36:22+00:00",
   "title": "Stadium Cup 1: Wembley v Camp Nou",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/69a-BxYD6dI",
+  "note": "Old copy X1vdhWR55no NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
