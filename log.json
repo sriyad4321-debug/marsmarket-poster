@@ -1542,7 +1542,8 @@
   "app": "youtube",
   "at": "2026-12-24T08:36:26+00:00",
   "title": "What if you started streaming tonight?",
-  "state": "sending",
+  "state": "posted",
+  "link": "https://youtube.com/shorts/53m8ZSlN8gg",
   "note": ""
  }
 }
