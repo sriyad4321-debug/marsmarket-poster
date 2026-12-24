@@ -1554,5 +1554,13 @@
   "state": "retry",
   "tries": 1,
   "note": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n     "
+ },
+ "evogiraffe-youtube-nm": {
+  "page": "evolution",
+  "app": "youtube",
+  "at": "2026-12-24T09:36:22+00:00",
+  "title": "How giraffes got long necks",
+  "state": "sending",
+  "note": ""
  }
 }
