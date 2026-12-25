@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T11:36:06+00:00",
+ "checked": "2026-12-25T12:36:01+00:00",
  "posts": {
   "window-youtube": {
    "views": 1173,
@@ -2430,7 +2430,7 @@
    }
   },
   "evogiraffe-youtube": {
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -3172,7 +3172,7 @@
    ]
   },
   "battle05-youtube": {
-   "views": 1338,
+   "views": 1340,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -3704,7 +3704,7 @@
    ]
   },
   "battle06-youtube": {
-   "views": 1206,
+   "views": 1207,
    "likes": 3,
    "comments": 1,
    "privacy": "public",
@@ -4536,7 +4536,7 @@
    }
   },
   "evochicken-youtube-nm": {
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -5943,8 +5943,8 @@
    "upload": "processed"
   },
   "evoshark-youtube-nm": {
-   "views": 452,
-   "likes": 5,
+   "views": 534,
+   "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -6013,8 +6013,8 @@
    "upload": "processed"
   },
   "building06-nes-pal-lab-youtube": {
-   "views": 74,
-   "likes": 0,
+   "views": 98,
+   "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -6052,16 +6052,30 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "antsize-youtube-nm": {
+   "views": 33,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "canyon-whydat-youtube-nm": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "titanic-whydat-youtube-nm": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "uploaded"
   },
-  "canyon-whydat-youtube-nm": {
+  "stadium14-met-lam-lab-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
@@ -6906,7 +6920,7 @@
  },
  "instagram_error": "400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841412987836603' does not exist, cannot be loaded due to missing permissions, or does not su",
  "followers": {
-  "youtube": 4
+  "youtube": 5
  },
  "youtube_watch_ok": true,
  "v": 8
