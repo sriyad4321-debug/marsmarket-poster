@@ -1803,7 +1803,8 @@
   "app": "youtube",
   "at": "2026-12-25T11:35:47+00:00",
   "title": "The biggest kangaroo ever",
-  "state": "sending",
+  "state": "posted",
+  "link": "https://youtube.com/shorts/7iN0xdhxRIA",
   "note": ""
  }
 }
