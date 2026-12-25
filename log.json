@@ -1686,7 +1686,8 @@
   "app": "youtube",
   "at": "2026-12-25T04:37:12+00:00",
   "title": "Building Cup 1: NASA building v Colosseum",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/XvdwoStNAKs",
+  "note": "Old copy uXOpqHo0FrY NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
