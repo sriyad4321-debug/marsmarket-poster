@@ -1860,5 +1860,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/eAYUJ2pfOGM",
   "note": "Old copy 21rpxSKMP2o NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "building07-vab-nes-lab-youtube": {
+  "page": "lab",
+  "app": "youtube",
+  "at": "2026-12-25T16:51:32+00:00",
+  "title": "Building Cup 7: NASA Building v Bird's Nest (The Final)",
+  "state": "sending",
+  "note": ""
  }
 }
