@@ -1788,5 +1788,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/1LQjXiumDhg",
   "note": "Old copy YRndn9zViVY NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "stadium13-wem-dor-lab-youtube": {
+  "page": "lab",
+  "app": "youtube",
+  "at": "2026-12-25T10:35:28+00:00",
+  "title": "Stadium Cup 13: Wembley v Dortmund (Semi-Finals)",
+  "state": "sending",
+  "note": ""
  }
 }
