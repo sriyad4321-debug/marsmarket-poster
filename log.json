@@ -1713,7 +1713,8 @@
   "app": "youtube",
   "at": "2026-12-25T06:34:44+00:00",
   "title": "Where did tigers come from?",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/sHkp_3PyLp8",
+  "note": "Old copy pq_KRJWjtiw NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
