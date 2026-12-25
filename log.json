@@ -1731,7 +1731,8 @@
   "app": "youtube",
   "at": "2026-12-25T07:34:57+00:00",
   "title": "Building Cup 2: Bird's Nest v Tokyo Dome",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/_ZmLgnb5Q7A",
+  "note": "Old copy tRd2ecU1eCo NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
