@@ -1695,7 +1695,7 @@
   "text": "Who wins the cup?\n\n#nasa #colosseum #rome #buildings #shorts",
   "id": "building01-whydat-youtube-nm",
   "file": "v/building01_vab_col_nm.mp4",
-  "at": "2026-12-25T03:30:00Z",
+  "at": "2026-12-25T04:30:00Z",
   "hide": "uXOpqHo0FrY"
  },
  {
@@ -1705,7 +1705,7 @@
   "text": "Who wins the cup?\n\n#birdsnest #tokyodome #beijing #tokyo #shorts",
   "id": "building02-nes-tok-whydat-youtube-nm",
   "file": "v/building02_nes_tok_nm.mp4",
-  "at": "2026-12-25T06:30:00Z",
+  "at": "2026-12-25T07:30:00Z",
   "hide": "tRd2ecU1eCo"
  },
  {
@@ -1715,7 +1715,7 @@
   "text": "Who wins the cup?\n\n#greatpyramid #empirestatebuilding #egypt #newyork #shorts",
   "id": "building03-pyr-emp-whydat-youtube-nm",
   "file": "v/building03_pyr_emp_nm.mp4",
-  "at": "2026-12-25T09:30:00Z",
+  "at": "2026-12-25T10:30:00Z",
   "hide": "YRndn9zViVY"
  },
  {
@@ -1725,7 +1725,7 @@
   "text": "Guess before it is full. How close were you?\n\n#grandcanyon #arizona #soccerball #simulation #shorts",
   "id": "canyon-whydat-youtube-nm",
   "file": "v/canyon_nm.mp4",
-  "at": "2026-12-25T12:30:00Z",
+  "at": "2026-12-25T11:30:00Z",
   "hide": "jbOzmsFosXU"
  },
  {
@@ -1735,7 +1735,7 @@
   "text": "What should we fill next?\n\n#titanic #ships #history #soccerball #shorts",
   "id": "titanic-whydat-youtube-nm",
   "file": "v/titanic_nm.mp4",
-  "at": "2026-12-25T15:30:00Z",
+  "at": "2026-12-25T12:30:00Z",
   "hide": "3DTLWNrcsXk"
  },
  {
@@ -1857,5 +1857,68 @@
   "title": "Stadium Cup 15: Wembley v MetLife (The Final)",
   "text": "Who goes through? Guess before it is full.\n\n#wembley #metlife #stadiums #soccerball #shorts",
   "at": "2026-12-25T20:30:00Z"
+ },
+ {
+  "id": "empire-whydat-youtube-nm",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/empire_nm.mp4",
+  "title": "How many basketballs fill the Empire State Building?",
+  "text": "How close was your guess?\n\n#empirestatebuilding #newyork #basketball #simulation #satisfying",
+  "at": "2026-12-25T01:30:00Z"
+ },
+ {
+  "id": "nest-whydat-youtube-nm",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/nest_nm.mp4",
+  "title": "Wembley or the Bird's Nest: which fills first?",
+  "text": "Who did you pick?\n\n#wembley #birdsnest #stadiums #soccerball #simulation",
+  "at": "2026-12-25T02:30:00Z"
+ },
+ {
+  "id": "pyramid-whydat-youtube-nm",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/pyramid_nm.mp4",
+  "title": "How many soccer balls fill the Great Pyramid?",
+  "text": "What should we fill next?\n\n#greatpyramid #egypt #pyramids #soccerball #simulation",
+  "at": "2026-12-25T03:30:00Z"
+ },
+ {
+  "id": "race-whydat-youtube-nm",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/race_nm.mp4",
+  "title": "Wembley or Dallas: which fills first?",
+  "text": "Who did you pick?\n\n#wembley #dallas #stadiums #soccerball #simulation",
+  "at": "2026-12-25T05:30:00Z"
+ },
+ {
+  "id": "nola-whydat-youtube-nm",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/nola_nm.mp4",
+  "title": "Superdome or Dallas: which fills first?",
+  "text": "Who did you pick?\n\n#superdome #dallas #stadiums #soccerball #simulation",
+  "at": "2026-12-25T06:30:00Z"
+ },
+ {
+  "id": "rome-whydat-youtube-nm",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/rome_nm.mp4",
+  "title": "Colosseum or Wembley: which fills first?",
+  "text": "Which old place should we fill next?\n\n#colosseum #wembley #rome #soccerball #simulation",
+  "at": "2026-12-25T08:30:00Z"
+ },
+ {
+  "id": "texas-whydat-youtube-nm",
+  "page": "things",
+  "app": "youtube",
+  "file": "v/texas_nm.mp4",
+  "title": "Dallas or Houston: which fills first?",
+  "text": "Who did you pick?\n\n#dallas #houston #texas #stadiums #simulation",
+  "at": "2026-12-25T09:30:00Z"
  }
 ]
