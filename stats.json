@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T01:57:22+00:00",
+ "checked": "2026-12-25T03:37:41+00:00",
  "posts": {
   "window-youtube": {
    "views": 1171,
@@ -2145,7 +2145,7 @@
    }
   },
   "canyon-youtube": {
-   "views": 2137,
+   "views": 2138,
    "likes": 10,
    "comments": 1,
    "privacy": "public",
@@ -2325,7 +2325,7 @@
    }
   },
   "hair-youtube": {
-   "views": 1316,
+   "views": 1318,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -2370,7 +2370,7 @@
    }
   },
   "aiteacher-youtube": {
-   "views": 1364,
+   "views": 1368,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -2385,7 +2385,7 @@
    }
   },
   "evosnake-youtube": {
-   "views": 1394,
+   "views": 1395,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
@@ -5726,7 +5726,7 @@
    "upload": "processed"
   },
   "aibrain-youtube-nm": {
-   "views": 11,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -5775,7 +5775,7 @@
    "upload": "processed"
   },
   "stadium10-met-att-lab-youtube": {
-   "views": 20,
+   "views": 22,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -5810,15 +5810,15 @@
    "upload": "processed"
   },
   "stadium12-lam-mil-lab-youtube": {
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evopolar-youtube-r2-nm": {
-   "views": 807,
-   "likes": 2,
+   "views": 857,
+   "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -5845,7 +5845,7 @@
    "upload": "processed"
   },
   "streaming-youtube-nm": {
-   "views": 1009,
+   "views": 1007,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -5859,21 +5859,21 @@
    "upload": "processed"
   },
   "stadium01-whydat-youtube-nm": {
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "sunout-youtube-r2-nm": {
-   "views": 1305,
+   "views": 1334,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube-nm": {
-   "views": 513,
+   "views": 515,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -5894,7 +5894,7 @@
    "upload": "processed"
   },
   "stadium03-ber-old-whydat-youtube-nm": {
-   "views": 4,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -5916,19 +5916,40 @@
   },
   "stadium04-att-sof-youtube-nm": {
    "views": 413,
-   "likes": 1,
+   "likes": 2,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "empire-whydat-youtube-nm": {
+   "views": 506,
+   "likes": 5,
+   "comments": 1,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "evosloth-youtube": {
+   "views": 80,
+   "likes": 3,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "nest-whydat-youtube-nm": {
+   "views": 285,
+   "likes": 1,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "evoshark-youtube-nm": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "uploaded"
   },
-  "evosloth-youtube": {
+  "pyramid-whydat-youtube-nm": {
    "views": 0,
    "likes": 0,
    "comments": 0,
