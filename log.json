@@ -1875,7 +1875,8 @@
   "app": "youtube",
   "at": "2026-12-25T21:57:19+00:00",
   "title": "What if you swapped minds with a pigeon?",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/9e3-slPeMiM",
+  "note": "Old copy vM53-E2t1H8 NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
