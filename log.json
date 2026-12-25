@@ -1626,5 +1626,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/txD1vVd7n6I",
   "note": "Old copy Pttn7M8qBZM NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "stadium04-att-sof-youtube-nm": {
+  "page": "things",
+  "app": "youtube",
+  "at": "2026-12-25T00:36:20+00:00",
+  "title": "Stadium Cup 4: AT&T Stadium v SoFi Stadium",
+  "state": "sending",
+  "note": ""
  }
 }
