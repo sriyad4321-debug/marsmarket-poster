@@ -1956,7 +1956,8 @@
   "app": "youtube",
   "at": "2026-12-26T09:02:27+00:00",
   "title": "Who wins? Storm vs Ocean vs Night vs King",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/Cwm9iVW4CNw",
+  "note": "Old copy 10_C8PvVSUQ NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
