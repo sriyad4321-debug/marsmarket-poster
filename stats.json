@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T17:19:59+00:00",
+ "checked": "2026-12-26T19:43:27+00:00",
  "posts": {
   "window-youtube": {
    "views": 1173,
@@ -2932,7 +2932,7 @@
    }
   },
   "evogiraffe-youtube": {
-   "views": 37,
+   "views": 38,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2992,7 +2992,7 @@
    }
   },
   "evohorse-youtube": {
-   "views": 40,
+   "views": 41,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -3022,7 +3022,7 @@
    }
   },
   "evoelephant-youtube": {
-   "views": 39,
+   "views": 40,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -4948,7 +4948,7 @@
    }
   },
   "evobat-youtube-nm": {
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -5053,7 +5053,7 @@
    }
   },
   "evoeagle-youtube-nm": {
-   "views": 14,
+   "views": 13,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -5630,7 +5630,7 @@
    ]
   },
   "hair-youtube-nm": {
-   "views": 19,
+   "views": 23,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6439,14 +6439,14 @@
    }
   },
   "evopolar-youtube-r2-nm": {
-   "views": 954,
+   "views": 956,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evofrog-youtube-nm": {
-   "views": 853,
+   "views": 852,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -6467,7 +6467,7 @@
    "upload": "processed"
   },
   "streaming-youtube-nm": {
-   "views": 1071,
+   "views": 1072,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -6488,7 +6488,7 @@
    "upload": "processed"
   },
   "sunout-youtube-r2-nm": {
-   "views": 1405,
+   "views": 1410,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -6551,7 +6551,7 @@
    "upload": "processed"
   },
   "evosloth-youtube": {
-   "views": 550,
+   "views": 557,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -6565,7 +6565,7 @@
    "upload": "processed"
   },
   "evoshark-youtube-nm": {
-   "views": 723,
+   "views": 722,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -6614,7 +6614,7 @@
    "upload": "processed"
   },
   "building02-nes-tok-whydat-youtube-nm": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6635,7 +6635,7 @@
    "upload": "processed"
   },
   "building06-nes-pal-lab-youtube": {
-   "views": 225,
+   "views": 230,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6677,7 +6677,7 @@
    "upload": "processed"
   },
   "antsize-youtube-nm": {
-   "views": 487,
+   "views": 479,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -6705,7 +6705,7 @@
    "upload": "processed"
   },
   "evorhino-youtube": {
-   "views": 65,
+   "views": 67,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -6754,21 +6754,21 @@
    "upload": "processed"
   },
   "evodeer-youtube": {
-   "views": 175,
+   "views": 178,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle08-youtube-nm": {
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evotitanoboa-youtube": {
-   "views": 739,
+   "views": 736,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -6782,7 +6782,7 @@
    "upload": "processed"
   },
   "evomillipede-youtube": {
-   "views": 130,
+   "views": 142,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -6810,14 +6810,14 @@
    "upload": "processed"
   },
   "evododo-youtube": {
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle12-youtube-nm": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6828,7 +6828,7 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evocamel-tiktok": {
    "waiting": "first count not in yet"
@@ -7670,6 +7670,6 @@
  "followers": {
   "youtube": 5
  },
- "youtube_watch_ok": true,
+ "youtube_watch_error": "500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"errors\": [\n      {\n        \"message\": \"Internal error encountered.\",\n        \"domain\": \"global\",\n        \"reason\": \"backendError\"\n      }\n    ],\n    \"status\": \"INTERNAL\"\n  }",
  "v": 8
 }
