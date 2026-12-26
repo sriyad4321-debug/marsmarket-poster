@@ -1896,5 +1896,13 @@
   "state": "posted",
   "link": "https://youtube.com/shorts/bUJiQZuxyOk",
   "note": "Old copy 9TifK0OBoGg NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
+ },
+ "battle07-youtube-nm": {
+  "page": "lab",
+  "app": "youtube",
+  "at": "2026-12-26T02:17:33+00:00",
+  "title": "Who wins? Ice vs Forest vs Storm vs Ocean",
+  "state": "sending",
+  "note": ""
  }
 }
