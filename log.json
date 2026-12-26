@@ -1974,7 +1974,8 @@
   "app": "youtube",
   "at": "2026-12-26T15:41:25+00:00",
   "title": "Who wins? Pirate vs Sun vs Ice",
-  "state": "sending",
-  "note": ""
+  "state": "posted",
+  "link": "https://youtube.com/shorts/6DUwgmEkAuc",
+  "note": "Old copy I25rObRNSOs NOT hidden: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"st"
  }
 }
