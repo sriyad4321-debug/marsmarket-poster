@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T21:57:34+00:00",
+ "checked": "2026-12-26T02:17:43+00:00",
  "posts": {
   "window-youtube": {
    "views": 1173,
@@ -1042,7 +1042,7 @@
    "privacy": "public",
    "upload": "processed",
    "watch": {
-    "views": 2912,
+    "views": 2911,
     "engagedViews": 1676,
     "averageViewDuration": 13,
     "averageViewPercentage": 84.63,
@@ -2728,7 +2728,7 @@
    "privacy": "public",
    "upload": "processed",
    "watch": {
-    "views": 7,
+    "views": 6,
     "engagedViews": 2,
     "averageViewDuration": 25,
     "averageViewPercentage": 93.56,
@@ -2797,7 +2797,7 @@
    }
   },
   "evochicken-youtube": {
-   "views": 1317,
+   "views": 1318,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
@@ -2827,7 +2827,7 @@
    }
   },
   "hair-youtube": {
-   "views": 1324,
+   "views": 1327,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -2842,7 +2842,7 @@
    }
   },
   "evowhale-youtube": {
-   "views": 1343,
+   "views": 1344,
    "likes": 14,
    "comments": 1,
    "privacy": "public",
@@ -2917,7 +2917,7 @@
    }
   },
   "school-youtube": {
-   "views": 184,
+   "views": 220,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -2932,7 +2932,7 @@
    }
   },
   "evogiraffe-youtube": {
-   "views": 35,
+   "views": 36,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2992,7 +2992,7 @@
    }
   },
   "evohorse-youtube": {
-   "views": 38,
+   "views": 39,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -3674,7 +3674,7 @@
    ]
   },
   "battle05-youtube": {
-   "views": 1342,
+   "views": 1343,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
@@ -4858,7 +4858,7 @@
    }
   },
   "aiegypt-youtube-nm": {
-   "views": 806,
+   "views": 808,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -5053,7 +5053,7 @@
    }
   },
   "evoeagle-youtube-nm": {
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6402,7 +6402,7 @@
    }
   },
   "sameclothes-youtube-nm": {
-   "views": 1372,
+   "views": 1403,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -6439,14 +6439,14 @@
    }
   },
   "evopolar-youtube-r2-nm": {
-   "views": 952,
+   "views": 954,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evofrog-youtube-nm": {
-   "views": 849,
+   "views": 850,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -6488,14 +6488,14 @@
    "upload": "processed"
   },
   "sunout-youtube-r2-nm": {
-   "views": 1401,
+   "views": 1403,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "stadium02-met-sol-whydat-youtube-nm": {
-   "views": 515,
+   "views": 516,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
@@ -6516,7 +6516,7 @@
    "upload": "processed"
   },
   "stadium03-ber-old-whydat-youtube-nm": {
-   "views": 12,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6530,28 +6530,28 @@
    "upload": "processed"
   },
   "evopenguin-youtube-nm": {
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "stadium04-att-sof-youtube-nm": {
-   "views": 451,
+   "views": 453,
    "likes": 2,
    "comments": 1,
    "privacy": "public",
    "upload": "processed"
   },
   "empire-whydat-youtube-nm": {
-   "views": 949,
+   "views": 953,
    "likes": 5,
    "comments": 3,
    "privacy": "public",
    "upload": "processed"
   },
   "evosloth-youtube": {
-   "views": 427,
+   "views": 433,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -6565,7 +6565,7 @@
    "upload": "processed"
   },
   "evoshark-youtube-nm": {
-   "views": 718,
+   "views": 719,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -6586,7 +6586,7 @@
    "upload": "processed"
   },
   "evoarmadillo-youtube": {
-   "views": 7,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6600,7 +6600,7 @@
    "upload": "processed"
   },
   "evotiger-youtube-nm": {
-   "views": 6,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6635,7 +6635,7 @@
    "upload": "processed"
   },
   "building06-nes-pal-lab-youtube": {
-   "views": 149,
+   "views": 177,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6670,15 +6670,15 @@
    "upload": "processed"
   },
   "evokangaroo-youtube": {
-   "views": 11,
+   "views": 12,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "antsize-youtube-nm": {
-   "views": 447,
-   "likes": 1,
+   "views": 450,
+   "likes": 2,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
@@ -6698,21 +6698,21 @@
    "upload": "processed"
   },
   "stadium14-met-lam-lab-youtube": {
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evorhino-youtube": {
-   "views": 17,
+   "views": 24,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "onecountry-youtube-nm": {
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6730,16 +6730,30 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "stadium15-wem-met-lab-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "battle03-youtube-nm": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "battle07-youtube-nm": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "uploaded"
+  },
+  "evodeer-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
