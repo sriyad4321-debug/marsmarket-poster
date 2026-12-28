@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T23:55:49+00:00",
+ "checked": "2026-12-28T00:55:43+00:00",
  "posts": {
   "window-youtube": {
    "views": 1173,
@@ -8627,7 +8627,7 @@
    "upload": "processed"
   },
   "battle08-youtube-nm": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -8704,35 +8704,35 @@
    "upload": "processed"
   },
   "evoelephantbird-youtube": {
-   "views": 26,
+   "views": 24,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evosabertooth-youtube": {
-   "views": 432,
+   "views": 437,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoquetzal-youtube": {
-   "views": 83,
+   "views": 84,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evodunk-youtube": {
-   "views": 182,
+   "views": 178,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evothylacine-youtube": {
-   "views": 23,
+   "views": 24,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -8746,7 +8746,7 @@
    "upload": "processed"
   },
   "evoseacow-youtube": {
-   "views": 19,
+   "views": 26,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -8767,7 +8767,7 @@
    "upload": "processed"
   },
   "evoterrorbird-youtube": {
-   "views": 26,
+   "views": 24,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -8795,7 +8795,7 @@
    "upload": "processed"
   },
   "evoargentavis-youtube": {
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -8809,6 +8809,13 @@
    "upload": "processed"
   },
   "evoseascorpion-youtube": {
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacy": "public",
+   "upload": "processed"
+  },
+  "evoarchelon-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
