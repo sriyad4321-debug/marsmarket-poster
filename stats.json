@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T17:20:38+00:00",
+ "checked": "2026-12-29T23:30:45+00:00",
  "posts": {
   "window-youtube": {
    "views": 1173,
@@ -2743,10 +2743,10 @@
    "privacy": "public",
    "upload": "processed",
    "watch": {
-    "views": 3,
-    "engagedViews": 1,
-    "averageViewDuration": 1,
-    "averageViewPercentage": 7.919999999999999,
+    "views": 5,
+    "engagedViews": 2,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 58.540000000000006,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -2902,7 +2902,7 @@
    }
   },
   "stadium04-att-sof-youtube": {
-   "views": 23,
+   "views": 24,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -2917,7 +2917,7 @@
    }
   },
   "school-youtube": {
-   "views": 247,
+   "views": 249,
    "likes": 3,
    "comments": 1,
    "privacy": "public",
@@ -2947,7 +2947,7 @@
    }
   },
   "aihuman-youtube": {
-   "views": 62,
+   "views": 63,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -3007,7 +3007,7 @@
    }
   },
   "onecountry-youtube": {
-   "views": 29,
+   "views": 30,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -3022,7 +3022,7 @@
    }
   },
   "evoelephant-youtube": {
-   "views": 46,
+   "views": 47,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -4221,7 +4221,7 @@
    }
   },
   "evogorilla-youtube": {
-   "views": 1083,
+   "views": 1084,
    "likes": 9,
    "comments": 1,
    "privacy": "public",
@@ -4858,7 +4858,7 @@
    }
   },
   "aiegypt-youtube-nm": {
-   "views": 815,
+   "views": 818,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -4948,7 +4948,7 @@
    }
   },
   "evobat-youtube-nm": {
-   "views": 85,
+   "views": 90,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -5675,7 +5675,7 @@
    }
   },
   "phones-youtube-nm": {
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6252,7 +6252,7 @@
    }
   },
   "aibrain-youtube-nm": {
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6267,7 +6267,7 @@
    }
   },
   "evoorca-youtube-nm": {
-   "views": 12,
+   "views": 16,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6327,7 +6327,7 @@
    }
   },
   "evocamel-youtube-r2-nm": {
-   "views": 14,
+   "views": 15,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -6417,7 +6417,7 @@
    }
   },
   "stadium11-dor-san-lab-youtube": {
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -6462,7 +6462,7 @@
    }
   },
   "evofrog-youtube-nm": {
-   "views": 853,
+   "views": 854,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -6552,7 +6552,7 @@
    }
   },
   "sunout-youtube-r2-nm": {
-   "views": 1412,
+   "views": 1414,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
@@ -7084,7 +7084,7 @@
    ]
   },
   "aihuman-youtube-nm": {
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -7180,7 +7180,7 @@
    "privacy": "public",
    "upload": "processed",
    "watch": {
-    "views": 171,
+    "views": 172,
     "engagedViews": 100,
     "averageViewDuration": 14,
     "averageViewPercentage": 58.050000000000004,
@@ -8319,7 +8319,7 @@
    "privacy": "public",
    "upload": "processed",
    "watch": {
-    "views": 2,
+    "views": 4,
     "engagedViews": 0,
     "averageViewDuration": 0,
     "averageViewPercentage": 0,
@@ -8424,10 +8424,10 @@
    "privacy": "public",
    "upload": "processed",
    "watch": {
-    "views": 1,
-    "engagedViews": 1,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 51.11,
+    "views": 3,
+    "engagedViews": 2,
+    "averageViewDuration": 9,
+    "averageViewPercentage": 34.63,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -8523,7 +8523,7 @@
    }
   },
   "evorhino-youtube": {
-   "views": 97,
+   "views": 96,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -8688,7 +8688,7 @@
    }
   },
   "evomillipede-youtube": {
-   "views": 173,
+   "views": 174,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -8827,122 +8827,242 @@
    "likes": 1,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evoquetzal-youtube": {
    "views": 87,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evodunk-youtube": {
    "views": 206,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evothylacine-youtube": {
-   "views": 31,
+   "views": 32,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evounicorn-youtube": {
-   "views": 91,
+   "views": 90,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evoseacow-youtube": {
    "views": 39,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evorodent-youtube": {
    "views": 135,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evowombat-youtube": {
    "views": 10,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evoterrorbird-youtube": {
-   "views": 132,
+   "views": 133,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evomarsupiallion-youtube": {
    "views": 25,
    "likes": 2,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evomegalania-youtube": {
    "views": 16,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evogastornis-youtube": {
    "views": 7,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evoargentavis-youtube": {
    "views": 32,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evodeinosuchus-youtube": {
    "views": 34,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evoseascorpion-youtube": {
    "views": 23,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evoarchelon-youtube": {
-   "views": 165,
+   "views": 175,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoandrewsarchus-youtube": {
-   "views": 220,
+   "views": 225,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoshonisaurus-youtube": {
-   "views": 133,
+   "views": 143,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -8956,14 +9076,14 @@
    "upload": "processed"
   },
   "evodimetrodon-youtube": {
-   "views": 14,
+   "views": 16,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoelasmosaurus-youtube": {
-   "views": 43,
+   "views": 45,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -8971,13 +9091,13 @@
   },
   "evoopabinia-youtube": {
    "views": 4,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evohelicoprion-youtube": {
-   "views": 29,
+   "views": 32,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -8991,56 +9111,56 @@
    "upload": "processed"
   },
   "evotiktaalik-youtube": {
-   "views": 20,
+   "views": 27,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoplatybelodon-youtube": {
-   "views": 33,
+   "views": 41,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evopterodaustro-youtube": {
-   "views": 13,
+   "views": 16,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoarsinoitherium-youtube": {
-   "views": 617,
+   "views": 637,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evohatzegopteryx-youtube": {
-   "views": 115,
+   "views": 128,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evochalicotherium-youtube": {
-   "views": 322,
+   "views": 331,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evodeinotherium-youtube": {
-   "views": 28,
+   "views": 46,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evohallucigenia-youtube": {
-   "views": 4,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -9051,7 +9171,7 @@
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "uploaded"
+   "upload": "processed"
   },
   "evocamel-tiktok": {
    "waiting": "first count not in yet"
