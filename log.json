@@ -2271,7 +2271,8 @@
   "app": "youtube",
   "at": "2026-12-29T02:23:00+00:00",
   "title": "It looks like a rhino. It's not.",
-  "state": "sending",
+  "state": "posted",
+  "link": "https://youtube.com/shorts/bZZSTZODxBY",
   "note": ""
  }
 }
