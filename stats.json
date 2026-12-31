@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T06:03:08+00:00",
+ "checked": "2026-12-31T14:24:40+00:00",
  "posts": {
   "window-youtube": {
    "views": 1173,
@@ -2621,273 +2621,1087 @@
    "likes": 6,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "building01-youtube": {
    "views": 1933,
    "likes": 12,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "canyon-youtube": {
    "views": 2139,
    "likes": 10,
    "comments": 1,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "stadium01-whydat-youtube": {
    "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 1,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "building01-whydat-youtube": {
    "views": 3,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 3,
+    "engagedViews": 1,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 82.14,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "canyon-whydat-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "building02-nes-tok-whydat-youtube": {
    "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 4,
+    "engagedViews": 2,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 91.83,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "stadium02-met-sol-whydat-youtube": {
    "views": 7,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 7,
+    "engagedViews": 3,
+    "averageViewDuration": 18,
+    "averageViewPercentage": 68.1,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "titanic-whydat-youtube": {
    "views": 5,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 5,
+    "engagedViews": 2,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 58.540000000000006,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "building03-pyr-emp-whydat-youtube": {
    "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 2,
+    "engagedViews": 1,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 51.96000000000001,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "ring-whydat-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "phones-youtube": {
    "views": 1365,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evochicken-youtube": {
-   "views": 1345,
+   "views": 1349,
    "likes": 10,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "stadium03-ber-old-whydat-youtube": {
    "views": 2,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 2,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "hair-youtube": {
    "views": 1351,
    "likes": 7,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evowhale-youtube": {
    "views": 1348,
    "likes": 14,
    "comments": 1,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "catknock-youtube": {
    "views": 3,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 3,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "aiteacher-youtube": {
    "views": 1371,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evosnake-youtube": {
-   "views": 1436,
+   "views": 1437,
    "likes": 16,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "stadium04-att-sof-youtube": {
    "views": 24,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 23,
+    "engagedViews": 4,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 55.96,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "school-youtube": {
-   "views": 257,
+   "views": 258,
    "likes": 3,
    "comments": 1,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evogiraffe-youtube": {
    "views": 44,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "aihuman-youtube": {
    "views": 69,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evopenguin-youtube": {
    "views": 22,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "pigeon-youtube": {
    "views": 7,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evohorse-youtube": {
    "views": 49,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "onecountry-youtube": {
    "views": 31,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evoelephant-youtube": {
    "views": 50,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "battle01-youtube": {
    "views": 1,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "battle02-youtube": {
    "views": 0,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "jump-youtube": {
    "views": 15,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evotiger-youtube": {
    "views": 35,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "battle03-youtube": {
    "views": 4,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "battle04-youtube": {
    "views": 1208,
    "likes": 6,
    "comments": 1,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "moon-youtube": {
    "views": 1108,
    "likes": 6,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "evoeagle-youtube": {
    "views": 1206,
    "likes": 15,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "lines-adam-youtube": {
    "views": 1567,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 601,
+    "engagedViews": 312,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 98.52,
+    "shares": 0,
+    "subscribersGained": 0
+   },
+   "curve": [
+    [
+     0.01,
+     1.449,
+     0.7
+    ],
+    [
+     0.02,
+     1.471,
+     0.7
+    ],
+    [
+     0.03,
+     1.458,
+     0.701
+    ],
+    [
+     0.04,
+     1.433,
+     0.702
+    ],
+    [
+     0.05,
+     1.42,
+     0.702
+    ],
+    [
+     0.06,
+     1.413,
+     0.702
+    ],
+    [
+     0.07,
+     1.407,
+     0.702
+    ],
+    [
+     0.08,
+     1.404,
+     0.702
+    ],
+    [
+     0.09,
+     1.385,
+     0.702
+    ],
+    [
+     0.1,
+     1.378,
+     0.702
+    ],
+    [
+     0.11,
+     1.365,
+     0.701
+    ],
+    [
+     0.12,
+     1.362,
+     0.7
+    ],
+    [
+     0.13,
+     1.353,
+     0.699
+    ],
+    [
+     0.14,
+     1.349,
+     0.698
+    ],
+    [
+     0.15,
+     1.343,
+     0.697
+    ],
+    [
+     0.16,
+     1.34,
+     0.696
+    ],
+    [
+     0.17,
+     1.324,
+     0.694
+    ],
+    [
+     0.18,
+     1.314,
+     0.693
+    ],
+    [
+     0.19,
+     1.311,
+     0.691
+    ],
+    [
+     0.2,
+     1.308,
+     0.689
+    ],
+    [
+     0.21,
+     1.308,
+     0.687
+    ],
+    [
+     0.22,
+     1.301,
+     0.685
+    ],
+    [
+     0.23,
+     1.298,
+     0.683
+    ],
+    [
+     0.24,
+     1.288,
+     0.681
+    ],
+    [
+     0.25,
+     1.285,
+     0.679
+    ],
+    [
+     0.26,
+     1.285,
+     0.676
+    ],
+    [
+     0.27,
+     1.285,
+     0.674
+    ],
+    [
+     0.28,
+     1.279,
+     0.672
+    ],
+    [
+     0.29,
+     1.279,
+     0.67
+    ],
+    [
+     0.3,
+     1.269,
+     0.667
+    ],
+    [
+     0.31,
+     1.266,
+     0.665
+    ],
+    [
+     0.32,
+     1.26,
+     0.663
+    ],
+    [
+     0.33,
+     1.253,
+     0.66
+    ],
+    [
+     0.34,
+     1.24,
+     0.658
+    ],
+    [
+     0.35,
+     1.228,
+     0.656
+    ],
+    [
+     0.36,
+     1.212,
+     0.654
+    ],
+    [
+     0.37,
+     1.196,
+     0.652
+    ],
+    [
+     0.38,
+     1.183,
+     0.649
+    ],
+    [
+     0.39,
+     1.179,
+     0.647
+    ],
+    [
+     0.4,
+     1.167,
+     0.645
+    ],
+    [
+     0.41,
+     1.16,
+     0.643
+    ],
+    [
+     0.42,
+     1.147,
+     0.641
+    ],
+    [
+     0.43,
+     1.138,
+     0.64
+    ],
+    [
+     0.44,
+     1.128,
+     0.638
+    ],
+    [
+     0.45,
+     1.125,
+     0.636
+    ],
+    [
+     0.46,
+     1.115,
+     0.634
+    ],
+    [
+     0.47,
+     1.106,
+     0.632
+    ],
+    [
+     0.48,
+     1.087,
+     0.631
+    ],
+    [
+     0.49,
+     1.077,
+     0.629
+    ],
+    [
+     0.5,
+     1.064,
+     0.628
+    ],
+    [
+     0.51,
+     1.035,
+     0.626
+    ],
+    [
+     0.52,
+     1.019,
+     0.625
+    ],
+    [
+     0.53,
+     1.006,
+     0.624
+    ],
+    [
+     0.54,
+     1,
+     0.623
+    ],
+    [
+     0.55,
+     0.978,
+     0.622
+    ],
+    [
+     0.56,
+     0.971,
+     0.621
+    ],
+    [
+     0.57,
+     0.955,
+     0.62
+    ],
+    [
+     0.58,
+     0.939,
+     0.619
+    ],
+    [
+     0.59,
+     0.929,
+     0.619
+    ],
+    [
+     0.6,
+     0.926,
+     0.618
+    ],
+    [
+     0.61,
+     0.901,
+     0.618
+    ],
+    [
+     0.62,
+     0.891,
+     0.617
+    ],
+    [
+     0.63,
+     0.881,
+     0.617
+    ],
+    [
+     0.64,
+     0.862,
+     0.617
+    ],
+    [
+     0.65,
+     0.859,
+     0.618
+    ],
+    [
+     0.66,
+     0.843,
+     0.618
+    ],
+    [
+     0.67,
+     0.83,
+     0.618
+    ],
+    [
+     0.68,
+     0.814,
+     0.619
+    ],
+    [
+     0.69,
+     0.814,
+     0.62
+    ],
+    [
+     0.7,
+     0.814,
+     0.621
+    ],
+    [
+     0.71,
+     0.798,
+     0.622
+    ],
+    [
+     0.72,
+     0.798,
+     0.623
+    ],
+    [
+     0.73,
+     0.795,
+     0.624
+    ],
+    [
+     0.74,
+     0.788,
+     0.626
+    ],
+    [
+     0.75,
+     0.776,
+     0.627
+    ],
+    [
+     0.76,
+     0.772,
+     0.629
+    ],
+    [
+     0.77,
+     0.769,
+     0.631
+    ],
+    [
+     0.78,
+     0.753,
+     0.633
+    ],
+    [
+     0.79,
+     0.74,
+     0.635
+    ],
+    [
+     0.8,
+     0.721,
+     0.638
+    ],
+    [
+     0.81,
+     0.699,
+     0.64
+    ],
+    [
+     0.82,
+     0.696,
+     0.643
+    ],
+    [
+     0.83,
+     0.679,
+     0.646
+    ],
+    [
+     0.84,
+     0.663,
+     0.648
+    ],
+    [
+     0.85,
+     0.657,
+     0.651
+    ],
+    [
+     0.86,
+     0.644,
+     0.654
+    ],
+    [
+     0.87,
+     0.638,
+     0.657
+    ],
+    [
+     0.88,
+     0.631,
+     0.66
+    ],
+    [
+     0.89,
+     0.628,
+     0.663
+    ],
+    [
+     0.9,
+     0.625,
+     0.666
+    ],
+    [
+     0.91,
+     0.615,
+     0.669
+    ],
+    [
+     0.92,
+     0.603,
+     0.672
+    ],
+    [
+     0.93,
+     0.59,
+     0.675
+    ],
+    [
+     0.94,
+     0.587,
+     0.677
+    ],
+    [
+     0.95,
+     0.583,
+     0.68
+    ],
+    [
+     0.96,
+     0.583,
+     0.682
+    ],
+    [
+     0.97,
+     0.583,
+     0.685
+    ],
+    [
+     0.98,
+     0.58,
+     0.687
+    ],
+    [
+     0.99,
+     0.58,
+     0.689
+    ],
+    [
+     1,
+     0.58,
+     0.691
+    ]
+   ]
   },
   "battle05-youtube": {
    "views": 1344,
    "likes": 8,
    "comments": 0,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 0,
+    "engagedViews": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "tickle-adam-youtube": {
    "views": 1096,
    "likes": 1,
    "comments": 1,
    "privacy": "public",
-   "upload": "processed"
+   "upload": "processed",
+   "watch": {
+    "views": 140,
+    "engagedViews": 61,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 99.91,
+    "shares": 0,
+    "subscribersGained": 0
+   }
   },
   "battle06-youtube": {
    "views": 1207,
@@ -2960,7 +3774,7 @@
    "upload": "processed"
   },
   "aiegypt-youtube-nm": {
-   "views": 820,
+   "views": 821,
    "likes": 5,
    "comments": 0,
    "privacy": "public",
@@ -3212,7 +4026,7 @@
    "upload": "processed"
   },
   "sameclothes-youtube-nm": {
-   "views": 1449,
+   "views": 1451,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -3240,7 +4054,7 @@
    "upload": "processed"
   },
   "evofrog-youtube-nm": {
-   "views": 858,
+   "views": 860,
    "likes": 4,
    "comments": 0,
    "privacy": "public",
@@ -3331,7 +4145,7 @@
    "upload": "processed"
   },
   "stadium04-att-sof-youtube-nm": {
-   "views": 455,
+   "views": 456,
    "likes": 2,
    "comments": 1,
    "privacy": "public",
@@ -3380,7 +4194,7 @@
    "upload": "processed"
   },
   "evoarmadillo-youtube": {
-   "views": 27,
+   "views": 31,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -3499,7 +4313,7 @@
    "upload": "processed"
   },
   "evorhino-youtube": {
-   "views": 118,
+   "views": 120,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -3562,14 +4376,14 @@
    "upload": "processed"
   },
   "evotitanoboa-youtube": {
-   "views": 1021,
+   "views": 1022,
    "likes": 7,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "battle09-youtube-nm": {
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -3639,7 +4453,7 @@
    "upload": "processed"
   },
   "evosabertooth-youtube": {
-   "views": 484,
+   "views": 486,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -3681,7 +4495,7 @@
    "upload": "processed"
   },
   "evorodent-youtube": {
-   "views": 140,
+   "views": 142,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
@@ -3744,7 +4558,7 @@
    "upload": "processed"
   },
   "evoarchelon-youtube": {
-   "views": 178,
+   "views": 183,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -3758,7 +4572,7 @@
    "upload": "processed"
   },
   "evoshonisaurus-youtube": {
-   "views": 157,
+   "views": 159,
    "likes": 3,
    "comments": 0,
    "privacy": "public",
@@ -3807,21 +4621,21 @@
    "upload": "processed"
   },
   "evotiktaalik-youtube": {
-   "views": 32,
+   "views": 33,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoplatybelodon-youtube": {
-   "views": 63,
+   "views": 65,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evopterodaustro-youtube": {
-   "views": 23,
+   "views": 24,
    "likes": 1,
    "comments": 0,
    "privacy": "public",
@@ -3849,21 +4663,21 @@
    "upload": "processed"
   },
   "evodeinotherium-youtube": {
-   "views": 85,
+   "views": 90,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evohallucigenia-youtube": {
-   "views": 16,
+   "views": 23,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
    "upload": "processed"
   },
   "evoseasloth-youtube": {
-   "views": 13,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "privacy": "public",
